@@ -47,7 +47,7 @@ kind: update
 
 學術網路的頻寬穩定，在全球的 Tor 網路裡一直是重要的支柱。台灣第一個校園的 Tor 中繼，2025 年 11 月在臺師大資工系上線，由社群夥伴 NZ 跟學校溝通、走完行政流程架設起來。架設的過程裡，技術設定反而單純，最花時間的是跟學校溝通，讓學校能向上交代。
 
-2026 年 3 月，Tor Project 的部落格刊出我們對 NZ 的訪談（[Setting Up a Tor Relay at National Taiwan Normal University](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)）。我們不希望每一所學校的學生都從零開始摸索，5 月和 NZ 一起把當時的計畫書、溝通信件、技術設定與校方常問的問題，整理成提案、架設 SOP 與給校方的 FAQ 三份範本，其他學校可以改寫後沿用（見[Tor Relay 校園建立](/join/relay-on-campus/)）。8 月的 COSCUP，NZ 也把這段經驗分享給更多人，從為什麼校園適合架設 Tor 中繼、跟學校溝通的行政流程，談到上線之後的迴響（[錄影](https://drive.google.com/file/d/1bAzgU6rSNg9hXSrDhDIXYd4PM-P8Dxte/view?usp=sharing)約 40 分鐘，另有[簡報（PDF）](https://assets.anoni.net/event/coscup-2026/nz-tor-relay-on-campus.pdf)）。
+2026 年 3 月，Tor Project 的部落格刊出我們對 NZ 的訪談（[Setting Up a Tor Relay at National Taiwan Normal University](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)）。我們不希望每一所學校的學生都從零開始摸索，5 月和 NZ 一起把當時的計畫書、溝通信件、技術設定與校方常問的問題，整理成提案、架設 SOP 與給校方的 FAQ 三份範本，其他學校可以改寫後沿用（見 [Tor Relay 校園建立](/join/relay-on-campus/)）。8 月的 COSCUP，NZ 也把這段經驗分享給更多人，從為什麼校園適合架設 Tor 中繼、跟學校溝通的行政流程，談到上線之後的迴響（[錄影](https://drive.google.com/file/d/1bAzgU6rSNg9hXSrDhDIXYd4PM-P8Dxte/view?usp=sharing)約 40 分鐘，另有[簡報（PDF）](https://assets.anoni.net/event/coscup-2026/nz-tor-relay-on-campus.pdf)）。
 
 <figure markdown="span">
     <a href="https://drive.google.com/file/d/1bAzgU6rSNg9hXSrDhDIXYd4PM-P8Dxte/view?usp=sharing" target="_blank">
@@ -165,7 +165,7 @@ kind: update
 
 ## 有了正體中文的工具
 
-有一套好工具，介面卻沒有自己讀得懂的語言，很多人就不會用。CryptPad 是少數連伺服器都看不到內容的線上協作工具，過去介面只有英文與簡體中文。社群從 2023 年底開始在上游翻譯，花了兩年半，CryptPad 2026.5.0 終於內建正體中文（見[CryptPad 2026.5.0 上線](/updates/2026/05/2026-cryptpad-zh-hant/)）。現在打開 Tor Browser、Tails 或 OONI Probe，介面也多半已經是正體中文，由各地的譯者一起完成。我們也寫了一套小工具，在這些翻譯平台上同步字串、套用統一的術語表，並檢查漏掉的變數與壞掉的連結。還沒補上的地方也不少，OONI Run 與 OONI 檢測清單編輯器還沒有正體中文，Tails 網站的文件也只翻了一成多。謝謝這兩年半一起翻譯、校對的每一位。
+有一套好工具，介面卻沒有自己讀得懂的語言，很多人就不會用。CryptPad 是少數連伺服器都看不到內容的線上協作工具，過去介面只有英文與簡體中文。社群從 2023 年底開始在上游翻譯，花了兩年半，CryptPad 2026.5.0 終於內建正體中文（見 [CryptPad 2026.5.0 上線](/updates/2026/05/2026-cryptpad-zh-hant/)）。現在打開 Tor Browser、Tails 或 OONI Probe，介面也多半已經是正體中文，由各地的譯者一起完成。我們也寫了一套小工具，在這些翻譯平台上同步字串、套用統一的術語表，並檢查漏掉的變數與壞掉的連結。還沒補上的地方也不少，OONI Run 與 OONI 檢測清單編輯器還沒有正體中文，Tails 網站的文件也只翻了一成多。謝謝這兩年半一起翻譯、校對的每一位。
 
 <figure markdown="span">
     <a href="https://cryptpad.anoni.net/" target="_blank">
