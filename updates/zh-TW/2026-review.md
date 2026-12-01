@@ -72,7 +72,23 @@ kind: update
 
 入境時手機被要求交出十幾分鐘，或是分手之後，前任似乎總是知道你去了哪裡。遇到這類情況，都值得檢查一次手機。11 月 Vessel 加上了裝置流量檢測，比對手機連過的網站與已知的跟蹤軟體名單，也留意像是半夜仍大量上傳資料這類異常的規律。檢測為期 7 天，[報告](https://vessel.anoni.net/sample-report/)只有你自己能打開，社群也無法讀取。市售的跟蹤軟體多半能發現，賣給政府的間諜軟體則多半無法發現，需要專業人員檢查手機。
 
+<figure markdown="span">
+    <a href="https://vessel.anoni.net/sample-report/" target="_blank">
+        <img src="https://assets.anoni.net/newsletter/newsletter-vessel-inspect-verdict-zh-5c47856d.png"
+            alt="Vessel 檢測報告的判斷區塊，標示需要檢查，說明名單上的網站在 4 天出現共 7 個時段，比較像某個 App 在固定連線，下方列出接下來可以做的三個步驟，以及每天有連線的時間" class="shot shot-narrow">
+    </a>
+    <figcaption>檢測報告的判斷與接下來可以做的步驟，報告只有你自己能打開。</figcaption>
+</figure>
+
 公民團體與新聞團隊裡，同仁常各自用私人手機聯絡消息來源，有人出國採訪、有人的手機曾在現場被扣押，過去沒有人能統一處理。[團體帳號](https://vessel.anoni.net/for-groups/)讓一位同仁擔任負責人，不需要 email 或姓名就能替大家發放帳號，手機遺失或遭扣押時，可以立刻撤銷那台裝置。負責人也可以請同仁在出國前後檢測手機，同仁可以拒絕，同意之後負責人也只看得到判斷結果，看不到同仁連過哪些網站。團體帳號跟個人帳號一樣不收費，目前正在招募首輪試用的團體。
+
+<figure markdown="span">
+    <a href="https://vessel.anoni.net/for-groups/" target="_blank">
+        <img src="https://assets.anoni.net/newsletter/newsletter-vessel-group-needs-zh-c6903f48.png"
+            alt="團體帳號負責人頁面的需要處理清單，列出擋下的惡意網站偏多、建立之後還沒連上過、設定需要更新的裝置，每一列旁邊有複製訊息的按鈕" class="shot shot-narrow">
+    </a>
+    <figcaption>負責人頁面的「需要處理」清單，可以直接複製說明給同仁。</figcaption>
+</figure>
 
 ## 不用交出身分的討論空間
 
