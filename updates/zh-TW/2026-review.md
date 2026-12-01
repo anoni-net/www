@@ -80,13 +80,17 @@ kind: update
 
 台灣有 45% 的網路使用者在行動網路上，用來記錄網路封鎖的測量，卻只有 4% 來自行動網路。如果哪天行動網路上發生封鎖，幾乎不會留下紀錄。這是我們在第一期觀測季報裡看到、一直放在心上的數字。
 
-<!-- rq-types@2026-q3 -->
-
 這個缺口靠一般人的手機就能補上。8 月 13 日北部行動網路降速演練那天，我們號召大家用手機記錄，有 47 支手機參與（結果見[行動網路降速演練的 OONI 量測結果](/articles/ooni-mobile-throttle-results/)）。
 
 2023 年我們發過一期網路觀察報告，之後就停在那一期。資料要持續累積才看得出變化，2026 年 10 月起，我們改成每三個月一期的[觀測季報](/projects/reports/)，範圍也從台灣擴大到東亞、東南亞與南亞，第四季的季報預計 1 月中發布。
 
-<!-- region-map -->
+<figure markdown="span">
+    <a href="/projects/reports/2026-q3/" target="_blank">
+        <img src="https://assets.anoni.net/reports/2026-q3-og-zh-tw-75c2d8bb.png"
+            alt="anoni.net 觀測季報 2026 Q3 的分享卡，深色底上大字寫著 2026 Q3，副標題是臺灣與亞洲 7 個地區的 Tor 中繼節點與 OONI 觀測，右側是觀測地區的地圖" class="shot">
+    </a>
+    <figcaption>第一期觀測季報，整理 2026 年第三季台灣與鄰近地區的觀測資料。</figcaption>
+</figure>
 
 ## 停在開頭的新聞
 
