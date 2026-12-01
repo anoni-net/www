@@ -51,10 +51,10 @@ kind: update
 
 <figure markdown="span">
     <a href="/events/coscup-2026/" target="_blank">
-        <img src="https://assets.anoni.net/updates/coscup-2026-nz-tor-relay-c322c04c.webp"
-            alt="COSCUP 2026 匿名網路社群議程軌的錄影畫面，左邊是簡報封面「在學校種洋蔥？臺師大 Tor 節點建立實務與 EFF Tor University Challenge 經驗談」，右邊是開場時 Toomore 與 NZ 對談的視訊畫面" class="shot">
+        <img src="https://assets.anoni.net/updates/coscup-2026-nz-tor-relay-83567d0d.webp"
+            alt="COSCUP 2026 匿名網路社群議程軌的錄影畫面，左邊是簡報封面「在學校種洋蔥？臺師大 Tor 節點建立實務與 EFF Tor University Challenge 經驗談」，右邊是 NZ 笑著開場的視訊畫面" class="shot">
     </a>
-    <figcaption>COSCUP 2026 上 NZ 那一場的開場，我們先聊了一下才進入正題。</figcaption>
+    <figcaption>COSCUP 2026 上 NZ 那一場，開場時我們先聊了一下才進入正題。</figcaption>
 </figure>
 
 ## 連不上的 VPN
