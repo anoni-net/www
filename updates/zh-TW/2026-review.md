@@ -167,7 +167,7 @@ kind: update
 
 ## 有了正體中文的工具
 
-有一套好工具，介面卻沒有自己讀得懂的語言，很多人就不會用。CryptPad 是少數連伺服器都看不到內容的線上協作工具，過去介面只有英文與簡體中文。社群從 2023 年底開始在上游翻譯，花了兩年半，CryptPad 2026.5.0 終於內建正體中文（見 [CryptPad 2026.5.0 上線](/updates/2026/05/2026-cryptpad-zh-hant/)）。現在打開 Tor Browser、Tails 或 OONI Probe，介面也多半已經是正體中文，由各地的譯者一起完成。我們也寫了一套小工具，在這些翻譯平台上同步字串、套用統一的術語表，並檢查漏掉的變數與壞掉的連結。還沒補上的地方也不少，OONI Run 與 OONI 檢測清單編輯器還沒有正體中文，Tails 網站的文件也只翻了一成多。謝謝這兩年半一起翻譯、校對的每一位。
+有一套好工具，介面卻沒有自己讀得懂的語言，很多人就不會用。CryptPad 是少數連伺服器都看不到內容的線上協作工具，過去介面只有英文與簡體中文。社群從 2023 年底開始在上游翻譯，花了兩年半，CryptPad 2026.5.0 終於內建正體中文（見 [CryptPad 2026.5.0 上線](/updates/2026/05/2026-cryptpad-zh-hant/)）。
 
 <figure markdown="span">
     <a href="https://cryptpad.anoni.net/" target="_blank">
@@ -176,6 +176,12 @@ kind: update
     </a>
     <figcaption>社群自架的 cryptpad.anoni.net，介面切換成正體中文的 Drive 首頁。</figcaption>
 </figure>
+
+現在打開 Tor Browser、Tails 或 OONI Probe，介面也多半已經是正體中文，由各地的譯者一起完成。我們也寫了一套小工具，在這些翻譯平台上同步字串、套用統一的術語表，並檢查漏掉的變數與壞掉的連結。
+
+還沒補上的地方也不少，OONI Run 與 OONI 檢測清單編輯器還沒有正體中文，Tails 網站的文件也只翻了一成多。
+
+謝謝這兩年半一起翻譯、校對的每一位。
 
 ## 我們自己犯的翻譯錯誤
 
