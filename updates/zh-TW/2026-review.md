@@ -47,14 +47,14 @@ kind: update
 
 學術網路的頻寬穩定，在全球的 Tor 網路裡一直是重要的支柱。台灣第一個校園的 Tor 中繼，2025 年 11 月在臺師大資工系上線，由社群夥伴 NZ 跟學校溝通、走完行政流程架設起來。架設的過程裡，技術設定反而單純，最花時間的是跟學校溝通，讓學校能向上交代。
 
-2026 年 3 月，Tor Project 的部落格刊出我們對 NZ 的訪談（[Setting Up a Tor Relay at National Taiwan Normal University](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)）。我們不希望每一所學校的學生都從零開始摸索，5 月和 NZ 一起把當時的計畫書、溝通信件、技術設定與校方常問的問題，整理成提案、架設 SOP 與給校方的 FAQ 三份範本，其他學校可以改寫後沿用（見[Tor Relay 校園建立](/join/relay-on-campus/)）。8 月的 COSCUP，NZ 也把這段經驗分享給更多人。
+2026 年 3 月，Tor Project 的部落格刊出我們對 NZ 的訪談（[Setting Up a Tor Relay at National Taiwan Normal University](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)）。我們不希望每一所學校的學生都從零開始摸索，5 月和 NZ 一起把當時的計畫書、溝通信件、技術設定與校方常問的問題，整理成提案、架設 SOP 與給校方的 FAQ 三份範本，其他學校可以改寫後沿用（見[Tor Relay 校園建立](/join/relay-on-campus/)）。8 月的 COSCUP，NZ 也把這段經驗分享給更多人，從為什麼校園適合架設 Tor 中繼、跟學校溝通的行政流程，談到上線之後的迴響（[錄影](https://drive.google.com/file/d/1bAzgU6rSNg9hXSrDhDIXYd4PM-P8Dxte/view?usp=sharing)約 40 分鐘，另有[簡報（PDF）](https://assets.anoni.net/event/coscup-2026/nz-tor-relay-on-campus.pdf)）。
 
 <figure markdown="span">
-    <a href="/events/coscup-2026/" target="_blank">
+    <a href="https://drive.google.com/file/d/1bAzgU6rSNg9hXSrDhDIXYd4PM-P8Dxte/view?usp=sharing" target="_blank">
         <img src="https://assets.anoni.net/updates/coscup-2026-nz-tor-relay-83567d0d.webp"
             alt="COSCUP 2026 匿名網路社群議程軌的錄影畫面，左邊是簡報封面「在學校種洋蔥？臺師大 Tor 節點建立實務與 EFF Tor University Challenge 經驗談」，右邊是 NZ 笑著開場的視訊畫面" class="shot">
     </a>
-    <figcaption>COSCUP 2026 上 NZ 那一場，開場時我們先聊了一下才進入正題。</figcaption>
+    <figcaption>COSCUP 2026 上 NZ 那一場，開場時我們先聊了一下才進入正題，點圖可以觀看錄影。</figcaption>
 </figure>
 
 ## 連不上的 VPN
