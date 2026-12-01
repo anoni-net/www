@@ -179,7 +179,9 @@ kind: update
 
 這一年我們也翻譯了 [InterSecLab](https://interseclab.org/) 的報告，記錄中國的審查技術如何賣到其他國家。5 月的 [MADLink](/library/interseclab-madlink/) 寫到台灣上市公司凌華科技的設備出現在其中，7 月我們與台灣人權促進會、InterSecLab 一起辦了分享會，討論台灣企業在出口管制上的灰色地帶（見台權會的[側記](https://www.tahr.org.tw/news/20260814/)）。
 
-10 月，我們回頭重新對照 2025 年釋出的[網路政變](/library/interseclab-network-coup/)譯文，才發現自己漏譯、誤譯了幾處會影響判斷的內容。讀舊版的人可能以為 Tor 已經被攻破，也不知道沒有加密的連線連密碼都會被攔截。其中一處誤譯，就跟我們營運的 WebTunnel 有關，報告寫的是與 Geedge 關係密切的實驗室在研究如何封鎖 WebTunnel，舊譯文卻寫成研究證明 WebTunnel 有效。錯是我們自己犯的，所以八章全部重新翻譯，更正的地方也全部寫了出來（見[網路政變報告的全文重譯](docs:blog/2026/10/interseclab-coup-retranslation/)）。
+10 月，我們回頭重新對照 2025 年釋出的[網路政變](/library/interseclab-network-coup/)譯文，才發現自己漏譯、誤譯了幾處會影響判斷的內容。讀舊版的人可能以為 Tor 已經被攻破，也不知道沒有加密的連線連密碼都會被攔截。
+
+其中一處誤譯，就跟我們營運的 WebTunnel 有關，報告寫的是與 Geedge 關係密切的實驗室在研究如何封鎖 WebTunnel，舊譯文卻寫成研究證明 WebTunnel 有效。錯是我們自己犯的，所以八章全部重新翻譯，更正的地方也全部寫了出來（見[網路政變報告的全文重譯](docs:blog/2026/10/interseclab-coup-retranslation/)）。
 
 <figure markdown="span">
     <a href="/library/interseclab-network-coup/" target="_blank">
