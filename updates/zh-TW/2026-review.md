@@ -157,7 +157,9 @@ kind: update
     </a>
 </figure>
 
-報導也常停在事情的開頭，法案後來有沒有通過、功能有沒有正式推出，常常沒人再寫。所以我們在發布時就記下回頭查證的日期，例如涉及加密通訊的[加拿大 C-22 合法存取法案](https://anoni.net/news/2026/10/canada-c22-lawful-access/)，就排定在 10 月底回頭查審議的進度，後來也接著寫了[參議院二讀](https://anoni.net/news/2026/10/canada-c22-senate-debate/)與[委員會審查](https://anoni.net/news/2026/11/canada-c22-senate-committee/)兩篇後續。網站上另有[導讀歷史](https://anoni.net/news/history/)，每天回看同一天發生過的一件隱私事件。每年到了同一天，我們會在同一頁再補上一段，幾年之後，就能看到一件事跟現在的距離如何變化。
+報導也常停在事情的開頭，法案後來有沒有通過、功能有沒有正式推出，常常沒人再寫。所以我們在發布時就記下回頭查證的日期，例如涉及加密通訊的[加拿大 C-22 合法存取法案](https://anoni.net/news/2026/10/canada-c22-lawful-access/)，就排定在 10 月底回頭查審議的進度，後來也接著寫了[參議院二讀](https://anoni.net/news/2026/10/canada-c22-senate-debate/)與[委員會審查](https://anoni.net/news/2026/11/canada-c22-senate-committee/)兩篇後續。
+
+網站上另有[導讀歷史](https://anoni.net/news/history/)，每天回看同一天發生過的一件隱私事件。每年到了同一天，我們會在同一頁再補上一段，幾年之後，就能看到一件事跟現在的距離如何變化。
 
 一般的導讀整理各方的說法，不評判誰對。有時好幾則新聞指向同一個變化，一篇導讀寫不完，也需要有人寫出自己的看法，所以 11 月我們開始刊登由作者署名的專欄。第一篇〈[AI 時代開源專案收緊的外部貢獻入口](https://anoni.net/news/2026/11/open-source-contributions-ai/)〉，從 AI 讓修改變得容易、維護者的待審清單被大量投稿塞滿寫起，談到我們每天按下 Tor Browser 或 Signal 的更新時，背後是哪些人在維護。專欄也歡迎你投稿，不必是技術專家，可以用筆名，三種語言都可以寫（題目與投稿方式見[投稿專欄](https://anoni.net/news/contribute/)）。
 
