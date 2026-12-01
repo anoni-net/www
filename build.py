@@ -61,6 +61,8 @@ CACHE = ROOT / ".cache"
 #   news:about/           → 新聞導讀同語系的頁面
 HREF = re.compile(r'(href|src)="([^"]*)"')
 PLACEHOLDER = re.compile(r"<!--\s*(\w[\w-]*)\s*-->")
+# 社群動態引用季報的圖表：<!-- rq-<名稱>@<季度> -->
+REPORT_CHART = re.compile(r"<!--\s*(rq-[\w-]+)@(\d{4}-q[1-4])\s*-->")
 # 寫在 Markdown 原始 HTML 裡的圖示，例如 <span class="ic">ICON:upload-outline</span>
 ICON_REF = re.compile(r"ICON:([a-z0-9-]+)")
 # 從文件站搬過來的頁面，圖示寫成 <i data-icon="名稱"></i>（見 tools/import_from_docs.py）
@@ -1035,10 +1037,26 @@ class Site:
         return (f'<figure class="rmap-fig">{svg}<figcaption><span class="lg">{legend}</span>'
                 f'{note or L["map_note_post"]}</figcaption></figure>')
 
+    def fill_report_charts(self, body_html: str, lang: Lang, target: dict, where: str) -> str:
+        """社群動態裡的 <!-- rq-types@2026-q3 -->，嵌入那一期季報的同一張圖表。"""
+        cache: dict[str, dict] = {}
+
+        def repl(m: re.Match) -> str:
+            name, slug = m[1], m[2]
+            if slug not in cache:
+                if not (ROOT / "data" / "reports" / f"{slug}.json").exists():
+                    raise SystemExit(f"{where}：沒有 {slug} 這一期季報的數字（data/reports/{slug}.json）")
+                cache[slug] = self.report_parts(lang, target, slug)[0]
+            if name not in cache[slug]:
+                raise SystemExit(f"{where}：季報沒有名為 {name} 的圖表（REPORT_BLOCKS）")
+            return cache[slug][name]
+        return REPORT_CHART.sub(repl, body_html)
+
     def build_posts(self, lang: Lang, target: dict, out: Path) -> None:
         for post in self.posts[lang.code]:
             where = f"updates/{lang.code}/{post.slug}"
             body_html = ICON_TAG.sub(lambda m: icon(m[1]), render_markdown(post.body))
+            body_html = self.fill_report_charts(body_html, lang, target, where)
             if "<!-- region-map -->" in body_html:
                 body_html = body_html.replace("<!-- region-map -->", self.region_map_figure(lang))
             body_html = self.localize(body_html, lang)
@@ -1077,25 +1095,36 @@ class Site:
             self_url=f"{target['base']}{lang.prefix}/updates/feed.xml")
         self.write(out / lang.prefix.lstrip("/") / "updates" / "feed.xml", feed, target)
 
-    def build_reports(self, lang: Lang, target: dict, out: Path, blocks: dict) -> None:
-        """每一期季報一頁，圖表從 data/reports/<季度>.json 畫，同一期的數字三個語系共用。"""
+    def report_labels(self, lang: Lang) -> dict:
+        conf = self.data.get("reports", {})
+        pick = lambda value: value[lang.code] if isinstance(value, dict) else value  # noqa: E731
+        return {k: pick(v) for k, v in conf.get("labels", {}).items()}
+
+    def report_parts(self, lang: Lang, target: dict, slug: str) -> tuple[dict, dict, dict]:
+        """一期季報的圖表區塊 rq-<名稱>，季報頁與社群動態共用。回傳區塊、原始數字與 view。"""
         conf = self.data.get("reports", {})
         labels = conf.get("labels", {})
         pick = lambda value: value[lang.code] if isinstance(value, dict) else value  # noqa: E731
-        L = {k: pick(v) for k, v in labels.items()}
+        L = self.report_labels(lang)
         cname = {c["code"]: pick(c["name"]) for c in self.data["pulse"]["countries"]}
         # 名詞說明的反引號排成 code，其餘照字面輸出
         glossary = [{"term": pick(g["term"]),
                      "desc": Markup(re.sub(r"`([^`]+)`", r"<code>\1</code>", str(html.escape(pick(g["desc"])))))}
                     for g in conf.get("glossary", [])]
+        data = reports.load(ROOT, slug)
+        v = reports.view(ROOT, data, labels, pick, data["names"])
+        module = self.env.get_template("_report.html.j2").make_module(
+            {**self.context(lang, target), "v": v, "L": L, "cname": cname, "cc": data["ooni"]["cc"],
+             "G": glossary})
+        parts = {f"rq-{n.replace('_', '-')}": str(getattr(module, n)()) for n in REPORT_BLOCKS}
+        return parts, data, v
+
+    def build_reports(self, lang: Lang, target: dict, out: Path, blocks: dict) -> None:
+        """每一期季報一頁，圖表從 data/reports/<季度>.json 畫，同一期的數字三個語系共用。"""
+        L = self.report_labels(lang)
         for rep in self.reports[lang.code]:
             where = f"reports/{lang.code}/{rep.slug}.md"
-            data = reports.load(ROOT, rep.slug)
-            v = reports.view(ROOT, data, labels, pick, data["names"])
-            module = self.env.get_template("_report.html.j2").make_module(
-                {**self.context(lang, target), "v": v, "L": L, "cname": cname, "cc": data["ooni"]["cc"],
-                 "G": glossary})
-            parts = {f"rq-{n.replace('_', '-')}": str(getattr(module, n)()) for n in REPORT_BLOCKS}
+            parts, data, v = self.report_parts(lang, target, rep.slug)
             # 季報的地圖只上色那一期比較的地區，之後新增的地區不算進去
             parts["region-map"] = self.region_map_figure(lang, data["countries"], L.get("map_note"))
             body_html = self.fill_blocks(render_markdown(rep.body), {**blocks, **parts}, where)
