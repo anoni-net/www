@@ -195,7 +195,7 @@ kind: update
 
 這一年的程式與文件，是好幾位夥伴一起寫的，文件站有六位、Tor 中繼觀測有四位、Vessel 與隱私推理遊戲各有三位夥伴留下了修改的紀錄。
 
-也謝謝 ETHTaipei 合辦 COSCUP 的匿名支付場次，讓更多人開始認識這個題目。謝謝台灣人權促進會與 InterSecLab 一起辦分享會，台灣企業在出口管制上的灰色地帶，有了公開討論的場合。謝謝在田間學邀請我們主講數位安全課，Greenhost 協助 Vessel 開通台北機房，Tor Project 刊出臺師大中繼的訪談，`citizenlab/test-lists` 的維護者合併了我們送出的台灣網站。謝謝 NZ 把臺師大的經驗整理成範本，也謝謝 g0v 黑客松讓匿名支付有了第一次公開討論。
+也謝謝 ETHTaipei 合辦 COSCUP 的匿名支付場次，讓更多人開始認識這個題目。謝謝台灣人權促進會與 InterSecLab 一起辦[分享會](https://www.tahr.org.tw/event/20260618/)，台灣企業在出口管制上的灰色地帶，有了公開討論的場合。謝謝在田間學邀請我們主講[數位安全課](https://tian-jian.org/tj-field-school/event/digital-privacy/)，Greenhost 協助 Vessel 開通台北機房，Tor Project 刊出臺師大中繼的訪談，`citizenlab/test-lists` 的維護者合併了我們送出的台灣網站。謝謝 NZ 把臺師大的經驗整理成範本，也謝謝 g0v 黑客松讓匿名支付有了第一次公開討論。
 
 ## 寫在最後
 
