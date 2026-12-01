@@ -49,6 +49,14 @@ kind: update
 
 2026 年 3 月，Tor Project 的部落格刊出我們對 NZ 的訪談（[Setting Up a Tor Relay at National Taiwan Normal University](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)）。我們不希望每一所學校的學生都從零開始摸索，5 月和 NZ 一起把當時的計畫書、溝通信件、技術設定與校方常問的問題，整理成提案、架設 SOP 與給校方的 FAQ 三份範本，其他學校可以改寫後沿用（見[Tor Relay 校園建立](/join/relay-on-campus/)）。8 月的 COSCUP，NZ 也把這段經驗分享給更多人。
 
+<figure markdown="span">
+    <a href="/events/coscup-2026/" target="_blank">
+        <img src="https://assets.anoni.net/updates/coscup-2026-nz-tor-relay-c322c04c.webp"
+            alt="COSCUP 2026 匿名網路社群議程軌的錄影畫面，左邊是簡報封面「在學校種洋蔥？臺師大 Tor 節點建立實務與 EFF Tor University Challenge 經驗談」，右邊是開場時 Toomore 與 NZ 對談的視訊畫面" class="shot">
+    </a>
+    <figcaption>COSCUP 2026 上 NZ 那一場的開場，我們先聊了一下才進入正題。</figcaption>
+</figure>
+
 ## 連不上的 VPN
 
 在學校、旅館或國外，常用的 VPN 不一定連得上，遇到問題也不容易找到人問。10 月底我們開始營運社群的 VPN 服務 [Vessel](https://vessel.anoni.net/)，給身邊需要的人使用。連線經過偽裝，比較不容易被擋，有問題也找得到人。帳號是一組隨機的號碼，不用留 email，也不收費。裝置的金鑰在你的瀏覽器裡產生，私鑰不會送到我們的伺服器。我們也照實寫明，節點看得到你連往哪些網站，Vessel 不提供匿名，需要匿名的時候請用 Tor Browser。
