@@ -181,8 +181,6 @@ kind: update
 
 還沒補上的地方也不少，OONI Run 與 OONI 檢測清單編輯器還沒有正體中文，Tails 網站的文件也只翻了一成多。
 
-謝謝這兩年半一起翻譯、校對的每一位。
-
 ## 我們自己犯的翻譯錯誤
 
 這一年我們也翻譯了 [InterSecLab](https://interseclab.org/) 的報告，記錄中國的審查技術如何賣到其他國家。5 月的 [MADLink](/library/interseclab-madlink/) 寫到台灣上市公司凌華科技的設備出現在其中，7 月我們與台灣人權促進會、InterSecLab 一起辦了分享會，討論台灣企業在出口管制上的灰色地帶（見台權會的[側記](https://www.tahr.org.tw/news/20260814/)）。
