@@ -195,7 +195,7 @@ kind: update
 
 這一年的程式與文件，是好幾位夥伴一起寫的，文件站有六位、Tor 中繼觀測有四位、Vessel 與隱私推理遊戲各有三位夥伴留下了修改的紀錄。
 
-也謝謝 ETHTaipei 合辦 COSCUP 的匿名支付場次，讓更多人開始認識這個題目。謝謝台灣人權促進會與 InterSecLab 一起辦[分享會](https://www.tahr.org.tw/event/20260618/)，台灣企業在出口管制上的灰色地帶，有了公開討論的場合。謝謝台灣新聞記者協會在「台灣媒體戰時應變計畫」的[媒體韌性工作坊](https://www.journalistrights.org.tw/focus/%E6%89%93%E9%80%A0%E6%88%B0%E6%99%82%E7%A4%BE%E6%9C%83%E9%9F%8C%E6%80%A7-%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E%E8%A8%98%E8%80%85%E5%8D%94%E6%9C%83%E5%95%9F%E5%8B%95%E7%82%BA%E6%9C%9F%E4%B8%80%E5%B9%B4/)，邀請我們分享記者與消息來源的數位安全。謝謝在田間學邀請我們主講[數位安全課](https://tian-jian.org/tj-field-school/event/digital-privacy/)，Greenhost 協助 Vessel 開通台北機房，Tor Project 刊出臺師大中繼的[訪談](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)，`citizenlab/test-lists` 的維護者合併了我們送出的台灣網站。謝謝 NZ 把臺師大的經驗整理成範本，也謝謝 g0v 黑客松讓匿名支付有了第一次公開討論。
+也謝謝 ETHTaipei 合辦 COSCUP 的匿名支付場次，讓更多人開始認識這個題目。謝謝台灣人權促進會與 InterSecLab 一起辦[分享會](https://www.tahr.org.tw/event/20260618/)，台灣企業在出口管制上的灰色地帶，有了公開討論的場合。謝謝台灣新聞記者協會在[台灣媒體戰時應變計畫](https://www.journalistrights.org.tw/focus/%E6%89%93%E9%80%A0%E6%88%B0%E6%99%82%E7%A4%BE%E6%9C%83%E9%9F%8C%E6%80%A7-%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E%E8%A8%98%E8%80%85%E5%8D%94%E6%9C%83%E5%95%9F%E5%8B%95%E7%82%BA%E6%9C%9F%E4%B8%80%E5%B9%B4/)的[媒體韌性工作坊](https://www.accupass.com/event/2609030628141556419953)，邀請我們分享記者與消息來源的數位安全。謝謝在田間學邀請我們主講[數位安全課](https://tian-jian.org/tj-field-school/event/digital-privacy/)，Greenhost 協助 Vessel 開通台北機房，Tor Project 刊出臺師大中繼的[訪談](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)，`citizenlab/test-lists` 的維護者合併了我們送出的台灣網站。謝謝 NZ 把臺師大的經驗整理成範本，也謝謝 g0v 黑客松讓匿名支付有了第一次公開討論。
 
 ## 寫在最後
 
