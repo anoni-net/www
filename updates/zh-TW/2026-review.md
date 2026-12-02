@@ -189,6 +189,10 @@ Gears 能讓檔案不離開你的裝置，但裝置或瀏覽器本身如果已�
 
 第一篇〈[AI 時代開源專案收緊的外部貢獻入口](https://anoni.net/news/2026/11/open-source-contributions-ai/)〉，從 AI 讓修改變得容易、維護者的待審清單被大量投稿塞滿寫起，談到我們每天按下 Tor Browser 或 Signal 的更新時，背後是哪些人在維護。專欄也歡迎你投稿，不必是技術專家，可以用筆名，三種語言都可以寫（題目與投稿方式見[投稿專欄](https://anoni.net/news/contribute/)）。
 
+9 月，Anthropic 發布的 AI 濫用報告寫到台灣，我們在文件站整理了[報告裡與台灣有關的段落](docs:blog/2026/09/2026-anthropic-threat-report-taiwan/)。端傳媒的記者也來訪問我們，在〈[監控、殺豬盤、非法蒸餾：如何理解 Anthropic 的 AI 濫用報告？](https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/)〉裡，我們談到這份報告更像是案例分享，也談到一個更根本的問題，誰來監督掌握大量用戶資料的 AI 公司。
+
+端傳媒也把這個題目做成了一集 [Podcast](https://podcasts.apple.com/tw/podcast/%E6%97%A2%E6%98%AF%E9%81%B8%E6%89%8B%E5%8F%88%E6%98%AF%E8%A3%81%E5%88%A4-%E8%A7%A3%E8%AE%80anthropic%E7%9A%84ai%E6%BF%AB%E7%94%A8%E5%A0%B1%E5%91%8A/id1572879315?i=1000793624248)。
+
 ## 有了正體中文的工具
 
 有一套好工具，介面卻沒有自己讀得懂的語言，很多人就不會用。CryptPad 是少數連伺服器都看不到內容的線上協作工具，過去介面只有英文與簡體中文。社群從 2023 年底開始在上游翻譯，花了兩年半，CryptPad 2026.5.0 終於內建正體中文（見 [CryptPad 2026.5.0 上線](/updates/2026/05/2026-cryptpad-zh-hant/)）。
@@ -265,7 +269,7 @@ Gears 能讓檔案不離開你的裝置，但裝置或瀏覽器本身如果已�
 
 謝謝台灣人權促進會與 InterSecLab 一起辦[分享會](https://www.tahr.org.tw/event/20260618/)，台灣企業在出口管制上的灰色地帶，有了公開討論的場合。
 
-謝謝台灣新聞記者協會在[台灣媒體戰時應變計畫](https://www.journalistrights.org.tw/focus/%E6%89%93%E9%80%A0%E6%88%B0%E6%99%82%E7%A4%BE%E6%9C%83%E9%9F%8C%E6%80%A7-%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E%E8%A8%98%E8%80%85%E5%8D%94%E6%9C%83%E5%95%9F%E5%8B%95%E7%82%BA%E6%9C%9F%E4%B8%80%E5%B9%B4/)的[媒體韌性工作坊](https://www.accupass.com/event/2609030628141556419953)，邀請我們分享記者與消息來源的數位安全，也謝謝在田間學邀請我們主講[數位安全課](https://tian-jian.org/tj-field-school/event/digital-privacy/)。
+謝謝台灣新聞記者協會在[台灣媒體戰時應變計畫](https://www.journalistrights.org.tw/focus/%E6%89%93%E9%80%A0%E6%88%B0%E6%99%82%E7%A4%BE%E6%9C%83%E9%9F%8C%E6%80%A7-%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E%E8%A8%98%E8%80%85%E5%8D%94%E6%9C%83%E5%95%9F%E5%8B%95%E7%82%BA%E6%9C%9F%E4%B8%80%E5%B9%B4/)的[媒體韌性工作坊](https://www.accupass.com/event/2609030628141556419953)，邀請我們分享記者與消息來源的數位安全，也謝謝在田間學邀請我們主講[數位安全課](https://tian-jian.org/tj-field-school/event/digital-privacy/)。謝謝端傳媒的訪問，把 AI 公司由誰監督的問題帶給更多讀者。
 
 謝謝臺師大資工系的教授與教職員，讓台灣第一個校園的 Tor 中繼得以上線，謝謝 NZ 把這段經驗整理成[範本](/join/relay-on-campus/)，也謝謝 Tor Project 刊出這篇[訪談](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)。
 
