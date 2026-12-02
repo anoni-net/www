@@ -81,7 +81,7 @@ kind: update
 
 <figure markdown="span">
     <a href="https://vessel.anoni.net/zh-cn/" target="_blank">
-        <img src="https://assets.anoni.net/newsletter/newsletter-vessel-overview-zh-tw-orig-59490d4a.png"
+        <img src="https://assets.anoni.net/newsletter/newsletter-vessel-overview-zh-cn-2400-ac89732a.png"
             alt="等角投影的蓝图样式示意图。你和身边的人的设备避开流量检查，直接或经台北入口连到台北、东京与新加坡的节点，再经过列有诈骗网站的过滤名单，连到互联网" class="shot">
     </a>
 </figure>
