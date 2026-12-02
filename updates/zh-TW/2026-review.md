@@ -116,6 +116,8 @@ kind: update
 
 在社群用 118 段測試文字做的評測裡，只靠固定的規則能找出 22% 的個資，在裝置上加上開源模型之後可以找出 85%。剩下的仍要靠你自己檢查，你的檔案也不一定有同樣的結果。
 
+Gears 能讓檔案不離開你的裝置，但裝置或瀏覽器本身如果已經被入侵，檔案留在手邊也不安全。
+
 <figure markdown="span">
     <a href="https://anoni.net/gears/" target="_blank">
         <img src="https://assets.anoni.net/www/articles/gears-local-first-1.zh-TW-0a4cfd98.webp"
@@ -124,7 +126,7 @@ kind: update
     <figcaption>Gears 的桌面，工具依處境分成交出去之前、安全地傳送、檢查收到的三組。</figcaption>
 </figure>
 
-坦白說，Gears 已經開發了一段時間，網站也可以直接使用，我們卻一直還沒有正式發布。我想先聽到更多人實際用過的感想。如果裝置或瀏覽器本身已經被入侵，在本機處理也保護不了你的檔案，處理真正敏感的檔案時請特別留意。
+坦白說，Gears 已經開發了一段時間，網站也可以直接使用，我們卻一直還沒有正式發布。我想先聽到更多人實際用過的感想。
 
 ## 記不住的隱私清單
 
