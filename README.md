@@ -70,6 +70,8 @@ IPFS 版本給 anoni.net 的 IPFS 鏡像用（toomore/anoni-net-ws#422），整�
 
 列表上每一則可以帶一個標籤：`新增`（專案或服務上線）、`活動`（活動公告與回顧）、`更新`（工作進度），顏色照品牌素材頁的「公告 tag」。在 front matter 寫 `kind: new`、`event` 或 `update`。社群的觀點、立場與經驗不加標籤，`kind` 不寫。
 
+動態裡可以嵌入觀測季報的圖表，寫成 `<!-- rq-types@2026-q3 -->`，`@` 前面是季報的區塊名稱（`REPORT_BLOCKS`），後面是季度，圖表與那一期季報頁上的同一張一樣，從 `data/reports/<季度>.json` 畫出來。名稱或季度不存在時建置會停下來。
+
 寫給技術讀者的分析與翻譯導讀放在下方的「技術文章」。寫給一般讀者的翻譯、分析、在地觀察與文件站自己的更新回顧，照樣發在文件站的部落格。
 
 ## 技術文章
@@ -354,6 +356,8 @@ Community announcements go in `updates/<locale>/`, one Markdown file per post. T
 The `/updates/` list, the "latest updates" section on the home page and each locale's RSS feed (`/updates/feed.xml`) are all generated from `updates/`. The community posts published on the docs site's blog before 2026-10 have all moved here; see the note on moving posts under "Deployment" below.
 
 Each entry can carry a tag: `New` (a project or service going live), `Event` (event announcements and recaps) or `Update` (progress reports), coloured as the announcement tags on the brand assets page specify. Posts set `kind: new`, `event` or `update` in their front matter. Posts sharing the community's views, positions or experience carry no tag and leave `kind` out.
+
+A post can embed a chart from a quarterly report by writing `<!-- rq-types@2026-q3 -->`: the report block name (`REPORT_BLOCKS`) before the `@` and the quarter after it. The chart is the same one shown on that quarter's report page, drawn from `data/reports/<quarter>.json`, and the build stops if the name or the quarter does not exist.
 
 Analyses and research guides written for technical readers go in "Articles" below. Translations, analysis and regional observations for a general audience, plus the docs site's own update reviews, are still published on the docs site's blog.
 
