@@ -154,7 +154,7 @@ Gears 能讓檔案不離開你的裝置，但裝置或瀏覽器本身如果已�
 
 這個缺口靠一般人的手機就能補上。8 月 13 日北部行動網路降速演練那天，我們號召大家用手機記錄，有 47 支手機參與（結果見[行動網路降速演練的 OONI 量測結果](/articles/ooni-mobile-throttle-results/)）。社群的 [OONI Run 連結](https://run.ooni.org/v2/10328)在第三季送出的測量，也是上一季的 2.2 倍。
 
-我們也希望台灣發生的封鎖，能被國際的研究者看見。所以我們把 74 個台灣網站補進國際上用來檢測封鎖的[清單](https://github.com/citizenlab/test-lists/pull/2267)，也把台灣封鎖網站時留下的[特徵](https://github.com/ooni/blocking-fingerprints/pull/23)送到上游，目前還在等待審查。在那之前，OONI 上還看不到任何一筆台灣國家層級的確認封鎖。
+我們也希望台灣發生的封鎖，能被國際的研究者看見。所以我們把 74 個台灣網站補進國際上用來檢測封鎖的[清單](https://github.com/citizenlab/test-lists/pull/2267)，也把台灣封鎖網站時留下的[特徵](https://github.com/ooni/blocking-fingerprints/pull/23)送到上游，特徵這一份目前還在等待審查。在那之前，OONI 上還看不到任何一筆台灣國家層級的確認封鎖。
 
 2023 年我們發過一期網路觀察報告，之後就停在那一期。資料要持續累積才看得出變化，2026 年 10 月起，我們改成每三個月一期的[觀測季報](/projects/reports/)，範圍也從台灣擴大到香港、澳門、日本、南韓、東南亞與南亞，第四季的季報預計 2027 年 1 月中發布。
 
