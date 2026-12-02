@@ -191,6 +191,14 @@ Gears 能讓檔案不離開你的裝置，但裝置或瀏覽器本身如果已�
 
 9 月，Anthropic 發布的 AI 濫用報告寫到台灣，我們在文件站整理了[報告裡與台灣有關的段落](docs:blog/2026/09/2026-anthropic-threat-report-taiwan/)。端傳媒的記者也來訪問我們，在〈[監控、殺豬盤、非法蒸餾：如何理解 Anthropic 的 AI 濫用報告？](https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/)〉裡，我們談到這份報告更像是案例分享，也談到一個更根本的問題，誰來監督掌握大量用戶資料的 AI 公司。
 
+<figure markdown="span">
+    <a href="https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/" target="_blank">
+        <img src="https://assets.anoni.net/updates/initium-anthropic-report-71b6ecc9.webp"
+            alt="端傳媒的報導頁面，標題是解讀：監控、殺豬盤、非法蒸餾，如何理解 Anthropic 的 AI 濫用報告？副標題寫著 Anthropic 同時是事件的調查者、資料的持有者，以及有相關商業利益的 AI 公司" class="shot">
+    </a>
+    <figcaption>端傳媒 2026 年 9 月 17 日的報導，點圖可以閱讀全文。</figcaption>
+</figure>
+
 端傳媒也把這個題目做成了一集 [Podcast](https://podcasts.apple.com/tw/podcast/%E6%97%A2%E6%98%AF%E9%81%B8%E6%89%8B%E5%8F%88%E6%98%AF%E8%A3%81%E5%88%A4-%E8%A7%A3%E8%AE%80anthropic%E7%9A%84ai%E6%BF%AB%E7%94%A8%E5%A0%B1%E5%91%8A/id1572879315?i=1000793624248)。
 
 ## 有了正體中文的工具
