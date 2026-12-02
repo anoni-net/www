@@ -307,13 +307,13 @@ Thank you to Greenhost for helping Vessel open the Taipei data centre, and to th
 
 ## Closing words
 
-Looking back, much of what happened this year began with something someone told us: the stories of disconnection we heard at the booth, players saying the cases were too easy, readers asking whether payment records would give away who they are. One by one, we turned what we heard into things we tried to do.
+Looking back, many of the things we did this year started from feedback: the stories of disconnection we heard at the booth, players saying the cases were too easy, readers asking whether payment records would give away who they are.
 
 There is also a lot we have not done well. Gears has not officially launched, anonymous payments have no answer yet, and our translations can be wrong.
 
 We will write separately about what we want to do in 2027, and you will receive it if you [subscribe to the newsletter](/contact/). News updates every day, and a new quarterly report comes out every three months.
 
-If you only have five minutes, please [write to us or find us on Matrix](/contact/) and tell us what network or privacy problems you or the people around you have run into lately. Much of this year began with a sentence like that.
+If you only have five minutes, please [write to us or find us on Matrix](/contact/) and tell us what network or privacy problems you or the people around you have run into lately.
 
 If you want to do more, translating, running a bridge or a campus Tor relay, or writing a column for News are all places to start. If you represent a group and would like to run a workshop or do research with us, or send local data upstream, please get in touch as well.
 
