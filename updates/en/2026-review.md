@@ -299,7 +299,7 @@ Thank you to TAHR and InterSecLab for holding the [sharing session](https://www.
 
 Thank you to the Association of Taiwan Journalists (ATJ) for inviting us to talk about digital security for journalists and their sources at the [media resilience workshop](https://www.accupass.com/event/2609030628141556419953) (in Chinese), part of its [wartime response plan for Taiwan's media](https://www.journalistrights.org.tw/focus/%E6%89%93%E9%80%A0%E6%88%B0%E6%99%82%E7%A4%BE%E6%9C%83%E9%9F%8C%E6%80%A7-%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E%E8%A8%98%E8%80%85%E5%8D%94%E6%9C%83%E5%95%9F%E5%8B%95%E7%82%BA%E6%9C%9F%E4%B8%80%E5%B9%B4/) (in Chinese).
 
-Thank you to TJ Field School, a course series run by Tian Jian, the Chinese-language publication of the China Media Project, for inviting us to teach a [digital security course](https://tian-jian.org/tj-field-school/event/digital-privacy/) (in Chinese). And thank you to Initium Media for the interview, which brought the question of who oversees AI companies to more readers.
+Thank you to TJ Field School (在田間學) for inviting us to teach a [digital security course](https://tian-jian.org/tj-field-school/event/digital-privacy/) (in Chinese). And thank you to Initium Media for the interview, which brought the question of who oversees AI companies to more readers.
 
 Thank you to the professors and staff of the Department of Computer Science and Information Engineering at NTNU for making Taiwan's first campus Tor relay possible, to NZ for turning the experience into [templates](/join/relay-on-campus/), and to the Tor Project for publishing the [interview](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/).
 
