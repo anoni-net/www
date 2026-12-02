@@ -208,14 +208,14 @@ You are welcome to submit a column too. You do not need to be a technical expert
         <img src="https://assets.anoni.net/updates/initium-anthropic-report-71b6ecc9.webp"
             alt="The Initium Media article page, headlined as an explainer on surveillance, pig-butchering scams and illicit distillation and how to understand Anthropic's AI misuse report, with a standfirst noting that Anthropic is at once the investigator of the incidents, the holder of the data and an AI company with commercial interests at stake" class="shot">
     </a>
-    <figcaption>Initium Media's article of 17 September 2026, in Chinese. Click the image to read it.</figcaption>
+    <figcaption>Initium Media's article of 17 September 2026, in Mandarin. Click the image to read it.</figcaption>
 </figure>
 
 In September, Anthropic's AI misuse report included cases involving Taiwan, and on the docs site we gathered [the parts of the report that relate to Taiwan](docs:blog/2026/09/2026-anthropic-threat-report-taiwan/). A journalist from Initium Media, a Chinese-language outlet, also interviewed us.
 
-In [Initium Media's article on the report](https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/) (in Chinese), we said the report reads more like a collection of case studies, and raised a more fundamental question: who oversees AI companies that hold large amounts of user data?
+In [Initium Media's article on the report](https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/) (in Mandarin), we said the report reads more like a collection of case studies, and raised a more fundamental question: who oversees AI companies that hold large amounts of user data?
 
-Initium Media also turned the topic into a [podcast episode](https://podcasts.apple.com/tw/podcast/%E6%97%A2%E6%98%AF%E9%81%B8%E6%89%8B%E5%8F%88%E6%98%AF%E8%A3%81%E5%88%A4-%E8%A7%A3%E8%AE%80anthropic%E7%9A%84ai%E6%BF%AB%E7%94%A8%E5%A0%B1%E5%91%8A/id1572879315?i=1000793624248) (in Chinese).
+Initium Media also turned the topic into a [podcast episode](https://podcasts.apple.com/tw/podcast/%E6%97%A2%E6%98%AF%E9%81%B8%E6%89%8B%E5%8F%88%E6%98%AF%E8%A3%81%E5%88%A4-%E8%A7%A3%E8%AE%80anthropic%E7%9A%84ai%E6%BF%AB%E7%94%A8%E5%A0%B1%E5%91%8A/id1572879315?i=1000793624248) (in Mandarin).
 
 ## Tools in Traditional Chinese
 
@@ -237,7 +237,7 @@ Plenty is still missing. OONI Run and the OONI test list editor have no Traditio
 
 This year we also translated reports by [InterSecLab](https://interseclab.org/) on how China's censorship technology is sold to other countries. The May report, [MADLink](/library/interseclab-madlink/), is about equipment from ADLINK, a company listed in Taiwan, turning up in that trade.
 
-In July we held a sharing session with the Taiwan Association for Human Rights (TAHR) and InterSecLab on the grey zone Taiwanese companies occupy in export controls (see TAHR's [write-up](https://www.tahr.org.tw/news/20260814/) (in Chinese)).
+In July we held a sharing session with the Taiwan Association for Human Rights (TAHR) and InterSecLab on the grey zone Taiwanese companies occupy in export controls (see TAHR's [write-up](https://www.tahr.org.tw/news/20260814/) (in Mandarin)).
 
 In October we went back to our 2025 translation of [The Internet Coup](/library/interseclab-network-coup/), checked it against the original, and found several omissions and mistranslations that affect how readers judge the situation. Readers of the old version may have thought Tor had already been broken, and would not have learned that on unencrypted connections even passwords can be intercepted.
 
@@ -295,11 +295,11 @@ This year's docs site, observation tools, Vessel and Privacy Mysteries were all 
 
 Thank you to the g0v hackathon for giving anonymous payments its first public discussion, and to ETHTaipei for co-hosting the anonymous payments session at COSCUP, which helped more people start to learn about the topic.
 
-Thank you to TAHR and InterSecLab for holding the [sharing session](https://www.tahr.org.tw/event/20260618/) (in Chinese) with us, which gave the grey zone of Taiwanese companies and export controls a place for public discussion.
+Thank you to TAHR and InterSecLab for holding the [sharing session](https://www.tahr.org.tw/event/20260618/) (in Mandarin) with us, which gave the grey zone of Taiwanese companies and export controls a place for public discussion.
 
-Thank you to the Association of Taiwan Journalists (ATJ) for inviting us to talk about digital security for journalists and their sources at the [media resilience workshop](https://www.accupass.com/event/2609030628141556419953) (in Chinese), part of its [wartime response plan for Taiwan's media](https://www.journalistrights.org.tw/focus/%E6%89%93%E9%80%A0%E6%88%B0%E6%99%82%E7%A4%BE%E6%9C%83%E9%9F%8C%E6%80%A7-%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E%E8%A8%98%E8%80%85%E5%8D%94%E6%9C%83%E5%95%9F%E5%8B%95%E7%82%BA%E6%9C%9F%E4%B8%80%E5%B9%B4/) (in Chinese).
+Thank you to the Association of Taiwan Journalists (ATJ) for inviting us to talk about digital security for journalists and their sources at the [media resilience workshop](https://www.accupass.com/event/2609030628141556419953) (in Mandarin), part of its [wartime response plan for Taiwan's media](https://www.journalistrights.org.tw/focus/%E6%89%93%E9%80%A0%E6%88%B0%E6%99%82%E7%A4%BE%E6%9C%83%E9%9F%8C%E6%80%A7-%E5%8F%B0%E7%81%A3%E6%96%B0%E8%81%9E%E8%A8%98%E8%80%85%E5%8D%94%E6%9C%83%E5%95%9F%E5%8B%95%E7%82%BA%E6%9C%9F%E4%B8%80%E5%B9%B4/) (in Mandarin).
 
-Thank you to TJ Field School (在田間學) for inviting us to teach a [digital security course](https://tian-jian.org/tj-field-school/event/digital-privacy/) (in Chinese). And thank you to Initium Media for the interview, which brought the question of who oversees AI companies to more readers.
+Thank you to TJ Field School (在田間學) for inviting us to teach a [digital security course](https://tian-jian.org/tj-field-school/event/digital-privacy/) (in Mandarin). And thank you to Initium Media for the interview, which brought the question of who oversees AI companies to more readers.
 
 Thank you to the professors and staff of the Department of Computer Science and Information Engineering at NTNU for making Taiwan's first campus Tor relay possible, to NZ for turning the experience into [templates](/join/relay-on-campus/), and to the Tor Project for publishing the [interview](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/).
 
