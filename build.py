@@ -674,7 +674,7 @@ class Site:
             item = {"@type": "Dataset", "name": page["title"], "description": desc, "url": url,
                     "inLanguage": lang.html, "isAccessibleForFree": True, "creator": {"@id": org["@id"]},
                     "spatialCoverage": [{"@type": "Place", "name": n} for n in d["regions"]],
-                    "isBasedOn": d["sources"]}
+                    "license": d["license"], "isBasedOn": d["sources"]}
             if d.get("download"):
                 item["distribution"] = [{"@type": "DataDownload", "encodingFormat": "application/json",
                                          "contentUrl": d["download"]}]
@@ -930,8 +930,10 @@ class Site:
                 pct=tor_users.pct, country=country, countries=countries, use_refs=use_refs,
                 flag_desc={k: pick(v) for k, v in conf.get("flag_desc", {}).items()})
 
-        # 主頁標成 Dataset，資料可以從 Pulse 的 API 下載
+        # 主頁標成 Dataset，資料可以從 Pulse 的 API 下載。上游 Onionoo 與 Tor Metrics 都是 CC0，
+        # 這份整理過的資料跟本站內容一樣用 CC BY 4.0
         dataset = {"regions": [c["name"] for c in countries],
+                   "license": "https://creativecommons.org/licenses/by/4.0/",
                    "sources": ["https://metrics.torproject.org/onionoo.html", "https://metrics.torproject.org/"],
                    "download": f"{self.config['targets']['clearnet']['base']}/api/summary?country={self.pulse_codes[0]}&days={conf['days']}"}
         self.build_regions(lang, target, out, meta, body, blocks, where, PULSE_SLUG, "pulse", countries, render, dataset)
@@ -1000,7 +1002,9 @@ class Site:
                 stale=loaded["countries"][country["code"]]["stale"], country=country, countries=countries,
                 tests=tests, app_refs=app_refs, apps_stale=apps["stale"], app_min=asn_coverage.APP_MIN)
 
+        # OONI 的資料是 CC BY-NC-SA 4.0，帶相同方式分享的條件，衍生的涵蓋率跟著用同一份授權
         dataset = {"regions": [c["name"] for c in countries],
+                   "license": "https://creativecommons.org/licenses/by-nc-sa/4.0/",
                    "sources": ["https://api.ooni.io/", "https://stats.labs.apnic.net/aspop/"], "download": None}
         self.build_regions(lang, target, out, meta, body, blocks, where, ASN_SLUG, "asn-coverage", countries, render, dataset)
 
