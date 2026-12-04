@@ -6,7 +6,7 @@ date: 2026-05-01
 
 Post-quantum cryptography (PQC) turns on three questions: whether today's public-key cryptography will be broken by quantum computers within the next decade, when that happens, and which algorithms to migrate first. A quantum computer large enough to break RSA and elliptic curves in practice does not exist yet, but an attacker can store ciphertext now and decrypt it once one does, so migration cannot wait for that day. NIST has published the first post-quantum standards, and browsers, TLS libraries, and the Signal Protocol have been adopting them.
 
-New lattice results found by an AI model, followed by a statement from the US National Security Agency (NSA), spread the idea in late 2026 that "AI can break encryption." No encryption in use today has been broken. What the two events changed is the pace of migration and the weight given to hybrid schemes (see [The November 2026 lattice research and the NSA statement](#lattice-2026)).
+New lattice results found by an AI model, followed by a statement from the US National Security Agency (NSA), spread the idea in late 2026 that "AI can break encryption." Nothing public shows a practical break of any encryption in use today. What the two events changed is the pace of migration and the weight given to hybrid schemes (see [The November 2026 lattice research and the NSA statement](#lattice-2026)).
 
 ## Harvest now, decrypt later
 
