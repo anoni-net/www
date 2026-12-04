@@ -1,10 +1,12 @@
 ---
 title: 後量子密碼概觀
-description: NIST 後量子標準 ML-KEM、ML-DSA、SLH-DSA 的選型，「現在收集、未來解密」的威脅模型，以及瀏覽器、雲端服務、通訊協定、SSH 與各地金融監理的轉換進度。
+description: NIST 後量子標準 ML-KEM、ML-DSA、SLH-DSA 的選型，「現在收集、未來解密」的威脅模型，2026 年底的格密碼研究與 NSA 聲明，以及瀏覽器、雲端服務、通訊協定、Tor、WireGuard、SSH 與各地金融監理的轉換進度。
 date: 2026-05-01
 ---
 
 後量子密碼（Post-Quantum Cryptography，PQC）要回答三個問題：現有的公鑰密碼學是否會在未來十年內被量子電腦攻破、何時發生、哪些演算法要先轉換。能實際攻破 RSA 與橢圓曲線的大型量子電腦還沒有出現，但攻擊者可以先把密文存起來，等量子電腦成熟再解密，轉換因此不能等到那一天。NIST 已經發布第一批後量子標準，瀏覽器、TLS 函式庫與 Signal Protocol 都已陸續導入。
+
+AI 模型找到的格密碼新結果與美國國家安全局（NSA）隨後的聲明，讓「AI 能破解加密」的說法在 2026 年底廣為流傳。目前沒有任何在用的加密被破解，這兩件事讓轉換的時程提前，也讓混合方案更受重視（見[2026 年 11 月的格密碼研究與 NSA 聲明](#lattice-2026)）。
 
 ## Harvest Now, Decrypt Later 威脅模型
 
@@ -18,7 +20,7 @@ date: 2026-05-01
 
 個人的即時聊天與短效的 session token 很快就失去價值，HNDL 風險低。銀行的 KYC 文件、醫療影像、人權工作者的訪談紀錄，風險高。
 
-NIST IR 8547 的初稿（2024-11 公開徵求意見，截至 2026-10 尚未定稿）提出 2030 年起棄用舊的公鑰演算法、2035 年起全面禁用的時程[^1]。歐盟成員國在 2025-06 發布的協調路線圖要求高風險用途在 2030 年底前完成轉換、其餘在 2035 年底前完成[^17]，NSA 的 CNSA 2.0 依系統類型訂出 2030 與 2033 年的期限，國家安全系統整體在 2035 年前完成[^18]。新部署從現在起就應該規劃 PQC 的轉換路徑。
+NIST IR 8547 的初稿（2024-11 公開徵求意見，截至 2026-10 尚未定稿）提出 2030 年起棄用舊的公鑰演算法、2035 年起全面禁用的時程[^1]。歐盟成員國在 2025-06 發布的協調路線圖要求高風險用途在 2030 年底前完成轉換、其餘在 2035 年底前完成[^17]，NSA 的 CNSA 2.0 依系統類型訂出 2030 與 2033 年的期限，國家安全系統整體在 2035 年前完成[^18]。英國國家網路安全中心（NCSC）的時程是 2028 年前完成盤點、2031 年前完成最優先的遷移、2035 年前全面完成，2026-12 再次要求企業以 2031 年為目標加快腳步[^27][^28]。新部署從現在起就應該規劃 PQC 的轉換路徑。
 
 <ol class="tl" aria-label="後量子密碼的轉換時程">
   <li><span class="tl-when">2022-10</span><span class="tl-b"><span class="tl-t">Cloudflare</span><span class="tl-d">經由 Cloudflare 提供的網站預設支援混合後量子金鑰交換，當時用 Kyber 草案</span></span></li>
@@ -30,6 +32,8 @@ NIST IR 8547 的初稿（2024-11 公開徵求意見，截至 2026-10 尚未定�
   <li><span class="tl-when">2025-09</span><span class="tl-b"><span class="tl-t">Apple 26 系列</span><span class="tl-d">TLS 1.3 預設提出 X25519MLKEM768，Safari 隨之導入</span></span></li>
   <li><span class="tl-when">2025-10</span><span class="tl-b"><span class="tl-t">Signal SPQR</span><span class="tl-d">對話進行中的金鑰更新也具備抗量子能力</span></span></li>
   <li><span class="tl-when">2026-06</span><span class="tl-b"><span class="tl-t">金管會指引</span><span class="tl-d">《金融業後量子密碼遷移參考指引》分三階段推動</span></span></li>
+  <li><span class="tl-when">2026-11</span><span class="tl-b"><span class="tl-t">格密碼新結果</span><span class="tl-d">Anthropic 公開 AI 模型找到的四篇格密碼論文，評估對 ML-KEM 與 ML-DSA 沒有實際影響</span></span></li>
+  <li><span class="tl-when">2026-12</span><span class="tl-b"><span class="tl-t">NSA 聲明</span><span class="tl-d">要求國安系統立即加速轉換，Cloudflare 把全面後量子的目標提前到 2027 年，Tailscale 1.106 加入混合握手</span></span></li>
   <li><span class="tl-when">2030</span><span class="tl-b"><span class="tl-t">棄用舊演算法</span><span class="tl-d">NIST IR 8547 初稿提出的棄用年份，香港金管局也以 2030 年為銀行業準備的目標</span></span></li>
   <li><span class="tl-when">2035</span><span class="tl-b"><span class="tl-t">全面禁用</span><span class="tl-d">NIST IR 8547 初稿的禁用年份，也是金管會指引中長期階段的終點，高風險系統優先遷移</span></span></li>
 </ol>
@@ -59,9 +63,23 @@ NIST 在 2016 年啟動 PQC 標準化徵選，2022 年選出第一批演算法�
 
 NIST 第四輪持續評估以編碼理論（code-based）為基礎的演算法，2025 年 3 月選定 HQC 作為 ML-KEM 的備援 KEM，正式標準預計 2027 年發布[^2][^3]。唯一以同源映射（isogeny）為基礎的候選 SIKE 已在 2022 年被破解而退出。短期內業界部署的主流仍是 ML-KEM 搭配 ML-DSA。
 
-## 2022–2025 年主要系統的部署進度
+## 2026 年 11 月的格密碼研究與 NSA 聲明 { #lattice-2026 }
 
-本節各項的狀態在 2026-10 依各專案的官方文件與公告查核。
+ML-KEM 與 ML-DSA 都建立在結構化格（module lattice）的數學問題上，這類問題在 2026 年 11 月出現新的理論結果，對已部署的系統沒有實際影響，但讓混合方案的理由更具體。
+
+2026-11-30，Anthropic 公開四篇格密碼論文，結果由內部研究用的 Claude 模型找到，證明附有 Lean 的形式化驗證[^29]。其中一篇提出一個針對結構化格的量子演算法，在漸近意義上比已知方法快。事先收到結果的密碼學家以 Cryptography Incident Review Group（CIRG）的名義發表評估，結論是這個攻擊需要的運算量遠高於已知的最佳攻擊，連最小的參數組 ML-KEM-512 與 ML-DSA-44 也遠在實務可行的範圍之外[^30]。ML-KEM 與 ML-DSA 的多項式次數固定為 256，靠提高秩來加強安全等級，不在新演算法的加速範圍內。另外三篇證明了不同格問題之間的新關聯，提高了對非結構化格（unstructured lattice）的信心。
+
+CIRG 的建議有四點：繼續轉換到後量子密碼，採用 NIST 標準時選擇應用能負擔的最高安全等級，鼓勵組合不同數學基礎的混合方案，以及把系統設計成能快速替換個別演算法。Cloudflare 的評估也是這項研究純屬理論，不影響已部署密碼系統的安全[^31]。
+
+2026-12-02，NSA 要求國家安全系統的擁有者、營運者與供應商立即加速轉換到後量子密碼，理由是前沿 AI 公司私下揭露了影響部分在用密碼的發現，加上原本對量子電腦的疑慮[^32]。聲明沒有指出受影響的演算法，NSA、CISA 與白宮國家網路總監辦公室（ONCD）的聯合聲明則寫明這些進展「並非立即且廣泛的威脅」[^33]。NSA 聲明中的發現是否就是 Anthropic 的論文，截至 2026-12-04 沒有官方說明。
+
+密碼學家 Filippo Valsorda 依 NSA 附帶的盤點清單（要求標出 P-384、P-521 以外的橢圓曲線）推測，X25519 與 Ed25519 可能在傳統電腦上就已被削弱，NSA 沒有證實這個解讀[^34]。如果屬實，受影響最大的是 Tor、WireGuard 這類以 Curve25519 為核心的協定。混合金鑰交換裡的 ML-KEM 與 WireGuard 的預先共享金鑰在這種情況下仍能保護機密性，這也是 CIRG 鼓勵混合方案的原因之一。
+
+Cloudflare 在 2026-12-03 把全面後量子（包含後量子身分驗證）的目標從 2029 年提前到 2027 年，並說明 Cloudflare 連到來源伺服器的連線已經支援後量子加密[^35]。
+
+## 2022–2026 年主要系統的部署進度
+
+本節各項的狀態在 2026-10 依各專案的官方文件與公告查核，Tor 與 WireGuard 兩節在 2026-12 補上。
 
 ### 瀏覽器與 TLS
 
@@ -69,7 +87,7 @@ NIST 第四輪持續評估以編碼理論（code-based）為基礎的演算法�
 - **Firefox**：Firefox 132（2024-10）加入 X25519MLKEM768（Firefox 稱為 mlkem768x25519），桌面版預設啟用，Android 版從 Firefox 145 起預設啟用[^5]。
 - **Safari**：iOS 26、iPadOS 26、macOS Tahoe 26 與 visionOS 26（2025-09）的 TLS 1.3 連線預設提出 X25519MLKEM768，伺服器支援時就協商出混合金鑰交換，Safari 等內建 App 也隨這一版導入[^6][^7]。
 
-混合（hybrid）指同時做傳統 ECDH 與 ML-KEM 兩次金鑰交換，再把兩個結果合併。萬一 ML-KEM 日後被發現有漏洞，傳統 ECDH 仍能提供保護，業界普遍採取這種保險做法。
+混合（hybrid）指同時做傳統 ECDH 與 ML-KEM 兩次金鑰交換，再把兩個結果合併。萬一 ML-KEM 日後被發現有漏洞，傳統 ECDH 仍能提供保護，業界普遍採取這種保險做法。2026 年 11 月的格密碼研究讓這個保險更具體，兩種數學基礎只要有一種還成立，連線的金鑰就無法被還原。
 
 ### 雲端服務
 
@@ -91,6 +109,24 @@ Apple 在 iOS 17.4（2024-03）為 iMessage 導入 PQ3 協定，在訊息的金�
 - age 在 2025-12 的 1.3.0 版加入以 ML-KEM-768 為基礎的混合後量子收件者[^20]。
 - OpenPGP 的後量子擴充在 2026-06 發布為 RFC 9980[^21]，Sequoia PGP 從 2026-07 的 sequoia-openpgp 2.4.0 起支援[^22]。GnuPG 在 2024-07 的 2.5.0 就加入 Kyber 加密，2.5 系列已可用於正式環境，還不支援後量子簽章[^23][^24]。GnuPG 依循的是 LibrePGP 規格，演算法編號等細節跟 IETF 的版本不同[^25]。
 
+### Tor
+
+Tor 的加密分成兩層，目前只有最外層開始轉換。最外層是用戶端與 guard、relay 與 relay 之間的 TLS 連線，tor 從 0.4.8.17 起在這一層支援 X25519MLKEM768，條件是 tor 連結的 OpenSSL 為 3.5.0 以上。Tor Browser 已經用 OpenSSL 3.5 以上建置，guard 也支援時就會用上[^36]。2026-06 一位 Tor 開發者掃描的結果，約 45%（9,707 個中的 4,326 個）relay 已經支援。連結 LibreSSL 的 relay 因為 tor 本身的問題還用不上，Tor 預計在之後的版本修正。
+
+內層的電路金鑰仍以 ntor v3 握手協商，用的是 X25519。Tor 的設計提案 proposal 355（2025-03，狀態為 Informational）比較了幾種後量子電路握手的做法，還沒有選定方案，提案也寫明完整的後量子安全需要 relay 換用後量子的身分金鑰，這部分不在提案範圍內[^37]。洋蔥服務的 v3 位址本身就是一把 Ed25519 公鑰，目前沒有公開的後量子計畫。
+
+TLS 層的保護只涵蓋兩端都支援的那一段連線。電路經過的任何一段 TLS 若仍是傳統密碼，錄下那一段的人日後取得量子電腦，可以先解開 TLS，再從握手還原電路金鑰。relay 與橋接的營運者現在能做的是把 tor 連結的 OpenSSL 升到 3.5 以上（Debian 需要 Trixie 以上），使用者則保持 Tor Browser 更新。
+
+### WireGuard 與 VPN
+
+WireGuard 的金鑰交換用 X25519，協定另外留了一個選用的預先共享金鑰（preshared key，PSK）。兩端事先共有的 32 bytes 秘密會混進握手，只要這把 PSK 沒有經過傳統密碼保護的通道傳遞，量子電腦解開 X25519 也還原不了流量。各家的後量子做法都是用後量子金鑰封裝來產生這把 PSK：
+
+- Mullvad 用 ML-KEM 與 Classic McEliece 協商 PSK，2025 年起桌面版預設開啟[^38]。
+- Rosenpass 是搭配 WireGuard 使用的開源後量子金鑰交換協定，同樣使用 Classic McEliece 與 Kyber，可以用在所有支援 PSK 的軟體[^39]。
+- Tailscale 在 2026-12 的 1.106 版，於兩台裝置之間建立隧道時加入 ML-KEM-768 的混合步驟，兩端都是 1.106 以上才會啟用，其中一端是舊版就退回原本的握手[^40]。
+
+自架 WireGuard 時，可以手動為每個 peer 設定 PSK，同時確認產生與傳遞 PSK 的每一段連線都有後量子保護。
+
 ### 區塊鏈與加密貨幣
 
 - 比特幣的 ECDSA 與 Schnorr 簽章在大型量子電腦面前不安全，實際威脅取決於量子電腦出現的時間。
@@ -99,12 +135,13 @@ Apple 在 iOS 17.4（2024-03）為 iMessage 導入 PQ3 協定，在訊息的金�
 
 ## 個人與組織的轉換規劃
 
-Signal 與主流瀏覽器的轉換隨軟體更新自動完成，一般使用者需要知道的部分整理在文件站的[端對端加密的保護範圍](docs:basics/e2ee/)。Matrix 的 Olm 與 Megolm 截至 2026-10 還沒有後量子機制，規格的討論仍未結案[^12]。
+Signal 與主流瀏覽器的轉換隨軟體更新自動完成，一般使用者需要知道的部分整理在文件站的[端對端加密的保護範圍](docs:basics/e2ee/)。Matrix 的 Olm 與 Megolm 截至 2026-12 還沒有後量子機制，規格的討論仍未結案[^12]。
 
 需要主動規劃的項目：
 
 - **企業 PKI 與憑證**：用於簽章、認證與長期存證的憑證，需要規劃 ML-DSA 或 SLH-DSA 的轉換路徑。CA/Browser Forum 的伺服器憑證工作小組正在討論允許 ML-DSA 憑證的提案，2026-05 的會議紀錄裡草案仍在修訂[^26]。
-- **VPN 與 IPsec**：商用 VPN 對 PQC 的支援程度不一，企業網路規劃時要納入評估。
+- **VPN 與 IPsec**：商用 VPN 對 PQC 的支援程度不一，企業網路規劃時要納入評估，WireGuard 的做法見上方的 WireGuard 一節。
+- **自己管理的伺服器**：SSH 用戶端要確認實際協商到後量子金鑰交換，`ssh -v` 輸出的 `kex: algorithm` 就是結果。以 2026-12 的 macOS 為例，內建 ssh 的預設順序把 `ecdh-sha2-nistp256` 排在後量子演算法前面，需要在 `~/.ssh/config` 用 `KexAlgorithms` 指定順序。伺服器的 OpenSSH 要 8.5 以上才有 sntrup761x25519，TLS 若用 OpenSSL，要 3.5 以上才能提供 X25519MLKEM768。
 - **長期文件加密**：法務文件、醫療紀錄與研究資料要先確認十年後是否仍須保密，需要的話就改用 PQC 加密。
 - **硬體安全模組（HSM）**：金融與醫療領域的 HSM 需要供應商提供 PQC 演算法，更新週期長。
 
@@ -137,6 +174,7 @@ Signal 與主流瀏覽器的轉換隨軟體更新自動完成，一般使用者�
 - [去中心化網站發布](/articles/dweb-ipfs-onion/)
 - [威脅模型如何建立](docs:basics/threat-model/)
 - [記者保護消息來源](docs:scenarios/journalist/)
+- [架設 Tor WebTunnel 橋接](/join/setup-tor-webtunnel/)
 
 [^1]: [NIST IR 8547: Transition to Post-Quantum Cryptography Standards](https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf) - NIST
 [^2]: [NIST IR 8545: Status Report on the Fourth Round of the PQC Standardization Process](https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8545.pdf) - NIST
@@ -164,3 +202,17 @@ Signal 與主流瀏覽器的轉換隨軟體更新自動完成，一般使用者�
 [^24]: [Plans for Post-Quantum Cryptography in GnuPG](https://lists.gnupg.org/pipermail/gnupg-users/2026-April/068249.html) - gnupg-users
 [^25]: [Specification for Kyber in GnuPG](https://lists.gnupg.org/pipermail/gnupg-devel/2024-May/035558.html) - gnupg-devel
 [^26]: [2026-05-21 Minutes of the Server Certificate Working Group](https://cabforum.org/2026/05/21/2026-05-21-minutes-of-the-server-certificate-working-group/) - CA/Browser Forum
+[^27]: [Timelines for migration to post-quantum cryptography](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines) - 英國國家網路安全中心
+[^28]: [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography) - 英國國家網路安全中心
+[^29]: [anthropics/formal-math: lattices](https://github.com/anthropics/formal-math/tree/main/lattices) - Anthropic
+[^30]: [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) - Cryptography Incident Review Group
+[^31]: [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/) - Cloudflare
+[^32]: [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) - 美國國家安全局
+[^33]: [Joint Statement from ONCD, NSA, and CISA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/) - 美國國家安全局
+[^34]: [NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs](https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html) - CSO Online
+[^35]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - Cloudflare
+[^36]: [Post-Quantum Cryptography in Tor's TLS Layer: Help needed!](https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288) - Tor Project Forum
+[^37]: [Proposal 355: Options for postquantum circuit extension handshakes](https://spec.torproject.org/proposals/355-revisiting-pq.html) - Tor Project
+[^38]: [Quantum-resistant tunnels are now the default on desktop](https://mullvad.net/en/blog/quantum-resistant-tunnels-are-now-the-default-on-desktop) - Mullvad
+[^39]: [Rosenpass](https://rosenpass.eu/) - Rosenpass
+[^40]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) - Tailscale

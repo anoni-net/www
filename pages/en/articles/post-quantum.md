@@ -1,10 +1,12 @@
 ---
 title: Post-Quantum Cryptography
-description: The NIST standards ML-KEM, ML-DSA, and SLH-DSA, the harvest-now-decrypt-later threat model, and how far browsers, cloud providers, messaging protocols, SSH, and financial regulators in the region have got with migration.
+description: The NIST standards ML-KEM, ML-DSA, and SLH-DSA, the harvest-now-decrypt-later threat model, the late-2026 lattice research and NSA statement, and how far browsers, cloud providers, messaging protocols, Tor, WireGuard, SSH, and financial regulators in the region have got with migration.
 date: 2026-05-01
 ---
 
 Post-quantum cryptography (PQC) turns on three questions: whether today's public-key cryptography will be broken by quantum computers within the next decade, when that happens, and which algorithms to migrate first. A quantum computer large enough to break RSA and elliptic curves in practice does not exist yet, but an attacker can store ciphertext now and decrypt it once one does, so migration cannot wait for that day. NIST has published the first post-quantum standards, and browsers, TLS libraries, and the Signal Protocol have been adopting them.
+
+New lattice results found by an AI model, followed by a statement from the US National Security Agency (NSA), spread the idea in late 2026 that "AI can break encryption." No encryption in use today has been broken. What the two events changed is the pace of migration and the weight given to hybrid schemes (see [The November 2026 lattice research and the NSA statement](#lattice-2026)).
 
 ## Harvest now, decrypt later
 
@@ -18,7 +20,7 @@ The risk is highest in these cases:
 
 Personal real-time chat and short-lived session tokens lose their value quickly, so their HNDL risk is low. Bank KYC documents, medical imaging, and a human rights worker's interview records carry high risk.
 
-NIST's IR 8547, published as an initial public draft in November 2024 and still not finalized as of October 2026, proposes deprecating the old public-key algorithms from 2030 and disallowing them from 2035[^1]. The coordinated roadmap EU member states published in June 2025 asks for high-risk use cases to be migrated by the end of 2030 and everything else by the end of 2035[^17]. The NSA's CNSA 2.0 sets deadlines of 2030 and 2033 depending on the type of system, with national security systems as a whole due by 2035[^18]. New deployments should be planning a PQC path now.
+NIST's IR 8547, published as an initial public draft in November 2024 and still not finalized as of October 2026, proposes deprecating the old public-key algorithms from 2030 and disallowing them from 2035[^1]. The coordinated roadmap EU member states published in June 2025 asks for high-risk use cases to be migrated by the end of 2030 and everything else by the end of 2035[^17]. The NSA's CNSA 2.0 sets deadlines of 2030 and 2033 depending on the type of system, with national security systems as a whole due by 2035[^18]. The UK's National Cyber Security Centre (NCSC) sets 2028 for discovery, 2031 for the highest-priority migration, and 2035 for completion, and in December 2026 it urged organizations again to work toward 2031[^27][^28]. New deployments should be planning a PQC path now.
 
 <ol class="tl" aria-label="Post-quantum migration timeline">
   <li><span class="tl-when">2022-10</span><span class="tl-b"><span class="tl-t">Cloudflare</span><span class="tl-d">Sites served through Cloudflare support hybrid post-quantum key agreement by default, then using the Kyber draft</span></span></li>
@@ -30,6 +32,8 @@ NIST's IR 8547, published as an initial public draft in November 2024 and still 
   <li><span class="tl-when">2025-09</span><span class="tl-b"><span class="tl-t">Apple's 26 releases</span><span class="tl-d">TLS 1.3 offers X25519MLKEM768 by default, and Safari picks it up</span></span></li>
   <li><span class="tl-when">2025-10</span><span class="tl-b"><span class="tl-t">Signal SPQR</span><span class="tl-d">Key updates during a conversation become quantum-resistant too</span></span></li>
   <li><span class="tl-when">2026-06</span><span class="tl-b"><span class="tl-t">Taiwan FSC guidance</span><span class="tl-d">Financial-sector migration guidance in three phases</span></span></li>
+  <li><span class="tl-when">2026-11</span><span class="tl-b"><span class="tl-t">New lattice results</span><span class="tl-d">Anthropic publishes four lattice papers found by an AI model, assessed as having no practical impact on ML-KEM or ML-DSA</span></span></li>
+  <li><span class="tl-when">2026-12</span><span class="tl-b"><span class="tl-t">NSA statement</span><span class="tl-d">National security systems told to accelerate migration immediately, Cloudflare moves its fully post-quantum target up to 2027, Tailscale 1.106 adds a hybrid handshake</span></span></li>
   <li><span class="tl-when">2030</span><span class="tl-b"><span class="tl-t">Legacy algorithms deprecated</span><span class="tl-d">The deprecation year in the NIST IR 8547 draft; the HKMA also targets 2030 for bank readiness</span></span></li>
   <li><span class="tl-when">2035</span><span class="tl-b"><span class="tl-t">Legacy algorithms disallowed</span><span class="tl-d">The cut-off in the NIST IR 8547 draft, and the end of the long-term phase in Taiwan's FSC guidance, which puts high-risk systems first</span></span></li>
 </ol>
@@ -59,9 +63,23 @@ NIST opened its PQC standardization process in 2016, selected the first algorith
 
 NIST's fourth round continued evaluating code-based algorithms, and in March 2025 selected HQC as a backup KEM to ML-KEM, with the final standard expected in 2027[^2][^3]. The only isogeny-based candidate, SIKE, was broken and withdrawn in 2022. In the near term, ML-KEM with ML-DSA is what the industry deploys.
 
-## Deployment in major systems, 2022 to 2025
+## The November 2026 lattice research and the NSA statement { #lattice-2026 }
 
-The status of each item below was checked against the projects' official documentation and announcements in October 2026.
+ML-KEM and ML-DSA both rest on problems over structured (module) lattices. New theoretical results on these problems appeared in November 2026. They have no practical impact on deployed systems, but they make the case for hybrid schemes more concrete.
+
+On 30 November 2026, Anthropic published four lattice cryptography papers whose results were found by an internal research Claude model, with the proofs formalized in Lean[^29]. One of them gives a quantum algorithm against structured lattices that is asymptotically faster than known methods. Cryptographers who received the results in advance published an assessment as the Cryptography Incident Review Group (CIRG). They concluded that the attack needs vastly more computation than the best previously known attacks, and that even the smallest parameter sets, ML-KEM-512 and ML-DSA-44, remain far out of practical reach[^30]. ML-KEM and ML-DSA fix the polynomial degree at 256 and raise security levels by increasing the rank, which falls outside the range the new algorithm speeds up. The other three papers prove new connections between lattice problems and raise confidence in unstructured lattices.
+
+CIRG made four recommendations: continue the transition to post-quantum cryptography, choose the highest NIST security level each application can support, prefer hybrids that combine schemes with different mathematical foundations, and design systems so that individual schemes can be replaced quickly. Cloudflare's assessment is likewise that the research is purely theoretical and does not affect the security of deployed cryptosystems[^31].
+
+On 2 December 2026, the NSA advised owners, operators, and vendors of national security systems to immediately accelerate their transition to post-quantum cryptography. It cited discoveries that frontier AI companies had disclosed privately and that affect some cryptography in use, alongside existing concerns about quantum computing[^32]. The statement did not name the affected algorithms, and a joint statement from the NSA, CISA, and the White House Office of the National Cyber Director (ONCD) says the advances "do not present an immediate and widespread threat"[^33]. As of 4 December 2026 there was no official word on whether the discoveries in the NSA statement are the Anthropic papers.
+
+Cryptographer Filippo Valsorda reads the inventory checklist attached to the NSA advisory, which asks for elliptic curves other than P-384 and P-521 to be flagged, as a sign that X25519 and Ed25519 may already be weakened on classical computers. The NSA has not confirmed that reading[^34]. If it holds, the protocols most affected are those built around Curve25519, such as Tor and WireGuard. In that case the ML-KEM half of a hybrid key exchange and WireGuard's preshared key still protect confidentiality, which is one of the reasons CIRG recommends hybrids.
+
+On 3 December 2026, Cloudflare moved its target for being fully post-quantum, post-quantum authentication included, from 2029 to 2027, and noted that its connections to origin servers already support post-quantum encryption[^35].
+
+## Deployment in major systems, 2022 to 2026
+
+The status of each item below was checked against the projects' official documentation and announcements in October 2026. The Tor and WireGuard sections were added in December 2026.
 
 ### Browsers and TLS
 
@@ -69,7 +87,7 @@ The status of each item below was checked against the projects' official documen
 - **Firefox**: Firefox 132 (October 2024) added X25519MLKEM768 (which Firefox calls mlkem768x25519), on by default on desktop, and on by default on Android from Firefox 145[^5]
 - **Safari**: TLS 1.3 connections in iOS 26, iPadOS 26, macOS Tahoe 26, and visionOS 26 (September 2025) offer X25519MLKEM768 by default and negotiate the hybrid wherever the server supports it, and Safari and other built-in apps adopted it with that release[^6][^7]
 
-Hybrid means performing both a classical ECDH exchange and an ML-KEM exchange and combining the results. If ML-KEM turns out to have a flaw, classical ECDH still protects the connection. This is the insurance policy the industry has broadly adopted.
+Hybrid means performing both a classical ECDH exchange and an ML-KEM exchange and combining the results. If ML-KEM turns out to have a flaw, classical ECDH still protects the connection. This is the insurance policy the industry has broadly adopted. The November 2026 lattice research makes the insurance more concrete: as long as one of the two mathematical foundations holds, the session key cannot be recovered.
 
 ### Cloud providers
 
@@ -91,6 +109,24 @@ Apple introduced the PQ3 protocol for iMessage in iOS 17.4 (March 2024), adding 
 - age 1.3.0 (December 2025) added hybrid post-quantum recipients based on ML-KEM-768[^20]
 - The post-quantum extension to OpenPGP was published as RFC 9980 in June 2026[^21], and Sequoia PGP supports it from sequoia-openpgp 2.4.0 (July 2026)[^22]. GnuPG added Kyber encryption earlier, in 2.5.0 (July 2024), and the 2.5 series is now ready for production use, though without post-quantum signatures[^23][^24]. GnuPG follows the LibrePGP specification, which differs from the IETF one in details such as algorithm identifiers[^25]
 
+### Tor
+
+Tor's encryption has two layers, and only the outer one has started to migrate. The outer layer is the TLS link between a client and its guard and between relays. Since 0.4.8.17, tor supports X25519MLKEM768 on this layer when it is linked against OpenSSL 3.5.0 or later. Tor Browser is already built against OpenSSL 3.5 or later and uses the hybrid when its guard supports it[^36]. A scan by a Tor developer in June 2026 found about 45% of relays (4,326 of 9,707) supporting it. Relays linked against LibreSSL cannot use it yet because of an issue in tor itself, which Tor plans to fix in a later release.
+
+The inner circuit keys are still negotiated with the ntor v3 handshake over X25519. Tor's design proposal 355 (March 2025, status Informational) compares several post-quantum circuit handshakes without choosing one, and notes that full post-quantum security would also require relays to have post-quantum identity keys, which is out of its scope[^37]. A v3 onion address is itself an Ed25519 public key, and there is no published post-quantum plan for onion services.
+
+The TLS protection only covers links where both ends support it. If any TLS link along a circuit is still classical, someone who records that link and later gets a quantum computer can break the TLS first and then recover the circuit keys from the handshake. What relay and bridge operators can do now is link tor against OpenSSL 3.5 or later (Debian Trixie or newer). Users should keep Tor Browser updated.
+
+### WireGuard and VPNs
+
+WireGuard's key exchange uses X25519, and the protocol leaves room for an optional preshared key (PSK). A 32-byte secret shared in advance by both ends is mixed into the handshake, and as long as that PSK never travels over a channel protected only by classical cryptography, breaking X25519 with a quantum computer does not recover the traffic. The post-quantum approaches all use a post-quantum KEM to produce that PSK:
+
+- Mullvad negotiates the PSK with ML-KEM and Classic McEliece, on by default on desktop since 2025[^38]
+- Rosenpass is an open-source post-quantum key exchange protocol meant to be used with WireGuard. It also uses Classic McEliece and Kyber, and works with any software that takes a PSK[^39]
+- Tailscale 1.106 (December 2026) adds an ML-KEM-768 hybrid step when two devices set up a tunnel. It is only used when both ends run 1.106 or later, and falls back to the original handshake if either end is older[^40]
+
+If you run WireGuard yourself, you can set a PSK for each peer by hand, and check that every link used to generate and deliver the PSK is itself post-quantum.
+
 ### Blockchains and cryptocurrencies
 
 - Bitcoin's ECDSA and Schnorr signatures are not secure against a large quantum computer, with the practical threat depending on when one exists
@@ -99,12 +135,13 @@ Apple introduced the PQ3 protocol for iMessage in iOS 17.4 (March 2024), adding 
 
 ## Migration planning for individuals and organizations
 
-The migration in Signal and the major browsers arrives with ordinary software updates, and what general users need to know is on the docs site in [The Scope of End-to-End Encryption](docs:basics/e2ee/). Matrix's Olm and Megolm have no post-quantum mechanism as of October 2026, and the specification discussion remains open[^12].
+The migration in Signal and the major browsers arrives with ordinary software updates, and what general users need to know is on the docs site in [The Scope of End-to-End Encryption](docs:basics/e2ee/). Matrix's Olm and Megolm have no post-quantum mechanism as of December 2026, and the specification discussion remains open[^12].
 
 Needing active planning:
 
 - **Enterprise PKI and certificates**: certificates used for signing, authentication, and long-term attestation need an ML-DSA or SLH-DSA path. The CA/Browser Forum's Server Certificate Working Group is discussing a ballot to allow ML-DSA certificates, and the draft was still being revised as of its May 2026 minutes[^26]
-- **VPN and IPsec**: commercial VPN support for PQC is inconsistent and belongs in the evaluation when planning a corporate network
+- **VPN and IPsec**: commercial VPN support for PQC is inconsistent and belongs in the evaluation when planning a corporate network. For WireGuard, see the WireGuard section above
+- **Servers you manage yourself**: check that your SSH client actually negotiates a post-quantum key exchange. The `kex: algorithm` line in `ssh -v` output shows the result. On macOS as of December 2026, the built-in ssh puts `ecdh-sha2-nistp256` ahead of the post-quantum algorithms by default, so set the order with `KexAlgorithms` in `~/.ssh/config`. Servers need OpenSSH 8.5 or later for sntrup761x25519, and a TLS server using OpenSSL needs 3.5 or later to offer X25519MLKEM768
 - **Long-term document encryption**: for legal documents, medical records, and research data, ask whether the document still has to be confidential in ten years. If it does, encrypt it with PQC
 - **Hardware security modules (HSMs)**: HSMs in finance and healthcare depend on vendors shipping PQC algorithms, and the refresh cycle is long
 
@@ -137,6 +174,7 @@ Across jurisdictions, the transferable judgement stays the same: follow the NIST
 - [Decentralized Website Publishing](/articles/dweb-ipfs-onion/)
 - [Threat modeling](docs:basics/threat-model/)
 - [Journalists and source protection](docs:scenarios/journalist/)
+- [Tor WebTunnel Bridge Setup Guide](/join/setup-tor-webtunnel/)
 
 [^1]: [NIST IR 8547: Transition to Post-Quantum Cryptography Standards](https://nvlpubs.nist.gov/nistpubs/ir/2024/NIST.IR.8547.ipd.pdf), NIST
 [^2]: [NIST IR 8545: Status Report on the Fourth Round of the PQC Standardization Process](https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8545.pdf), NIST
@@ -164,3 +202,17 @@ Across jurisdictions, the transferable judgement stays the same: follow the NIST
 [^24]: [Plans for Post-Quantum Cryptography in GnuPG](https://lists.gnupg.org/pipermail/gnupg-users/2026-April/068249.html), gnupg-users
 [^25]: [Specification for Kyber in GnuPG](https://lists.gnupg.org/pipermail/gnupg-devel/2024-May/035558.html), gnupg-devel
 [^26]: [2026-05-21 Minutes of the Server Certificate Working Group](https://cabforum.org/2026/05/21/2026-05-21-minutes-of-the-server-certificate-working-group/), CA/Browser Forum
+[^27]: [Timelines for migration to post-quantum cryptography](https://www.ncsc.gov.uk/guidance/pqc-migration-timelines), UK National Cyber Security Centre
+[^28]: [NCSC advises urgent action on migration to post-quantum cryptography](https://www.ncsc.gov.uk/news/ncsc-advises-urgent-action-on-migration-to-post-quantum-cryptography), UK National Cyber Security Centre
+[^29]: [anthropics/formal-math: lattices](https://github.com/anthropics/formal-math/tree/main/lattices), Anthropic
+[^30]: [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/), Cryptography Incident Review Group
+[^31]: [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/), Cloudflare
+[^32]: [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), NSA
+[^33]: [Joint Statement from ONCD, NSA, and CISA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/), NSA
+[^34]: [NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs](https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html), CSO Online
+[^35]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/), Cloudflare
+[^36]: [Post-Quantum Cryptography in Tor's TLS Layer: Help needed!](https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288), Tor Project Forum
+[^37]: [Proposal 355: Options for postquantum circuit extension handshakes](https://spec.torproject.org/proposals/355-revisiting-pq.html), Tor Project
+[^38]: [Quantum-resistant tunnels are now the default on desktop](https://mullvad.net/en/blog/quantum-resistant-tunnels-are-now-the-default-on-desktop), Mullvad
+[^39]: [Rosenpass](https://rosenpass.eu/), Rosenpass
+[^40]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange), Tailscale
