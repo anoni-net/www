@@ -71,11 +71,11 @@ ML-KEM 与 ML-DSA 都建立在结构化格（module lattice）的数学问题上
 
 CIRG 的建议有四点：继续迁移到后量子密码，采用 NIST 标准时选择应用能负担的最高安全等级，鼓励组合不同数学基础的混合方案，以及把系统设计成能快速替换个别算法。Cloudflare 的评估也是这项研究纯属理论，不影响已部署密码系统的安全[^31]。
 
-2026-12-02，NSA 要求国家安全系统的所有者、运营者与供应商立即加速迁移到后量子密码，理由是前沿 AI 公司私下披露了影响部分在用密码的发现，加上原本对量子计算机的疑虑[^32]。声明没有指出受影响的算法，NSA、CISA 与白宫国家网络总监办公室（ONCD）的联合声明则写明这些进展「并非立即且广泛的威胁」[^33]。NSA 声明中的发现是否就是 Anthropic 的论文，截至 2026-12-04 没有官方说明。
+2026-12-02，NSA 要求国家安全系统的所有者、运营者与供应商立即加速迁移到后量子密码，理由是前沿 AI 公司私下披露了影响部分在用密码的发现，加上原本对量子计算机的疑虑[^32]。声明里没有点名受影响的算法，NSA、CISA 与白宫国家网络总监办公室（ONCD）的联合声明则写明这些进展「并非立即且广泛的威胁」[^33]。NSA 声明中的发现是否就是 Anthropic 的论文，截至 2026-12-04 没有官方说明。
 
-密码学家 Filippo Valsorda 依 NSA 附带的盘点清单（要求标出 P-384、P-521 以外的椭圆曲线）推测，X25519 与 Ed25519 可能在传统计算机上就已被削弱，NSA 没有证实这个解读[^34]。如果属实，受影响最大的是 Tor、WireGuard 这类以 Curve25519 为核心的协议。混合密钥交换里的 ML-KEM 与 WireGuard 的预共享密钥在这种情况下仍能保护机密性，这也是 CIRG 鼓励混合方案的原因之一。
+密码学家 Filippo Valsorda 依 NSA 附带的盘点清单（要求标出 P-384、P-521 以外的椭圆曲线）推论，256 位的椭圆曲线（P-256 与 X25519、Ed25519）很可能已被传统攻击破解，或比原先认为的弱，建议尽快停用 256 位椭圆曲线的密钥交换[^34]。Bitsight 的解读相反，认为这份清单只是盘点的项目，不代表其中的曲线已被破解[^41]。NSA 没有证实任何一种解读。如果 Valsorda 的推论成立，受影响最大的是 Tor、WireGuard 这类以 Curve25519 为核心的协议，混合密钥交换里的 ML-KEM 与 WireGuard 的预共享密钥在这种情况下仍能保护机密性。
 
-Cloudflare 在 2026-12-03 把全面后量子（包含后量子身份验证）的目标从 2029 年提前到 2027 年，并说明 Cloudflare 连到源服务器的连接已经支持后量子加密[^35]。
+Cloudflare 在 2026-12-03 把全面后量子（包含后量子身份验证）的目标从 2029 年提前到 2027 年，Cloudflare 连到源服务器的连接也已经支持后量子加密[^35]。
 
 ## 2022–2026 年主要系统的部署进度
 
@@ -111,15 +111,15 @@ Apple 在 iOS 17.4（2024-03）为 iMessage 导入 PQ3 协议，在消息的密�
 
 ### Tor
 
-Tor 的加密分成两层，目前只有最外层开始迁移。最外层是客户端与 guard、relay 与 relay 之间的 TLS 连接，tor 从 0.4.8.17 起在这一层支持 X25519MLKEM768，条件是 tor 链接的 OpenSSL 为 3.5.0 以上。Tor Browser 已经用 OpenSSL 3.5 以上构建，guard 也支持时就会用上[^36]。2026-06 一位 Tor 开发者扫描的结果，约 45%（9,707 个中的 4,326 个）relay 已经支持。链接 LibreSSL 的 relay 因为 tor 本身的问题还用不上，Tor 预计在之后的版本修正。
+Tor 的加密分成两层，目前只有最外层开始迁移。最外层是客户端与 guard、relay 与 relay 之间的 TLS 连接，tor 从 0.4.8.17 起在这一层支持 X25519MLKEM768，条件是 tor 链接的 OpenSSL 为 3.5.0 以上。Tor Browser 已经用 OpenSSL 3.5 以上构建，guard 也支持时就会用上[^36]。2026-06 一位 Tor 开发者扫描的结果，约 45%（9,707 个中的 4,326 个）relay 已经支持。截至 2026-08 论坛上的讨论，链接 LibreSSL 的 relay 因为 tor 本身的问题还用不上，Tor 预计在之后的版本修正。
 
-内层的电路密钥仍以 ntor v3 握手协商，用的是 X25519。Tor 的设计提案 proposal 355（2025-03，状态为 Informational）比较了几种后量子电路握手的做法，还没有选定方案，提案也写明完整的后量子安全需要 relay 换用后量子的身份密钥，这部分不在提案范围内[^37]。洋葱服务的 v3 地址本身就是一把 Ed25519 公钥，目前没有公开的后量子计划。
+内层的电路密钥仍以 ntor v3 握手协商，用的是 X25519。Tor 的设计提案 proposal 355（2025-03，状态为 Informational）比较了几种后量子电路握手的做法，还没有选定方案，提案里也写到完整的后量子安全需要 relay 换用后量子的身份密钥，这部分不在提案范围内[^37]。洋葱服务的 v3 地址本身就是一把 Ed25519 公钥，proposal 355 不涵盖洋葱服务，截至 2026-12 的设计提案清单里也没有洋葱服务的后量子提案。
 
-TLS 层的保护只涵盖两端都支持的那一段连接。电路经过的任何一段 TLS 若仍是传统密码，录下那一段的人日后取得量子计算机，可以先解开 TLS，再从握手还原电路密钥。relay 与网桥的运营者现在能做的是把 tor 链接的 OpenSSL 升到 3.5 以上（Debian 需要 Trixie 以上），用户则保持 Tor Browser 更新。
+TLS 层的保护只涵盖两端都支持的那一段连接。依 Tor 规范，第一跳的电路握手（CREATE2）直接在客户端与 guard 的连接上传送，之后每一跳的握手由前一个 relay 在它自己的连接上送出[^42]。社区依此推论，电路经过的任何一段 TLS 若仍是传统密码，录下那一段的人日后取得量子计算机，可以先解开 TLS，再从那一段上的握手还原后面各跳的电路密钥。relay 与网桥的运营者现在能做的是把 tor 链接的 OpenSSL 升到 3.5 以上（Debian 需要 Trixie 以上），用户则保持 Tor Browser 更新。
 
 ### WireGuard 与 VPN
 
-WireGuard 的密钥交换用 X25519，协议另外留了一个可选的预共享密钥（preshared key，PSK）。两端事先共有的 32 bytes 秘密会混进握手，只要这把 PSK 没有经过传统密码保护的通道传递，量子计算机解开 X25519 也还原不了流量。各家的后量子做法都是用后量子密钥封装来生成这把 PSK：
+WireGuard 的密钥交换用 X25519，协议另外留了一个可选的预共享密钥（preshared key，PSK）。两端事先共有的 32 bytes 秘密会混进握手，只要这把 PSK 没有经过传统密码保护的通道传递，量子计算机解开 X25519 也还原不了流量。Mullvad 与 Rosenpass 都用后量子密钥封装来生成这把 PSK，Tailscale 则在握手里另外加入 ML-KEM：
 
 - Mullvad 用 ML-KEM 与 Classic McEliece 协商 PSK，2025 年起桌面版默认开启[^38]。
 - Rosenpass 是搭配 WireGuard 使用的开源后量子密钥交换协议，同样使用 Classic McEliece 与 Kyber，可以用在所有支持 PSK 的软件[^39]。
@@ -209,10 +209,12 @@ Signal 与主流浏览器的迁移随软件更新自动完成，一般用户需�
 [^31]: [Post-quantum cryptography is still safe](https://blog.cloudflare.com/pq-is-still-safe/) - Cloudflare
 [^32]: [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/) - 美国国家安全局
 [^33]: [Joint Statement from ONCD, NSA, and CISA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/) - 美国国家安全局
-[^34]: [NSA urges immediate post-quantum shift after AI labs report cryptography breakthroughs](https://www.csoonline.com/article/4256210/nsa-urges-immediate-post-quantum-shift-after-ai-labs-report-cryptography-breakthroughs.html) - CSO Online
+[^34]: [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) - Filippo Valsorda
 [^35]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - Cloudflare
 [^36]: [Post-Quantum Cryptography in Tor's TLS Layer: Help needed!](https://forum.torproject.org/t/tor-relays-post-quantum-cryptography-in-tors-tls-layer-help-needed/21288) - Tor Project Forum
 [^37]: [Proposal 355: Options for postquantum circuit extension handshakes](https://spec.torproject.org/proposals/355-revisiting-pq.html) - Tor Project
 [^38]: [Quantum-resistant tunnels are now the default on desktop](https://mullvad.net/en/blog/quantum-resistant-tunnels-are-now-the-default-on-desktop) - Mullvad
 [^39]: [Rosenpass](https://rosenpass.eu/) - Rosenpass
 [^40]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) - Tailscale
+[^41]: [The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't](https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams) - Bitsight
+[^42]: [Creating and extending circuits](https://spec.torproject.org/tor-spec/create-created-cells.html) - Tor Specifications
