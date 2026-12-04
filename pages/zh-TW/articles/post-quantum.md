@@ -33,7 +33,7 @@ NIST IR 8547 的初稿（2024-11 公開徵求意見，截至 2026-10 尚未定�
   <li><span class="tl-when">2025-10</span><span class="tl-b"><span class="tl-t">Signal SPQR</span><span class="tl-d">對話進行中的金鑰更新也具備抗量子能力</span></span></li>
   <li><span class="tl-when">2026-06</span><span class="tl-b"><span class="tl-t">金管會指引</span><span class="tl-d">《金融業後量子密碼遷移參考指引》分三階段推動</span></span></li>
   <li><span class="tl-when">2026-11</span><span class="tl-b"><span class="tl-t">格密碼新結果</span><span class="tl-d">Anthropic 公開 AI 模型找到的四篇格密碼論文，評估對 ML-KEM 與 ML-DSA 沒有實際影響</span></span></li>
-  <li><span class="tl-when">2026-12</span><span class="tl-b"><span class="tl-t">NSA 聲明</span><span class="tl-d">要求國安系統立即加速轉換，Cloudflare 把全面後量子的目標提前到 2027 年，Tailscale 1.106 加入混合握手</span></span></li>
+  <li><span class="tl-when">2026-12</span><span class="tl-b"><span class="tl-t">NSA 聲明</span><span class="tl-d">要求國安系統立即加速轉換，Cloudflare 把全面後量子的目標提前到 2027 年，Tailscale 1.106 加入混合握手，Chrome 公告 2027-03-15 起不再信任 P-256 的 CA 金鑰</span></span></li>
   <li><span class="tl-when">2030</span><span class="tl-b"><span class="tl-t">棄用舊演算法</span><span class="tl-d">NIST IR 8547 初稿提出的棄用年份，香港金管局也以 2030 年為銀行業準備的目標</span></span></li>
   <li><span class="tl-when">2035</span><span class="tl-b"><span class="tl-t">全面禁用</span><span class="tl-d">NIST IR 8547 初稿的禁用年份，也是金管會指引中長期階段的終點，高風險系統優先遷移</span></span></li>
 </ol>
@@ -73,9 +73,11 @@ CIRG 的建議有四點：繼續轉換到後量子密碼，採用 NIST 標準時
 
 2026-12-02，NSA 要求國家安全系統的擁有者、營運者與供應商立即加速轉換到後量子密碼，理由是前沿 AI 公司私下揭露了影響部分在用密碼的發現，加上原本對量子電腦的疑慮[^32]。聲明裡沒有點名受影響的演算法，NSA、CISA 與白宮國家網路總監辦公室（ONCD）的聯合聲明則寫明這些進展「並非立即且廣泛的威脅」[^33]。NSA 聲明中的發現是否就是 Anthropic 的論文，截至 2026-12-04 沒有官方說明。
 
-密碼學家 Filippo Valsorda 依 NSA 附帶的盤點清單（要求標出 P-384、P-521 以外的橢圓曲線）推論，256 位元的橢圓曲線（P-256 與 X25519、Ed25519）很可能已被傳統攻擊破解，或比原先認為的弱，建議盡快停用 256 位元橢圓曲線的金鑰交換[^34]。Bitsight 的解讀相反，認為這份清單只是盤點的項目，不代表其中的曲線已被破解[^41]。NSA 沒有證實任何一種解讀。如果 Valsorda 的推論成立，受影響最大的是 Tor、WireGuard 這類以 Curve25519 為核心的協定，混合金鑰交換裡的 ML-KEM 與 WireGuard 的預先共享金鑰在這種情況下仍能保護機密性。
+密碼學家 Filippo Valsorda 依 NSA 附帶的盤點清單（要求標出 P-384、P-521 以外的橢圓曲線）推論，256 位元的橢圓曲線（P-256 與 X25519、Ed25519）很可能已被傳統攻擊破解，或比原先認為的弱，建議盡快停用 256 位元橢圓曲線的金鑰交換[^34]。Bitsight 對同一份清單的讀法不同，認為它只是盤點的項目，不代表其中的曲線已被破解[^41]。NSA 沒有證實任何一種解讀。如果 Valsorda 的推論成立，受影響最大的是 Tor、WireGuard 這類以 Curve25519 為核心的協定，混合金鑰交換裡的 ML-KEM 與 WireGuard 的預先共享金鑰在這種情況下仍能保護機密性。
 
 Cloudflare 在 2026-12-03 把全面後量子（包含後量子身分驗證）的目標從 2029 年提前到 2027 年，Cloudflare 連到來源伺服器的連線也已經支援後量子加密[^35]。
+
+Chrome 在 2026-12-03 公告，2027-03-15 起不再信任使用 ECDSA P-256 金鑰的憑證機構（CA），憑證鏈接到這類 CA 的網站要換發新憑證，之後 Chrome 會對這類網站顯示整頁警告[^43]。Chrome 也建議網站自己的金鑰離開 P-256、採用 X25519MLKEM768，後量子的身分驗證則規劃以 Merkle Tree Certificates（MTC）達成，預計 2027 年初與 CA 一起提供。公告寫的理由是因應新出現的攻擊，沒有說明 P-256 是否已被削弱。
 
 ## 2022–2026 年主要系統的部署進度
 
@@ -83,7 +85,7 @@ Cloudflare 在 2026-12-03 把全面後量子（包含後量子身分驗證）的
 
 ### 瀏覽器與 TLS
 
-- **Chrome**：Chrome 124（2024-04）預設啟用 Kyber 草案版本的混合金鑰交換 X25519Kyber768Draft00，Chrome 131（2024-11）改用正式標準的 X25519MLKEM768[^4]。兩者在 TLS 的代碼點不同、彼此不相容，讀 2024 年以前的報導時要留意。
+- **Chrome**：Chrome 124（2024-04）預設啟用 Kyber 草案版本的混合金鑰交換 X25519Kyber768Draft00，Chrome 131（2024-11）改用正式標準的 X25519MLKEM768[^4]。兩者在 TLS 的代碼點不同、彼此不相容，讀 2024 年以前的報導時要留意。2026-12 另外公告 2027-03-15 起不再信任 ECDSA P-256 的 CA 金鑰（見[上一節](#lattice-2026)）[^43]。
 - **Firefox**：Firefox 132（2024-10）加入 X25519MLKEM768（Firefox 稱為 mlkem768x25519），桌面版預設啟用，Android 版從 Firefox 145 起預設啟用[^5]。
 - **Safari**：iOS 26、iPadOS 26、macOS Tahoe 26 與 visionOS 26（2025-09）的 TLS 1.3 連線預設提出 X25519MLKEM768，伺服器支援時就協商出混合金鑰交換，Safari 等內建 App 也隨這一版導入[^6][^7]。
 
@@ -141,7 +143,7 @@ Signal 與主流瀏覽器的轉換隨軟體更新自動完成，一般使用者�
 
 - **企業 PKI 與憑證**：用於簽章、認證與長期存證的憑證，需要規劃 ML-DSA 或 SLH-DSA 的轉換路徑。CA/Browser Forum 的伺服器憑證工作小組正在討論允許 ML-DSA 憑證的提案，2026-05 的會議紀錄裡草案仍在修訂[^26]。
 - **VPN 與 IPsec**：商用 VPN 對 PQC 的支援程度不一，企業網路規劃時要納入評估，WireGuard 的做法見上方的 WireGuard 一節。
-- **自己管理的伺服器**：SSH 用戶端要確認實際協商到後量子金鑰交換，`ssh -v` 輸出的 `kex: algorithm` 就是結果。以 2026-12 的 macOS 為例，內建 ssh 的預設順序把 `ecdh-sha2-nistp256` 排在後量子演算法前面，需要在 `~/.ssh/config` 用 `KexAlgorithms` 指定順序。伺服器的 OpenSSH 要 8.5 以上才有 sntrup761x25519，TLS 若用 OpenSSL，要 3.5 以上才能提供 X25519MLKEM768。
+- **自己管理的伺服器**：SSH 用戶端要確認實際協商到後量子金鑰交換，`ssh -v` 輸出的 `kex: algorithm` 就是結果。以 2026-12 的 macOS 為例，內建 ssh 的預設順序把 `ecdh-sha2-nistp256` 排在後量子演算法前面，需要在 `~/.ssh/config` 用 `KexAlgorithms` 指定順序。伺服器的 OpenSSH 要 8.5 以上才有 sntrup761x25519，TLS 若用 OpenSSL，要 3.5 以上才能提供 X25519MLKEM768。網站憑證要確認憑證鏈裡沒有 ECDSA P-256 的 CA，用 `openssl s_client -showcerts` 取出每一層，再以 `openssl x509 -noout -text` 看金鑰類型，在 2027-03-15 之前換發。
 - **長期文件加密**：法務文件、醫療紀錄與研究資料要先確認十年後是否仍須保密，需要的話就改用 PQC 加密。
 - **硬體安全模組（HSM）**：金融與醫療領域的 HSM 需要供應商提供 PQC 演算法，更新週期長。
 
@@ -218,3 +220,4 @@ Signal 與主流瀏覽器的轉換隨軟體更新自動完成，一般使用者�
 [^40]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) - Tailscale
 [^41]: [The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't](https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams) - Bitsight
 [^42]: [Creating and extending circuits](https://spec.torproject.org/tor-spec/create-created-cells.html) - Tor Specifications
+[^43]: [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) - Google
