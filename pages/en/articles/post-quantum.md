@@ -108,7 +108,7 @@ Apple introduced the PQ3 protocol for iMessage in iOS 17.4 (March 2024), adding 
 ### SSH and PGP
 
 - OpenSSH 9.0 (April 2022) made the `sntrup761x25519` hybrid the default, 9.9 (September 2024) added the ML-KEM-based `mlkem768x25519-sha256`, 10.0 (April 2025) made that the default, and 10.1 (October 2025) warns when a connection negotiates a non-post-quantum algorithm[^11]
-- age 1.3.0 (December 2025) added hybrid post-quantum recipients based on ML-KEM-768[^20]
+- age 1.3.0 (December 2025) added hybrid post-quantum recipients based on ML-KEM-768, and since 1.4.0 (December 2026) `age-keygen` generates post-quantum keys by default and warns when encrypting to classic keys[^20]
 - The post-quantum extension to OpenPGP was published as RFC 9980 in June 2026[^21], and Sequoia PGP supports it from sequoia-openpgp 2.4.0 (July 2026)[^22]. GnuPG added Kyber encryption earlier, in 2.5.0 (July 2024), and the 2.5 series is now ready for production use, though without post-quantum signatures[^23][^24]. GnuPG follows the LibrePGP specification, which differs from the IETF one in details such as algorithm identifiers[^25]
 
 ### Tor
@@ -197,7 +197,7 @@ Across jurisdictions, the transferable judgement stays the same: follow the NIST
 [^17]: [A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography), European Commission
 [^18]: [The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF), National Security Agency
 [^19]: [Future-proofing data integrity: Quantum-safe digital signatures in Cloud KMS](https://cloud.google.com/blog/products/identity-security/future-proofing-data-integrity-quantum-safe-digital-signatures-in-cloud-kms), Google Cloud
-[^20]: [age v1.3.0](https://github.com/FiloSottile/age/releases/tag/v1.3.0), age
+[^20]: [age v1.3.0](https://github.com/FiloSottile/age/releases/tag/v1.3.0), [age v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0), age
 [^21]: [RFC 9980: Post-Quantum Cryptography in OpenPGP](https://www.rfc-editor.org/info/rfc9980/), IETF / RFC Editor
 [^22]: [sequoia-openpgp NEWS](https://gitlab.com/sequoia-pgp/sequoia/-/blob/main/openpgp/NEWS), Sequoia PGP
 [^23]: [GnuPG 2.5.0 released for public testing](https://lists.gnupg.org/pipermail/gnupg-announce/2024q3/000484.html), [GnuPG 2.5.13 released](https://lists.gnupg.org/pipermail/gnupg-announce/2025q4/000498.html), GnuPG
