@@ -108,7 +108,7 @@ Apple 在 iOS 17.4（2024-03）为 iMessage 导入 PQ3 协议，在消息的密�
 ### SSH 与 PGP
 
 - OpenSSH 9.0（2022-04）把 sntrup761x25519 混合密钥交换设为默认，9.9（2024-09）加入以 ML-KEM 为基础的 mlkem768x25519-sha256，10.0（2025-04）改以它为默认，10.1（2025-10）在协商到非后量子算法时显示警告[^11]。
-- age 在 2025-12 的 1.3.0 版加入以 ML-KEM-768 为基础的混合后量子收件人[^20]。
+- age 在 2025-12 的 1.3.0 版加入以 ML-KEM-768 为基础的混合后量子收件人，2026-12 的 1.4.0 起 `age-keygen` 默认生成后量子密钥，加密给传统密钥时显示警告[^20]。
 - OpenPGP 的后量子扩展在 2026-06 发布为 RFC 9980[^21]，Sequoia PGP 从 2026-07 的 sequoia-openpgp 2.4.0 起支持[^22]。GnuPG 在 2024-07 的 2.5.0 就加入 Kyber 加密，2.5 系列已可用于生产环境，还不支持后量子签名[^23][^24]。GnuPG 依循的是 LibrePGP 规范，算法编号等细节跟 IETF 的版本不同[^25]。
 
 ### Tor
@@ -197,7 +197,7 @@ Signal 与主流浏览器的迁移随软件更新自动完成，一般用户需�
 [^17]: [A Coordinated Implementation Roadmap for the Transition to Post-Quantum Cryptography](https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography) - 欧盟委员会
 [^18]: [The Commercial National Security Algorithm Suite 2.0 and Quantum Computing FAQ](https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF) - 美国国家安全局
 [^19]: [Future-proofing data integrity: Quantum-safe digital signatures in Cloud KMS](https://cloud.google.com/blog/products/identity-security/future-proofing-data-integrity-quantum-safe-digital-signatures-in-cloud-kms) - Google Cloud
-[^20]: [age v1.3.0](https://github.com/FiloSottile/age/releases/tag/v1.3.0) - age
+[^20]: [age v1.3.0](https://github.com/FiloSottile/age/releases/tag/v1.3.0)、[age v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0) - age
 [^21]: [RFC 9980: Post-Quantum Cryptography in OpenPGP](https://www.rfc-editor.org/info/rfc9980/) - IETF / RFC Editor
 [^22]: [sequoia-openpgp NEWS](https://gitlab.com/sequoia-pgp/sequoia/-/blob/main/openpgp/NEWS) - Sequoia PGP
 [^23]: [GnuPG 2.5.0 released for public testing](https://lists.gnupg.org/pipermail/gnupg-announce/2024q3/000484.html)、[GnuPG 2.5.13 released](https://lists.gnupg.org/pipermail/gnupg-announce/2025q4/000498.html) - GnuPG
