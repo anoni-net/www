@@ -54,13 +54,19 @@ page = "updates"
 # 三個輸出目標。onion 版本在寫檔前把 clearnet 網址改寫成 onion，順序由長到短，
 # 子網域與路徑要排在網域本身之前。沒有 onion 版本的服務（CryptPad、Send、onionoo）
 # 不在這裡，onion 頁面上照樣連到 clearnet。
-# clearnet = true 的目標有 canonical、Onion-Location 與結構化資料，analytics 載入流量統計。
+# clearnet = true 的目標有 canonical、Onion-Location 與結構化資料，有 analytics 的目標載入流量統計。
 [targets.clearnet]
 base = "https://anoni.net"
 clearnet = true
-analytics = true
 # extra/ 底下只有這個目標要的檔案，原樣輸出到根目錄
 extra = ["llms.txt"]
+
+# 流量統計（自架的 Umami）。送出前先經過 templates/_analytics.html.j2 的過濾，
+# build.py --check 只放行符合這組設定的 script。onion 與 IPFS 不載入。
+[targets.clearnet.analytics]
+src = "https://aa.anoni.net/script.js"
+website_id = "2b8d98c3-5bc4-45ef-958f-6cd9b770502e"
+domains = "anoni.net"
 
 [targets.onion]
 base = "http://anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion"

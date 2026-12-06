@@ -77,6 +77,11 @@ ARTICLES_SLUG = "articles"
 # pages/zh-TW/library/<文件>/<章節>.md 是譯文的章節，只有正體中文。章節的順序寫在正體中文導讀頁
 # front matter 的 chapters
 LIBRARY_SLUG = "library"
+
+# 流量統計允許送出的自訂事件，每個欄位列出允許的值（做法同新聞導讀的 ANALYTICS_EVENTS）。
+# templates/_analytics.html.j2 的送出前過濾只放行這裡列出的事件與值，其餘整筆不送。
+# 目前沒有自訂事件，只送頁面瀏覽。站內連結的點擊事件見 anoni-net/www#123 的第二步。
+ANALYTICS_EVENTS: dict[str, dict[str, list[str]]] = {}
 # 社群動態的標籤：新增（專案或服務上線）、活動、更新（工作進度）。觀點、立場與經驗不加標籤。
 # 顏色照品牌素材頁的「公告 tag」
 UPDATE_KINDS = ("new", "event", "update")
@@ -329,6 +334,7 @@ class Site:
         self.env.globals["icon"] = icon
         self.env.globals["logo"] = logo
         self.env.globals["asset"] = asset
+        self.env.globals["analytics_events"] = ANALYTICS_EVENTS
         self.env.filters["toc"] = toc
         self.slugs = page_slugs(PAGES / self.langs[0].code)
         self.git_dates = git_dates()
@@ -1215,6 +1221,28 @@ LOADED = re.compile(r'<(?:img|source|video|audio|iframe|embed|script)\b[^>]*?\ss
                     r'|<link\b[^>]*?rel="stylesheet"[^>]*?\shref="(https?://[^"]+)"')
 
 
+SCRIPT_TAG = re.compile(r"<script\b([^>]*)>", re.I)
+SCRIPT_ATTR = re.compile(r'([a-zA-Z:-]+)(?:="([^"]*)")?')
+
+
+def script_problem(attrs: dict[str, str], analytics: dict | None) -> str | None:
+    """頁面上的 script 只准三種：結構化資料、流量統計送出前的過濾（內嵌）與 Umami 本體。
+
+    Umami 那支要帶著送出前的過濾、網域限制與 Do Not Track，少一個就不放行。2026-12 之前
+    首頁只載入 Umami 本身，網址的查詢字串原樣送出，也不理會 Do Not Track（anoni-net/www#123）。
+    """
+    if attrs.get("type") == "application/ld+json":
+        return None
+    if analytics and "src" not in attrs and attrs.get("data-anoni") == "before-send":
+        return None
+    if analytics and attrs.get("src") == analytics["src"]:
+        want = {"data-website-id": analytics["website_id"], "data-domains": analytics["domains"],
+                "data-before-send": "anoniBeforeSend", "data-do-not-track": "true"}
+        wrong = [f'{k}="{v}"' for k, v in want.items() if attrs.get(k) != v]
+        return f"流量統計的 script 缺少或寫錯 {'、'.join(wrong)}" if wrong else None
+    return f"不在白名單裡的 script {attrs.get('src') or attrs}"
+
+
 def check(site: Site, outs: list[Path]) -> list[str]:
     import xml.etree.ElementTree as ET
     problems = []
@@ -1269,6 +1297,19 @@ def check(site: Site, outs: list[Path]) -> list[str]:
                 got = re.search(r'<html lang="([^"]*)"', dest.read_text(encoding="utf-8"))[1] if dest.exists() else None
                 if got != want:
                     problems.append(f"{out.name}/{rel}：語言切換 {want} 指到 {href}，那一頁是 {got}")
+            # script 只准結構化資料與流量統計。有 analytics 的目標，送出前的過濾要排在 Umami 前面，
+            # 順序反了的話 Umami 載入時還找不到 anoniBeforeSend，第一筆頁面瀏覽會原樣送出
+            analytics = target.get("analytics")
+            tags = [dict((k, v or "") for k, v in SCRIPT_ATTR.findall(m[1])) for m in SCRIPT_TAG.finditer(text)]
+            for attrs in tags:
+                if why := script_problem(attrs, analytics):
+                    problems.append(f"{out.name}/{rel}：{why}")
+            if analytics:
+                kinds = [("before-send" if a.get("data-anoni") == "before-send" else "umami" if a.get("src") == analytics["src"]
+                          else None) for a in tags]
+                kinds = [k for k in kinds if k]
+                if kinds != ["before-send", "umami"]:
+                    problems.append(f"{out.name}/{rel}：流量統計要先載入送出前的過濾再載入 Umami，各一次，實際是 {kinds}")
             # 瀏覽器會自動載入的資源只能來自本站的主機。引用其他網站的圖片，讀者一開頁面就對那個
             # 網站發出請求，onion 版本的讀者也一樣，圖片先放到 assets.anoni.net 再引用
             for url in (m[1] or m[2] for m in LOADED.finditer(text)):

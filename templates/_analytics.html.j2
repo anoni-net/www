@@ -1,0 +1,82 @@
+{# 流量統計，只有 site.toml 設了 analytics 的目標（clearnet）會載入，onion 與 IPFS 不載入。
+   做法同新聞導讀的 templates/_analytics.html.j2 與文件站的 overrides/main.html：
+   第一支是送出前的過濾，Umami 的每一筆資料都先經過 anoniBeforeSend，回傳 null 就不送。
+   只送頁面瀏覽與 build.py 的 ANALYTICS_EVENTS 列出的事件，不送效能資料。
+   build.py --check 只放行這兩支 script，Umami 那支少了 data-before-send、data-domains
+   或 data-do-not-track 都不會通過。 #}
+<script data-anoni="before-send">
+(function () {
+  // 網址只留這四個 utm_ 參數，其餘 query 與 # 之後的片段一律拿掉。
+  // 讀者從搜尋結果或外站帶進來的參數可能含有搜尋詞或追蹤碼，不該進分析資料庫
+  var UTM = ["utm_source", "utm_medium", "utm_campaign", "utm_content"];
+  // 允許的事件與各欄位的值，來自 build.py 的 ANALYTICS_EVENTS
+  var EVENTS = {{ analytics_events|tojson }};
+
+  function scrubUrl(url) {
+    if (typeof url !== "string" || !url) return url;
+    var hash = url.indexOf("#");
+    if (hash >= 0) url = url.slice(0, hash);
+    var q = url.indexOf("?");
+    if (q < 0) return url;
+    var kept = [];
+    var parts = url.slice(q + 1).split("&");
+    for (var i = 0; i < parts.length; i++) {
+      if (UTM.indexOf(parts[i].split("=")[0]) >= 0 && parts[i].length <= 64) kept.push(parts[i]);
+    }
+    return kept.length ? url.slice(0, q) + "?" + kept.join("&") : url.slice(0, q);
+  }
+
+  // 螢幕尺寸捨去到百位，判斷裝置類別夠用，又不留精確的指紋
+  function coarseScreen(screen) {
+    if (typeof screen !== "string") return screen;
+    var m = screen.match(/^(\d+)x(\d+)$/);
+    if (!m) return screen;
+    var floor100 = function (n) { return Math.max(100, Math.floor(n / 100) * 100); };
+    return floor100(+m[1]) + "x" + floor100(+m[2]);
+  }
+
+  // 事件的欄位要剛好是清單上的那幾個，值也要在清單裡，否則整筆不送
+  function scrubData(name, data) {
+    var spec = EVENTS[name];
+    var out = {};
+    var count = 0;
+    if (data && typeof data === "object") {
+      for (var extra in data) {
+        if (Object.prototype.hasOwnProperty.call(data, extra) && !Object.prototype.hasOwnProperty.call(spec, extra)) return null;
+      }
+    }
+    for (var key in spec) {
+      if (!Object.prototype.hasOwnProperty.call(spec, key)) continue;
+      if (!data || spec[key].indexOf(data[key]) < 0) return null;
+      out[key] = data[key];
+      count++;
+    }
+    return count ? out : undefined;
+  }
+
+  window.anoniBeforeSend = function (type, payload) {
+    // data-do-not-track 只看舊的 doNotTrack，Global Privacy Control 在這裡一併尊重
+    if (window.navigator && window.navigator.globalPrivacyControl === true) return null;
+    if (type !== "event" || !payload || typeof payload !== "object") return null;
+    var out = {};
+    for (var key in payload) {
+      if (Object.prototype.hasOwnProperty.call(payload, key)) out[key] = payload[key];
+    }
+    out.url = scrubUrl(out.url);
+    out.referrer = scrubUrl(out.referrer);
+    out.screen = coarseScreen(out.screen);
+    if (typeof out.name === "string") {
+      if (!Object.prototype.hasOwnProperty.call(EVENTS, out.name)) return null;
+      var data = scrubData(out.name, out.data);
+      if (data === null) return null;
+      if (data) out.data = data; else delete out.data;
+    } else {
+      // 頁面瀏覽不該帶 data 與 name
+      delete out.data;
+      delete out.name;
+    }
+    return out;
+  };
+})();
+</script>
+<script defer src="{{ target.analytics.src }}" data-website-id="{{ target.analytics.website_id }}" data-domains="{{ target.analytics.domains }}" data-before-send="anoniBeforeSend" data-do-not-track="true"></script>
