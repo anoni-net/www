@@ -1,0 +1,110 @@
+---
+title: AI 破解加密的傳言與各方的後量子應對
+description: 到 2026 年 12 月 8 日，NSA 與 AI 公司都沒有公開受影響的演算法。整理各方說明、混合金鑰交換、BN254 警告與加密貨幣的量子風險，以及一般使用者可以做的事。
+date: 2026-12-08
+---
+
+12 月初，「AI 破解了加密」的說法跟著兩則新聞流傳開來，各國機關與科技公司也在同一週加快換上能抵禦量子電腦的加密。到 12 月 8 日，NSA 與 AI 公司都沒有公開受影響的演算法，公開資料裡也沒有在用的加密被實際破解的紀錄，多數人不需要停用任何加密工具。
+
+## 目前的狀況
+
+- **受影響的演算法**：NSA 與 AI 公司都沒有公開，公開資料裡也沒有在用的加密被實際破解的紀錄
+- **兩件事無關**：Anthropic 的格密碼論文離攻破已標準化的演算法還很遠。依 Anthropic 與 OpenAI 的聲明，NSA 提到的是另外找到的弱點
+- **後量子標準**：NIST 表示仍有信心，兩家 AI 公司的聲明也寫明不受影響
+- **研究暫停**：路透社報導 Google、OpenAI 與 Anthropic 應 NSA 要求暫停用 AI 做密碼學研究，當事方還沒有回應
+- **遷移時程**：NSA 與 Cloudflare 加快改用後量子密碼，Chrome 與 Edge 計畫在 2027 年 3 月 15 日前停止信任 P-256 金鑰的憑證機構。台灣的金管會指引與資安署的規劃（資安署的部分依媒體報導）都以 2035 年為遷移目標
+- **一般使用者**：保持 Signal 與瀏覽器更新即可，不必換工具
+- **加密貨幣**：以太坊基金會另外發布 BN254 曲線的安全警告，Tornado Cash 使用者需在幾週內提領，見[加密貨幣與匿名支付](#crypto)
+
+## 各方的說明
+
+11 月 30 日，Anthropic 公開四篇格密碼的數學論文，結果由內部研究用的 AI 模型找到[^1]。格密碼是後量子加密的數學基礎，論文的攻擊需要遠超過現有規模的量子電腦，事先審閱的密碼學家也初步評估離攻破已標準化的演算法還很遠，但預期攻擊還會再改進[^2]。
+
+12 月 2 日，美國國家安全局（NSA）要求國安系統立即加速改用後量子密碼，理由是 AI 公司向美國政府通報了影響部分在用密碼的發現[^3]。NSA 與其他機關的聯合聲明寫明，新的進展不是立即且廣泛的威脅[^4]。
+
+12 月 5 日 Anthropic 與 OpenAI 的聯合聲明寫明，NSA 提到的發現是研究人員測試未發布的模型時另外找到的弱點，與格密碼論文無關，也不影響後量子標準[^5]。英國國家網路安全中心（NCSC）的技術長也證實這項發現是新的而且成立[^6]。
+
+NSA 與兩家公司都沒有指名演算法。密碼學家 Filippo Valsorda 依 NSA 附上的盤點清單，推測瀏覽器與 SSH 常用的橢圓曲線很可能已被破解或大幅削弱[^7]。資安公司 Bitsight 認為那只是盤點用的檢查表[^8]，官方沒有證實任何一種讀法。
+
+之後幾天，美國國家標準與技術研究院（NIST）表示對後量子標準仍有信心，很快會發布修訂後、更積極的舊演算法汰換時程[^9]。路透社 12 月 6 日引述知情人士，Google、OpenAI 與 Anthropic 已應 NSA 的要求暫停用 AI 做密碼學研究，三家公司與 NSA 都沒有立即回應置評請求[^10]。
+
+業者的時程也跟著提前。Cloudflare 把全面改用後量子加密的目標從 2029 年提前到 2027 年[^11]。Chrome 與 Edge 都計畫最晚在 2027 年 3 月 15 日停止信任使用 P-256 金鑰的憑證機構，屆時沒換憑證的網站會出現整頁警告[^12][^13]。
+
+台灣的數位發展部資安署預計在今年底前發布政府機關的後量子密碼遷移政策，並擬訂實務參考手冊[^14]，依 12 月 4 日的媒體報導，目標是 2035 年完成整體政府機關的遷移[^15]。金管會 6 月的指引也建議金融業在 2035 年前完成遷移，實際期程會依國際標準滾動調整[^16]。兩者規劃的是機關與業者的遷移，一般使用者不需要因此做什麼。
+
+## 對一般使用者的影響
+
+一般使用者要留意的風險稱為「現在收集、未來解密」（harvest now, decrypt later）。有人今天錄下加密的連線，存起來等日後有能力時再解開，現在看起來安全的訊息，幾年後可能被讀到。
+
+影響的大小取決於內容要保密多久。日常的瀏覽與聊天，過幾年多半已經不重要。病歷、法律文件、消息來源的身分，或在高風險地區的通訊，十年後被解開仍會傷害當事人，這類內容最需要先換上後量子的保護。
+
+不必因此刪除帳號或停用加密工具。Signal 與主流瀏覽器已經用上後量子的保護，多數人保持軟體更新即可。
+
+## 混合金鑰交換
+
+各方這次的應對，多半是在原本的演算法旁邊再加上一個能抵禦量子電腦的演算法，稱為混合（hybrid）做法。以瀏覽器用的 X25519MLKEM768 為例，連線時同時用傳統的 X25519 與後量子的 ML-KEM 各算出一份金鑰，再合成實際加密用的那一把。
+
+攻擊者要兩種都破解，才能解開錄下的連線。NSA 提到的弱點如果落在 X25519 這類橢圓曲線，ML-KEM 那一半仍然擋著。
+
+保留傳統演算法，是因為後量子演算法受密碼學界檢驗的時間還短，2022 年就有一個 NIST 評選中的候選演算法 SIKE 被人用一般電腦在約一小時內破解[^17]。混合之後，就算後量子那一半出了問題，安全性也不會低於只用傳統演算法的時候。Signal、Tor 中繼節點之間的連線、age 1.4.0 與 Tailscale 1.106 都採用混合設計[^18][^19][^20]。
+
+混合做法目前只用在金鑰交換，保護的是連線與檔案的內容。網站憑證這類身分驗證仍用傳統的簽章，還沒有混合的版本。Chrome 與 Edge 會先淘汰 P-256 金鑰的憑證機構，後量子的憑證預計 2027 年初開始提供[^12]。
+
+## 加密貨幣與匿名支付 { #crypto }
+
+用過 Tornado Cash 這類以太坊匿名支付工具的人，現在就有一件與量子電腦無關的事要處理。以太坊基金會 12 月 6 日發布安全警告，零知識證明常用的 BN254 曲線應視為不安全，沒有量子電腦的攻擊者也包含在內[^21]。Tornado Cash、RAILGUN 與 Privacy Pools 都依賴這條曲線，一般錢包裡的 ETH 與代幣不受影響。
+
+基金會建議 Tornado Cash 使用者在接下來幾週內逐筆提領到自己控制的錢包，不必急，也要提防假冒的網站與救援服務。RAILGUN 與 Privacy Pools 的使用者請看各自專案的說明。公告沒有說明原因，也沒有提到 NSA 或 AI 公司的發現。
+
+量子電腦的風險在更遠的未來，但區塊鏈上的交易永久公開、任何人都能保存，等於已經被「現在收集」。比特幣、以太坊與 Monero 的簽章都建立在橢圓曲線上，曲線一旦被量子電腦破解，鏈上公開過的公鑰可能被算出私鑰、資金被轉走。隱私幣還多一層風險，過去交易的匿名性可能被回溯揭露。
+
+各專案的轉換多半在這次事件之前就已開始規劃，都還沒完成。比特幣的 BIP-360 草案提出新的輸出類型，避免公鑰長期公開在鏈上，後量子簽章留待之後的提案[^22]。Zcash 已定案的 ZIP 2005 規劃新的遮蔽池，曲線被破解、舊協定停用之後，裡面的資金仍能取回[^23]。留在舊遮蔽池的資金需先移過去。
+
+Monero 研究實驗室的討論寫明，即使是即將採用的新位址格式，量子攻擊者只要知道一個錢包位址，仍能還原該錢包大部分的收款與金額[^24]。公開張貼捐款位址的組織要特別留意這點，下一代位址格式正在挑選能防範的後量子加密。隱私幣、混幣器與其他匿名支付方式的差異與法律風險，整理在文件站的[加密貨幣的隱私光譜](docs:tools/crypto-privacy-spectrum/)與[匿名支付研究專題](/join/payments-research/)。
+
+## 你可以怎麼做
+
+- **保持更新**：Signal 與主流瀏覽器都已加入後量子的混合金鑰交換，保護隨軟體更新自動啟用，瀏覽器要連到也支援的網站才會用上。Signal 與瀏覽器各自保護到哪裡，見文件站的[端對端加密的保護範圍](docs:basics/e2ee/)
+- **不必換工具**：從已經支援後量子的 Signal 換到還沒支援的工具，保護反而變少。Matrix 的加密到 12 月還沒有後量子機制
+- **長期保存的檔案**：十年後仍需保密的檔案，可以加密給後量子金鑰。age 命令列工具從 12 月 1 日發布的 1.4.0 版起，`age-keygen` 預設產生後量子金鑰。文件站的 [age 檔案加密工具](docs:utils/age/)同樣預設產生後量子金鑰，在瀏覽器裡就能加密
+- **自己管理伺服器**：確認 SSH 與 TLS 實際協商到後量子金鑰交換，也確認網站的憑證鏈裡沒有 P-256 金鑰的憑證機構，在 2027 年 3 月 15 日前換發。檢查方法整理在[後量子密碼概觀](/articles/post-quantum/)
+
+## 社群服務的檢查
+
+我們也盤點了社群自己的服務。瀏覽器連到社群網站時，先連上的 Cloudflare 已經支援後量子金鑰交換。社群主機之間的 Tailscale 已升級到支援混合握手的版本，Vessel 的節點與檢測主機也已支援後量子金鑰交換。Vessel 裝置檢測的報告、負責人摘要與研究資料，這週也改用 age 的後量子金鑰加密。
+
+還沒完成的部分，Cloudflare 連回主機的那一段、管理用的 SSH 連線與部分主機的 TLS 仍是傳統加密，要等作業系統與 OpenSSL 升級。社群網站目前的憑證由 P-256 金鑰的憑證機構簽發，會在 2027 年 3 月 15 日前換掉。
+
+Vessel 的隧道除了 X25519，每台裝置另有一把預先共享金鑰。金鑰從社群主機送到節點這一段已經有後量子保護，經過 Cloudflare 的那一段要等上面的升級，送達之後留在主機上的暫存也還要清除。
+
+## 相關閱讀
+
+- [後量子密碼概觀](/articles/post-quantum/)
+- [AI 找到的格密碼攻擊與 NSA 加速後量子轉換的要求](news:2026/12/nsa-pqc-lattice/)
+- [端對端加密的保護範圍](docs:basics/e2ee/)
+- [加密貨幣的隱私光譜](docs:tools/crypto-privacy-spectrum/)
+
+[^1]: [anthropics/formal-math: lattices](https://github.com/anthropics/formal-math/tree/main/lattices) - Anthropic
+[^2]: [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/) - Cryptography Incident Review Group
+[^3]: [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-national-security-systems/) - 美國國家安全局
+[^4]: [Joint Statement from ONCD, NSA, and CISA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/) - 美國國家安全局
+[^5]: [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) - Anthropic
+[^6]: [UK cyber agency confirms new encryption threat, separate from Anthropic research](https://therecord.media/uk-cryptography-cyber-encryption) - The Record
+[^7]: [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) - Filippo Valsorda
+[^8]: [The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't](https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams) - Bitsight
+[^9]: [NIST Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) - NIST
+[^10]: [NSA is weighing restrictions on AI-powered cryptography work: Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html) - CNBC（轉載路透社）
+[^11]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - Cloudflare
+[^12]: [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) - Google
+[^13]: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/) - Microsoft Edge Blog
+[^14]: [資通安全網路月報（115年7月）](https://moda.gov.tw/ACS/press/report/20430) - 數位發展部資通安全署
+[^15]: [資安署：拚年底發布政府後量子密碼遷移策略　助盤點評估](https://www.cna.com.tw/news/afe/202612040272.aspx) - 中央社
+[^16]: [金管會發布「金融業後量子密碼遷移參考指引」 引導金融機構強化量子風險整備](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0%2C2&mcustomize=news_view.jsp&dataserno=202606180001&dtable=News) - 金融監督管理委員會
+[^17]: [An efficient key recovery attack on SIDH](https://eprint.iacr.org/2022/975) - Wouter Castryck、Thomas Decru
+[^18]: [Signal Protocol and Post-Quantum Ratchets](https://signal.org/blog/spqr/) - Signal
+[^19]: [age v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0) - age
+[^20]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) - Tailscale
+[^21]: [A security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning) - Ethereum Foundation
+[^22]: [BIP-360: Pay-to-Merkle-Root (P2MR)](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) - Bitcoin BIPs
+[^23]: [ZIP 2005: Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005) - Zcash
+[^24]: [Post-quantum encryption（monero-project/research-lab#151）](https://github.com/monero-project/research-lab/issues/151) - Monero Research Lab

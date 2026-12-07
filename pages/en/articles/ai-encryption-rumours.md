@@ -1,0 +1,110 @@
+---
+title: The "AI breaks encryption" rumours and the post-quantum response
+description: As of 8 December 2026, neither the NSA nor the AI companies have named the affected algorithms. What each party has said, hybrid key exchange, the BN254 warning, quantum risk to cryptocurrency, and what users can do.
+date: 2026-12-08
+---
+
+In early December, claims that "AI has broken encryption" spread along with two news stories, and in the same week agencies and tech companies around the world sped up their move to encryption that resists quantum computers. As of 8 December, neither the NSA nor the AI companies have named the affected algorithms, nothing public shows a practical break of any encryption in use, and most people do not need to stop using any encryption tool.
+
+## Where things stand
+
+- **Affected algorithms**: neither the NSA nor the AI companies have named any, and nothing public shows a practical break of any encryption in use
+- **Two unrelated events**: Anthropic's lattice papers fall far short of breaking the standardized algorithms. According to Anthropic and OpenAI, what the NSA referred to are separate weaknesses
+- **Post-quantum standards**: NIST says it remains confident in them, and the two AI companies' statement says they are not affected
+- **Research paused**: Reuters reports that Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request, with no response yet from those involved
+- **Migration timelines**: the NSA and Cloudflare are speeding up the move to post-quantum cryptography, and Chrome and Edge plan to stop trusting certificate authorities with P-256 keys by 15 March 2027. In Taiwan, the Financial Supervisory Commission's guidelines and the Administration for Cyber Security's plans (according to media reports) both target 2035
+- **Ordinary users**: keeping Signal and your browser updated is enough, with no need to switch tools
+- **Cryptocurrency**: the Ethereum Foundation separately issued a security warning about the BN254 curve, and Tornado Cash users should withdraw within weeks; see [Cryptocurrency and anonymous payments](#crypto)
+
+## What each party has said
+
+On 30 November, Anthropic published four mathematical papers on lattice cryptography, with results found by an internal research AI model[^1]. Lattices are the mathematical basis of post-quantum encryption. The attack in the papers would need a quantum computer far beyond anything that exists, and cryptographers who reviewed the results in advance found in an initial assessment that it falls far short of breaking the standardized algorithms, while expecting the attack to be improved[^2].
+
+On 2 December, the US National Security Agency (NSA) told national security systems to accelerate their move to post-quantum cryptography immediately, citing discoveries, disclosed to the US government by AI companies, that affect some cryptography in use[^3]. A joint statement from the NSA and other agencies says the advances are not an immediate and widespread threat[^4].
+
+A 5 December joint statement from Anthropic and OpenAI says the discoveries the NSA referred to are separate weaknesses their researchers found while testing unreleased models, unrelated to the lattice papers and not affecting the post-quantum standards[^5]. The chief technology officer of the UK National Cyber Security Centre (NCSC) has also confirmed that the discovery is new and valid[^6].
+
+Neither the NSA nor the two companies have named any algorithms. Based on the inventory checklist attached to the NSA advisory, the cryptographer Filippo Valsorda suspects that elliptic curves widely used by browsers and SSH are likely broken or significantly weaker[^7]. The security firm Bitsight sees only a checklist for taking stock[^8], and officials have confirmed neither reading.
+
+In the days since, the US National Institute of Standards and Technology (NIST) said it remains confident in its post-quantum standards and will soon publish a revised, more aggressive timeline for retiring older algorithms[^9]. Citing people familiar with the matter, Reuters reported on 6 December that Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request. Neither the NSA nor the three companies immediately responded to requests for comment[^10].
+
+Industry timelines have moved forward too. Cloudflare moved its target for going fully post-quantum from 2029 up to 2027[^11]. Chrome and Edge both plan to stop trusting certificate authorities that use P-256 keys by 15 March 2027, after which sites that have not replaced their certificates will show a full-page warning[^12][^13].
+
+In Taiwan, the Administration for Cyber Security under the Ministry of Digital Affairs plans to publish a post-quantum migration policy for government agencies by the end of this year, along with a practical reference handbook[^14]. According to media reports on 4 December, the target is to complete the migration across government agencies by 2035[^15]. Guidelines the Financial Supervisory Commission issued in June recommend that the financial sector complete its migration by 2035, with the timeline to be reviewed as international standards evolve[^16]. Both plans cover agencies and financial institutions, and ordinary users do not need to do anything because of them.
+
+## What this means for ordinary users
+
+The risk ordinary users should keep in mind is "harvest now, decrypt later": someone records encrypted connections today and stores them until they are able to decrypt them, so messages that look safe now could be read in a few years.
+
+How much this matters depends on how long the content has to stay secret. Everyday browsing and chat mostly stop mattering after a few years. Medical records, legal documents, the identity of a source, or communication from a high-risk place can still hurt people if decrypted ten years from now, and that kind of content needs post-quantum protection first.
+
+There is no reason to delete accounts or stop using encryption tools. Signal and the major browsers already use post-quantum protection, and for most people keeping software updated is enough.
+
+## Hybrid key exchange
+
+Most of the responses this time add an algorithm that resists quantum computers alongside the existing one, an approach called hybrid. In X25519MLKEM768, the key exchange browsers use, a connection derives one key with the classical X25519 and another with the post-quantum ML-KEM, then combines them into the key that actually encrypts the traffic.
+
+An attacker has to break both to decrypt a recorded connection. If the weakness the NSA referred to lies in elliptic curves such as X25519, the ML-KEM half still holds.
+
+The classical algorithm stays because post-quantum algorithms have had far less scrutiny from cryptographers: in 2022, SIKE, a candidate in NIST's selection process, was broken in about an hour on an ordinary computer[^17]. With a hybrid, even if the post-quantum half fails, security is no worse than with the classical algorithm alone. Signal, connections between Tor relays, age 1.4.0 and Tailscale 1.106 all use a hybrid design[^18][^19][^20].
+
+For now, hybrids cover key exchange only, protecting the content of connections and files. Authentication such as website certificates still relies on classical signatures, with no hybrid version yet. Chrome and Edge will first drop certificate authorities with P-256 keys, and post-quantum certificates are expected from early 2027[^12].
+
+## Cryptocurrency and anonymous payments { #crypto }
+
+If you have used an Ethereum privacy tool such as Tornado Cash, there is something to deal with now, and it has nothing to do with quantum computers. On 6 December the Ethereum Foundation published a security warning that BN254, a curve widely used for zero-knowledge proofs, should be treated as insecure, including against attackers without quantum computers[^21]. Tornado Cash, RAILGUN and Privacy Pools all depend on this curve. ETH and tokens in ordinary wallets are not affected.
+
+The Foundation recommends that Tornado Cash users calmly withdraw their deposits, one at a time, to a wallet they control over the coming weeks, and watch out for fake sites and fake recovery services. RAILGUN and Privacy Pools users should look to those projects for guidance. The warning gives no reason and does not mention the NSA or the AI companies' findings.
+
+The quantum risk lies further ahead, but blockchain transactions are public forever and anyone can store them, so they have in effect already been harvested. Bitcoin, Ethereum and Monero signatures all rely on elliptic curves. If those curves are broken by a quantum computer, any public key that has appeared on chain could yield its private key, and the funds could be moved. Privacy coins carry an extra risk: the anonymity of past transactions could be undone after the fact.
+
+Most projects began planning their transition before these events, and none has finished. Bitcoin's draft BIP-360 proposes a new output type that keeps public keys from sitting exposed on chain for long, leaving post-quantum signatures to a later proposal[^22]. Zcash's finalized ZIP 2005 plans a new shielded pool whose funds can still be recovered after the curves are broken and the old protocols are disabled[^23]. Funds in the older shielded pools have to be moved there first.
+
+A Monero Research Lab discussion notes that even with the new address format about to be adopted, a quantum attacker who learns a single wallet address could recover most of that wallet's incoming payments and amounts[^24]. Organizations that publish a donation address should keep this in mind, and post-quantum encryption to prevent it is being chosen for the next address format. The differences and legal risks of privacy coins, mixers and other ways to pay anonymously are covered in [The cryptocurrency privacy spectrum](docs:tools/crypto-privacy-spectrum/) on the docs site and in the [Anonymous Payments Track](/join/payments-research/).
+
+## What you can do
+
+- **Keep things updated**: Signal and the major browsers already use a hybrid post-quantum key exchange. The protection arrives with ordinary updates, and a browser uses it only when the website supports it too. How far Signal and browsers protect you is covered in [The Scope of End-to-End Encryption](docs:basics/e2ee/) on the docs site
+- **No need to switch tools**: moving from Signal, which already supports post-quantum protection, to a tool that does not would leave you with less protection. Matrix encryption has no post-quantum mechanism as of December
+- **Files you keep for a long time**: files that must stay confidential in ten years can be encrypted to a post-quantum key. Since version 1.4.0 of the age command-line tool, released on 1 December, `age-keygen` generates a post-quantum key by default. The [age file encryption tool](docs:utils/age/) on the docs site also generates post-quantum keys by default and encrypts in your browser
+- **If you run your own servers**: check that SSH and TLS actually negotiate a post-quantum key exchange, and that no certificate authority in your site's chain uses a P-256 key, replacing the certificate before 15 March 2027 if one does. How to check is in [Post-Quantum Cryptography](/articles/post-quantum/)
+
+## Checking the community's own services
+
+We have taken stock of our own services too. When your browser connects to our sites, it first reaches Cloudflare, which already supports post-quantum key exchange. Tailscale between our servers has been upgraded to a version with a hybrid handshake, and the Vessel nodes and the inspection host already support post-quantum key exchange. This week Vessel device inspection reports, group leaders' summaries and research data also moved to post-quantum age keys.
+
+Still to do: the leg from Cloudflare back to our server, our management SSH connections and the TLS on some servers are still classical until we upgrade operating systems and OpenSSL. The certificates on our sites are currently issued by a certificate authority with a P-256 key, and we will replace them before 15 March 2027.
+
+Vessel tunnels use X25519 plus a preshared key for each device. The leg that carries that key from our server to the node already has post-quantum protection. The leg through Cloudflare waits on the upgrades above, and the copy left on our server after delivery still has to be cleared.
+
+## Related reading
+
+- [Post-Quantum Cryptography](/articles/post-quantum/)
+- [An AI-found attack on lattice cryptography and the NSA's call to speed up the post-quantum transition](news:2026/12/nsa-pqc-lattice/)
+- [The Scope of End-to-End Encryption](docs:basics/e2ee/)
+- [The cryptocurrency privacy spectrum](docs:tools/crypto-privacy-spectrum/)
+
+[^1]: [anthropics/formal-math: lattices](https://github.com/anthropics/formal-math/tree/main/lattices), Anthropic
+[^2]: [Initial Assessment of Anthropic's Findings on Lattice Cryptography](https://cirg.org/statements/1/), Cryptography Incident Review Group
+[^3]: [NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/), NSA
+[^4]: [Joint Statement from ONCD, NSA, and CISA](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662453/joint-statement-from-oncd-nsa-and-cisa-on-recent-advances-in-cryptographic-and/), NSA
+[^5]: [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography), Anthropic
+[^6]: [UK cyber agency confirms new encryption threat, separate from Anthropic research](https://therecord.media/uk-cryptography-cyber-encryption), The Record
+[^7]: [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/), Filippo Valsorda
+[^8]: [The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't](https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams), Bitsight
+[^9]: [NIST Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security), NIST
+[^10]: [NSA is weighing restrictions on AI-powered cryptography work: Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html), CNBC (Reuters)
+[^11]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/), Cloudflare
+[^12]: [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/), Google
+[^13]: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/), Microsoft Edge Blog
+[^14]: [資通安全網路月報（115年7月）](https://moda.gov.tw/ACS/press/report/20430), Administration for Cyber Security, Ministry of Digital Affairs
+[^15]: [資安署：拚年底發布政府後量子密碼遷移策略　助盤點評估](https://www.cna.com.tw/news/afe/202612040272.aspx), Central News Agency
+[^16]: [金管會發布「金融業後量子密碼遷移參考指引」 引導金融機構強化量子風險整備](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0%2C2&mcustomize=news_view.jsp&dataserno=202606180001&dtable=News), Financial Supervisory Commission
+[^17]: [An efficient key recovery attack on SIDH](https://eprint.iacr.org/2022/975), Wouter Castryck and Thomas Decru
+[^18]: [Signal Protocol and Post-Quantum Ratchets](https://signal.org/blog/spqr/), Signal
+[^19]: [age v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0), age
+[^20]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange), Tailscale
+[^21]: [A security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning), Ethereum Foundation
+[^22]: [BIP-360: Pay-to-Merkle-Root (P2MR)](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki), Bitcoin BIPs
+[^23]: [ZIP 2005: Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005), Zcash
+[^24]: [Post-quantum encryption (monero-project/research-lab#151)](https://github.com/monero-project/research-lab/issues/151), Monero Research Lab

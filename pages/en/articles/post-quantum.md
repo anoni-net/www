@@ -171,6 +171,7 @@ Across jurisdictions, the transferable judgement stays the same: follow the NIST
 
 ## Related reading
 
+- [The "AI breaks encryption" rumours and the post-quantum response](/articles/ai-encryption-rumours/)
 - [End-to-End Encryption Protocols](/articles/e2ee-protocols/)
 - [Zero-Knowledge Identity and Payments](/articles/zk-identity-payments/)
 - [Decentralized Website Publishing](/articles/dweb-ipfs-onion/)

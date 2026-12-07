@@ -171,6 +171,7 @@ Signal 与主流浏览器的迁移随软件更新自动完成，一般用户需�
 
 ## 相关阅读
 
+- [AI 破解加密的传言与各方的后量子应对](/articles/ai-encryption-rumours/)
 - [端对端加密的协议机制](/articles/e2ee-protocols/)
 - [零知识身份验证与支付](/articles/zk-identity-payments/)
 - [去中心化网站发布](/articles/dweb-ipfs-onion/)

@@ -171,6 +171,7 @@ Signal 與主流瀏覽器的轉換隨軟體更新自動完成，一般使用者�
 
 ## 相關閱讀
 
+- [AI 破解加密的傳言與各方的後量子應對](/articles/ai-encryption-rumours/)
 - [端對端加密的協定機制](/articles/e2ee-protocols/)
 - [零知識身分驗證與支付](/articles/zk-identity-payments/)
 - [去中心化網站發布](/articles/dweb-ipfs-onion/)
