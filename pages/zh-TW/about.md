@@ -36,6 +36,18 @@ lead: 開源技術人組成的社群，關注匿名網路、隱私與網路自�
 
 2026 年 8 月 13 日的北部行動網路降速演練，日期、時段、縣市與電信業者都事先公告，降速研究很少有這種已知條件。社群用 OONI 的資料整理了[8/13 北部行動網路降速 30 分鐘的 OONI 量測紀錄](/articles/ooni-mobile-throttle-results/)，文中每一則查詢都不需要 API 金鑰，任何人都能自行複驗。
 
+## 流量統計與隱私 {#privacy}
+
+社群首頁用自架的 Umami 統計瀏覽人數。每一筆記錄包含看了哪一頁與頁面標題、從哪一頁連過來、瀏覽器的語言設定與螢幕尺寸的級距，Umami 的伺服器再從連線的 IP 位址與瀏覽器識別字串推算國家、瀏覽器與作業系統的大類。Umami 不使用 cookie，也不做跨站追蹤。首頁目前不送點擊或操作的事件。
+
+每一筆資料送出前，網址只留四個活動來源參數（`utm_source`、`utm_medium`、`utm_campaign`、`utm_content`），其餘的問號參數與 `#` 後面的片段都會清掉，來源頁的網址同樣處理。從搜尋結果或其他網站帶進來的參數因此不會進到資料庫。螢幕尺寸捨去到百位，1440x900 送出去是 1400x900。過濾的程式碼在 [templates/_analytics.html.j2](https://github.com/anoni-net/www/blob/main/templates/_analytics.html.j2)，少了過濾的版本無法通過建置前的檢查。
+
+瀏覽器開了 Do Not Track 或 Global Privacy Control 的話，一筆都不送。文件站每一頁的設定選單都有一顆不計入統計的開關，設定存在這台裝置的瀏覽器裡，對網址在 anoni.net 底下的各站都有效，包含社群首頁（其他做法見文件站的[不想被算進去](docs:utils/leaks/#不想被算進去)）。
+
+網站經過 Cloudflare 傳送，Cloudflare 會在傳送頁面時自動加入它的 Web Analytics，資料進到 Cloudflare 的伺服器，不在社群自己的機器上。上述的開關只對 Umami 有效。onion 版不經過 Cloudflare，也不載入 Umami，兩種統計都沒有，onion 位址寫在每一頁的頁尾。IPFS 鏡像同樣不載入 Umami。
+
+2026-12-07 之前，社群首頁只載入 Umami 本身，網址的查詢參數原樣送出，也不理會 Do Not Track。文件站與新聞導讀早已有同樣的過濾，首頁到這天才補上（[anoni-net/www#123](https://github.com/anoni-net/www/issues/123)）。
+
 ## 治理、合作與品牌
 
 <ul class="rows">
