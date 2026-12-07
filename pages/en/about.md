@@ -113,6 +113,18 @@ Readers can check the following without relying on anything this page claims:
 - An IPFS mirror of the same content is at [ipfs.anoni.net](https://ipfs.anoni.net/), for readers who cannot reach the clearnet site. The DNSLink record `_dnslink.anoni.net` points at the same IPNS name, so any DNSLink-capable gateway serves the same mirror
 - Community work and external participation are documented in [Updates](/updates/), with photos and recordings where available
 
+## Analytics and privacy {#privacy}
+
+The community homepage counts readership with a self-hosted Umami instance. It records which page was viewed, which site the visit came from, the browser and operating system family, a coarse screen size and the country. Umami sets no cookies and does no cross-site tracking, and the homepage sends no click or interaction events.
+
+Before anything is sent, the page address keeps only four campaign parameters (`utm_source`, `utm_medium`, `utm_campaign`, `utm_content`); every other query parameter and anything after `#` is dropped, so parameters carried in from search results or other sites never reach the database. Screen sizes are rounded down to the nearest hundred, so 1440x900 is sent as 1400x900. The filter is in [templates/_analytics.html.j2](https://github.com/anoni-net/www/blob/main/templates/_analytics.html.j2), and a build without it fails the pre-deploy check.
+
+Nothing is sent when your browser has Do Not Track or Global Privacy Control enabled. The settings menu on every page of the documentation site has a switch to stay out of the count; it is stored in this browser on this device and applies to all of anoni.net, including the homepage. Other options are listed under [Staying out of the count](docs:utils/leaks/#Staying-out-of-the-count).
+
+The site is delivered through Cloudflare, which adds its own Web Analytics to pages as it serves them. That data goes to Cloudflare's servers, not to machines the community runs, and the switch above only affects Umami. The onion version does not go through Cloudflare and loads no Umami, so neither kind of analytics is present; its address is in the footer of every page. The IPFS mirror does not load Umami either.
+
+Before 2026-12-07 the homepage loaded Umami on its own: query parameters were sent as they were, and Do Not Track was ignored. The documentation site and the news digest already had the same filter, and the homepage caught up on that date ([anoni-net/www#123](https://github.com/anoni-net/www/issues/123)).
+
 ## Contact channels
 
 - **Matrix** (preferred for ongoing collaboration): the Public Space is [`#community:im.anoni.net`](https://matrix.to/#/#community:im.anoni.net). We run our own homeserver and approve accounts one by one, so request an account at `whisper@anoni.net`.

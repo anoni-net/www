@@ -36,6 +36,18 @@ lead: 开源技术人员组成的社区，关注匿名网络、隐私与网络�
 
 2026 年 8 月 13 日的台湾北部移动网络降速演练，日期、时段、县市与运营商都事先公告，降速研究很少有这种已知条件。社区用 OONI 的数据整理了[8/13 台湾北部移动网络降速 30 分钟的 OONI 测量记录](/articles/ooni-mobile-throttle-results/)，文中每一则查询都不需要 API 密钥，任何人都能自行复验。
 
+## 流量统计与隐私 {#privacy}
+
+社区首页用自建的 Umami 统计浏览人数，记录哪一页被看了、从哪个网站链接过来、浏览器与操作系统的大类、屏幕尺寸的级距与国家。Umami 不使用 cookie，也不做跨站追踪。首页目前不发送点击或操作的事件。
+
+每一笔数据发送前，网址只留四个活动来源参数（`utm_source`、`utm_medium`、`utm_campaign`、`utm_content`），其余的问号参数与 `#` 后面的片段都会清掉。从搜索结果或其他网站带进来的参数因此不会进到数据库。屏幕尺寸舍去到百位，1440x900 发送出去是 1400x900。过滤的代码在 [templates/_analytics.html.j2](https://github.com/anoni-net/www/blob/main/templates/_analytics.html.j2)，少了过滤的版本无法通过构建前的检查。
+
+浏览器开了 Do Not Track 或 Global Privacy Control 的话，一笔都不发送。文档站每一页的设置菜单都有一个不计入统计的开关，设置存在这台设备的浏览器里，对整个 anoni.net 都有效，包含社区首页（其他做法见文档站的[不想被算进去](docs:utils/leaks/#不想被算进去)）。
+
+网站经过 Cloudflare 传送，Cloudflare 会在传送页面时自动加入它的 Web Analytics，数据进到 Cloudflare 的服务器，不在社区自己的机器上。上述的开关只对 Umami 有效。onion 版不经过 Cloudflare，也不加载 Umami，两种统计都没有，onion 地址写在每一页的页脚。IPFS 镜像同样不加载 Umami。
+
+2026-12-07 之前，社区首页只加载 Umami 本身，网址的查询参数原样发送，也不理会 Do Not Track。文档站与新闻导读早已有同样的过滤，首页到这天才补上（[anoni-net/www#123](https://github.com/anoni-net/www/issues/123)）。
+
 ## 治理、合作与品牌
 
 <ul class="rows">
