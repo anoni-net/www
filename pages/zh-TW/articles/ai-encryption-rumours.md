@@ -61,7 +61,7 @@ WireGuard 的作者 Jason Donenfeld 12 月 2 日在郵件論壇建議，擔心�
 
 OpenVPN 12 月 4 日公布的計畫，是兩端的 OpenSSL 都在 3.5 以上時協商混合的 X25519MLKEM768，Windows 版用戶端預計 12 月更新，雲端服務 CloudConnexa 預計 2027 年 1 月全面提供[^25]。到 12 月 8 日，Signal、Proton 與 Matrix 的部落格沒有相關的新文章。
 
-用 VPN 的人可以在 app 的設定裡確認後量子選項有開啟（Mullvad 稱為 Quantum-resistant tunnel），自行匯入 WireGuard 設定檔的人要另外設定預先共享金鑰。服務商沒有提供後量子選項時，連線就只有傳統橢圓曲線的保護。
+用 VPN 的人可以在 app 的設定裡確認後量子選項有開啟（Mullvad 稱為 Quantum-resistant tunnel），自行匯入 WireGuard 設定檔的人要另外設定預先共享金鑰。服務商沒有提供後量子選項時，連線就只有傳統橢圓曲線的保護。社群的 Vessel 每台裝置都另外設了一把預先共享金鑰，在使用者的瀏覽器裡產生，把金鑰送到節點的路上還有一段正在升級成後量子（見[社群服務的檢查](#services)）。
 
 ## 加密貨幣與匿名支付 { #crypto }
 
@@ -101,11 +101,27 @@ Monero 研究實驗室的討論寫明，即使是即將採用的新位址格式�
 
 網站的憑證鏈可以用 `openssl s_client -showcerts` 取出每一層，再用 `openssl x509 -noout -text` 檢查，憑證機構那幾層的 `ASN1 OID` 出現 `prime256v1` 就是 P-256。網站放在 Cloudflare 或其他託管服務後面時，憑證機構由業者選擇，請直接詢問業者的換發計畫。
 
-金鑰交換多半升級軟體即可。伺服器的 OpenSSL 升到 3.5 以上之後，nginx 不必改設定就會提供 X25519MLKEM768，自行指定 `ssl_ecdh_curve` 的清單反而會把它拿掉[^33]。SSH 用 `ssh -v` 看輸出的 `kex: algorithm`，其餘檢查方法見[後量子密碼概觀](/articles/post-quantum/)。
+金鑰交換多半升級軟體即可，關鍵在系統的 OpenSSL。OpenSSL 要 3.5 以上才內建 ML-KEM，3.5 也是長期支援版本[^30]。nginx、Apache、Postfix、curl 與 Python 的 ssl 這類用系統 OpenSSL 的程式，要等系統的 OpenSSL 升到 3.5，才能用 X25519MLKEM768 做金鑰交換。常見發行版附的版本如下，2026-12-08 依各發行版的套件庫查詢[^33][^34][^35]：
+
+| 發行版 | 附的 OpenSSL | 內建 ML-KEM |
+|---|---|---|
+| Ubuntu 22.04 LTS | 3.0.2 | 沒有 |
+| Ubuntu 24.04 LTS | 3.0.13 | 沒有 |
+| Ubuntu 25.04 | 3.4.1 | 沒有 |
+| Ubuntu 25.10 | 3.5.3 | 有 |
+| Ubuntu 26.04 LTS | 3.5.5 | 有 |
+| Debian 12（bookworm） | 3.0.20 | 沒有 |
+| Debian 13（trixie） | 3.5.9 | 有 |
+| Alpine 3.20、3.21 | 3.3.7 | 沒有 |
+| Alpine 3.22 以上 | 3.5.10 | 有 |
+
+升到 3.5 之後，nginx 不必改設定就會提供 X25519MLKEM768，但設定裡寫死的金鑰交換清單仍會擋掉後量子。例如 `ssl_ecdh_curve X25519:prime256v1:secp384r1` 裡沒有 X25519MLKEM768，就不會協商後量子，升級時要把它加進清單，或拿掉這一行改用 OpenSSL 的預設值[^36]。容器映像跟著自己的基底發行版走，以 Debian 13 或 Alpine 3.22 以上為基底的映像，在 Ubuntu 24.04 的主機上執行也已經有 3.5。瀏覽器與 Go 寫的程式不用系統的 OpenSSL，不受這張表影響。
+
+SSH 用 `ssh -v` 看輸出的 `kex: algorithm`，其餘檢查方法見[後量子密碼概觀](/articles/post-quantum/)。
 
 表裡 NIST 的 2035 年是 10 月定案的時程，NIST 在 12 月的聲明寫明很快會發布更積極的修訂版[^12]，期限可能再提前。
 
-## 社群服務的檢查
+## 社群服務的檢查 { #services }
 
 我們也盤點了社群自己的服務。瀏覽器連到社群網站時，先連上的 Cloudflare 已經支援後量子金鑰交換。社群主機之間的 Tailscale 已升級到支援混合握手的版本，Vessel 的節點與檢測主機也已支援後量子金鑰交換。Vessel 裝置檢測的報告、負責人摘要與研究資料，這週也改用 age 的後量子金鑰加密。
 
@@ -113,7 +129,7 @@ Monero 研究實驗室的討論寫明，即使是即將採用的新位址格式�
 
 協作與通訊工具有一部分要等上游。CryptPad 分享文件與確認編輯者身分用的是 X25519 與 Ed25519，文件內容本身用對稱金鑰加密，後量子的部分要等 CryptPad 的上游方案。Matrix 的 Olm 與 Megolm 還沒有後量子機制，需要長期保密的內容建議改用 Signal。電子報的 PGP 簽章用 Ed25519 金鑰，我們會持續觀察，暫時不更換。
 
-Vessel 的隧道除了 X25519，每台裝置另有一把預先共享金鑰。金鑰從社群主機送到節點這一段已經有後量子保護，經過 Cloudflare 的那一段要等上面的升級，送達之後留在主機上的暫存也還要清除。
+Vessel 的隧道除了 X25519，每台裝置都另外設了一把預先共享金鑰，在使用者的瀏覽器裡產生，節點設定完成後社群主機不保存。這把金鑰防的是先錄下、以後解密，握手的身分驗證仍是 X25519。金鑰從社群主機送到節點這一段已經有後量子保護，從瀏覽器送到社群主機的路上，Cloudflare 連回主機的那一段還是傳統加密，要等上面的升級。
 
 ## 相關閱讀
 
@@ -154,4 +170,7 @@ Vessel 的隧道除了 X25519，每台裝置另有一把預先共享金鑰。金
 [^30]: [OpenSSL 3.5 Series Release Notes](https://openssl-library.org/news/openssl-3.5-notes/) - OpenSSL
 [^31]: [OpenSSH Release Notes](https://www.openssh.org/releasenotes.html) - OpenSSH
 [^32]: [IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final) - NIST
-[^33]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx) - NGINX
+[^33]: [openssl package in Ubuntu](https://launchpad.net/ubuntu/+source/openssl) - Launchpad
+[^34]: [openssl](https://sources.debian.org/src/openssl/) - Debian Sources
+[^35]: [openssl](https://pkgs.alpinelinux.org/packages?name=openssl) - Alpine Linux packages
+[^36]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx) - NGINX

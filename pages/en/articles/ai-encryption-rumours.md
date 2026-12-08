@@ -61,7 +61,7 @@ On 2 December, WireGuard author Jason Donenfeld wrote on the mailing list that a
 
 OpenVPN's plan, published on 4 December, negotiates hybrid X25519MLKEM768 when both ends run OpenSSL 3.5 or later, with the Windows client update planned for December and its cloud service CloudConnexa planned for January 2027[^25]. As of 8 December, the Signal, Proton and Matrix blogs had no new posts on the subject.
 
-If you use a VPN, check that its post-quantum option is turned on in the app's settings (Mullvad calls it Quantum-resistant tunnel). If you import WireGuard configuration files yourself, you need to set a preshared key separately. Where a provider offers no post-quantum option, the connection is protected only by classical elliptic curves.
+If you use a VPN, check that its post-quantum option is turned on in the app's settings (Mullvad calls it Quantum-resistant tunnel). If you import WireGuard configuration files yourself, you need to set a preshared key separately. Where a provider offers no post-quantum option, the connection is protected only by classical elliptic curves. Every device on the community's Vessel has its own preshared key, generated in the user's browser, and one leg of the path that carries that key to the node is still being upgraded to post-quantum (see [Checking the community's own services](#services)).
 
 ## Cryptocurrency and anonymous payments { #crypto }
 
@@ -101,11 +101,27 @@ This table is for anyone who runs a website, server or VPN, and can be passed st
 
 To check a site's certificate chain, pull each certificate with `openssl s_client -showcerts` and inspect it with `openssl x509 -noout -text`. If `ASN1 OID` shows `prime256v1` for any of the CA certificates, that CA uses P-256. If your site sits behind Cloudflare or another hosting service, the provider chooses the CA, so ask them about their reissuance plans.
 
-Key exchange is mostly a matter of upgrading software. Once a server's OpenSSL is 3.5 or later, nginx offers X25519MLKEM768 without configuration changes, and setting your own `ssl_ecdh_curve` list removes it[^33]. For SSH, look at `kex: algorithm` in the output of `ssh -v`. Other checks are in [Post-Quantum Cryptography](/articles/post-quantum/).
+Key exchange is mostly a matter of upgrading software, and the system's OpenSSL is what matters. ML-KEM is built into OpenSSL only from 3.5, which is also a long-term support release[^30]. Programs that use the system OpenSSL, such as nginx, Apache, Postfix, curl and Python's ssl module, can use X25519MLKEM768 for key exchange only once the system's OpenSSL reaches 3.5. Here is what common distributions ship, checked against their package archives on 8 December 2026[^33][^34][^35]:
+
+| Distribution | Bundled OpenSSL | Built-in ML-KEM |
+|---|---|---|
+| Ubuntu 22.04 LTS | 3.0.2 | No |
+| Ubuntu 24.04 LTS | 3.0.13 | No |
+| Ubuntu 25.04 | 3.4.1 | No |
+| Ubuntu 25.10 | 3.5.3 | Yes |
+| Ubuntu 26.04 LTS | 3.5.5 | Yes |
+| Debian 12 (bookworm) | 3.0.20 | No |
+| Debian 13 (trixie) | 3.5.9 | Yes |
+| Alpine 3.20, 3.21 | 3.3.7 | No |
+| Alpine 3.22 and later | 3.5.10 | Yes |
+
+Once on 3.5, nginx offers X25519MLKEM768 without configuration changes, but a key exchange list hard-coded in your configuration still blocks post-quantum. A line such as `ssl_ecdh_curve X25519:prime256v1:secp384r1` has no X25519MLKEM768 in it, so nothing post-quantum is negotiated. When you upgrade, add it to the list or remove the line and use OpenSSL's defaults[^36]. Container images follow their own base distribution: an image based on Debian 13 or Alpine 3.22 or later already has 3.5, even on an Ubuntu 24.04 host. Browsers and programs written in Go do not use the system OpenSSL, so this table does not apply to them.
+
+For SSH, look at `kex: algorithm` in the output of `ssh -v`. Other checks are in [Post-Quantum Cryptography](/articles/post-quantum/).
 
 The 2035 date in the table is the NIST timeline finalised in October. NIST's December statement says a revised, more aggressive timeline is coming soon[^12], so the deadlines may move earlier.
 
-## Checking the community's own services
+## Checking the community's own services { #services }
 
 We have taken stock of our own services too. When your browser connects to our sites, it first reaches Cloudflare, which already supports post-quantum key exchange. Tailscale between our servers has been upgraded to a version with a hybrid handshake, and the Vessel nodes and the inspection host already support post-quantum key exchange. This week Vessel device inspection reports, group leaders' summaries and research data also moved to post-quantum age keys.
 
@@ -113,7 +129,7 @@ Still to do: the leg from Cloudflare back to our server, our management SSH conn
 
 Some of our collaboration and messaging tools depend on upstream work. CryptPad uses X25519 and Ed25519 for sharing documents and verifying who edited them, while the document contents themselves are encrypted with symmetric keys. The post-quantum part waits on CryptPad upstream. Matrix's Olm and Megolm have no post-quantum mechanism yet, so for anything that needs to stay confidential for years, we suggest Signal instead. The PGP signatures on our newsletter use an Ed25519 key. We are watching the situation and are not changing it for now.
 
-Vessel tunnels use X25519 plus a preshared key for each device. The leg that carries that key from our server to the node already has post-quantum protection. The leg through Cloudflare waits on the upgrades above, and the copy left on our server after delivery still has to be cleared.
+Vessel tunnels use X25519, and every device also has its own preshared key, generated in the user's browser. Our server does not keep it once the node is set up. The key protects against harvest now, decrypt later, while the handshake still authenticates with X25519. The leg that carries the key from our server to the node already has post-quantum protection. On the way from the browser to our server, the leg from Cloudflare back to our server is still classical and waits on the upgrades above.
 
 ## Related reading
 
@@ -154,4 +170,7 @@ Vessel tunnels use X25519 plus a preshared key for each device. The leg that car
 [^30]: [OpenSSL 3.5 Series Release Notes](https://openssl-library.org/news/openssl-3.5-notes/), OpenSSL
 [^31]: [OpenSSH Release Notes](https://www.openssh.org/releasenotes.html), OpenSSH
 [^32]: [IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final), NIST
-[^33]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx), NGINX
+[^33]: [openssl package in Ubuntu](https://launchpad.net/ubuntu/+source/openssl), Launchpad
+[^34]: [openssl](https://sources.debian.org/src/openssl/), Debian Sources
+[^35]: [openssl](https://pkgs.alpinelinux.org/packages?name=openssl), Alpine Linux packages
+[^36]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx), NGINX
