@@ -534,3 +534,67 @@ docs = "regional/taiwan-vasp-2026.md"
 page = "join/payments-research/vasp"
 langs = ["en"]
 import = true
+
+# 2026-12-08 文件站改成個人隱私手冊之後，在地脈絡的法規分析搬過來（toomore/anoni-net-ws#544）。
+# 個資法與揭弊法掛在個人隱私指引專題底下，實名與資料市場、數位憑證皮夾放技術文章。
+# 寫給個人照著做的段落留在文件站，併進場景頁與緊急求救。在地脈絡的索引頁只轉址到專題頁。
+# 英文版在文件站的路徑是 regional/，正體與簡體是 taiwan/
+[[moved]]
+docs = "taiwan/index.md"
+page = "join/privacy-guide"
+langs = ["zh-TW", "zh-CN"]
+import = false
+
+[[moved]]
+docs = "regional/index.md"
+page = "join/privacy-guide"
+langs = ["en"]
+import = false
+
+[[moved]]
+docs = "taiwan/pdpa-2025.md"
+page = "join/privacy-guide/pdpa"
+langs = ["zh-TW", "zh-CN"]
+import = true
+
+[[moved]]
+docs = "regional/taiwan-pdpa-2025.md"
+page = "join/privacy-guide/pdpa"
+langs = ["en"]
+import = true
+
+[[moved]]
+docs = "taiwan/whistleblower-law.md"
+page = "join/privacy-guide/whistleblower"
+langs = ["zh-TW", "zh-CN"]
+import = true
+
+[[moved]]
+docs = "regional/taiwan-whistleblower-law.md"
+page = "join/privacy-guide/whistleblower"
+langs = ["en"]
+import = true
+
+[[moved]]
+docs = "taiwan/realname-data-market.md"
+page = "articles/realname-data-market"
+langs = ["zh-TW", "zh-CN"]
+import = true
+
+[[moved]]
+docs = "regional/taiwan-realname-data-market.md"
+page = "articles/realname-data-market"
+langs = ["en"]
+import = true
+
+[[moved]]
+docs = "taiwan/digital-wallet-privacy.md"
+page = "articles/digital-wallet-privacy"
+langs = ["zh-TW", "zh-CN"]
+import = true
+
+[[moved]]
+docs = "regional/taiwan-digital-wallet-privacy.md"
+page = "articles/digital-wallet-privacy"
+langs = ["en"]
+import = true

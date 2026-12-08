@@ -14,7 +14,7 @@ description: 给公民团体、倡议组织、新闻媒体与研究单位的合�
 - 倡议组织、社福团体与研究型 NGO，组织层面的准备见起步路径的[公民团体](docs:start/civil-society/)
 - 有编辑台、法务与 IT 的媒体组织，组织层面的做法见起步路径的[新闻媒体](docs:start/media/)
 - 独立媒体与一人团队，个人层面的做法见起步路径的[独立记者](docs:start/independent-journalist/)
-- 关注本区域网络自由的国际组织、研究者与资助单位，台湾的观测数据与法规整理在文档站的[在地脉络](docs:taiwan/)
+- 关注本区域网络自由的国际组织、研究者与资助单位，台湾的法规整理在[个人隐私指引研究专题](/join/privacy-guide/)，观测数据在[项目](/projects/)
 - 想架设 Tor 中继节点的大专院校，见[Tor Relay 校园建立研究专题](/join/relay-on-campus/)
 
 ## 可以一起做的事
@@ -51,7 +51,7 @@ SecureDrop、Signal、Tor 上的收件箱、PGP 公钥与邮件别名等收件�
 
 ### 在地脉络的审阅
 
-组织发表涉及台湾的报告、指南或倡议文章之前，社区可以从台湾的法规与平台环境审阅一次，例如适用哪些法条、用户实际在用哪些平台、用词读起来是否自然。社区整理的法规说明有[台湾个资法 2025 修法](docs:taiwan/pdpa-2025/)、[台湾 VASP 法 2026](/join/payments-research/vasp/)、[揭弊者保护法的技术观察](docs:taiwan/whistleblower-law/)与[实名要求与数据市场](docs:taiwan/realname-data-market/)，都收在文档站的[在地脉络](docs:taiwan/)。
+组织发表涉及台湾的报告、指南或倡议文章之前，社区可以从台湾的法规与平台环境审阅一次，例如适用哪些法条、用户实际在用哪些平台、用词读起来是否自然。社区整理的法规说明有[台湾个资法 2025 修法](/join/privacy-guide/pdpa/)、[台湾 VASP 法 2026](/join/payments-research/vasp/)、[揭弊者保护法的技术观察](/join/privacy-guide/whistleblower/)与[实名要求与数据市场](/articles/realname-data-market/)。
 
 涉及其他地区的稿件，社区能指出内容与我们追踪的公开资料有哪些出入，并标明那是二手信息。
 

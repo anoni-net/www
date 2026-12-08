@@ -138,7 +138,7 @@ description: 校方信息中心、法务与网管对校园 Tor Relay 最常提�
 
     台湾社会近年对揭弊者保护、家暴与跟踪骚扰防治、新闻自由的关注持续增加。Tor 在这些情境对台湾用户的价值与其他国家相同，架设校园 Relay，是让这套基础设施在台湾可用的具体贡献。
 
-    延伸阅读：[揭弊者保护法的技术观察](docs:taiwan/whistleblower-law/)、[家暴受害者的数字准备](docs:scenarios/domestic-violence/)。
+    延伸阅读：[揭弊者保护法的技术观察](/join/privacy-guide/whistleblower/)、[家暴受害者的数字准备](docs:scenarios/domestic-violence/)。
 
 ## 给网管的一页摘要
 

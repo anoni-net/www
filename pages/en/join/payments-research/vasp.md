@@ -176,7 +176,7 @@ If you have first-hand hearing records, or track amendments after third reading,
 
 ## Related
 
-- [Taiwan's 2025 data protection overhaul](docs:regional/taiwan-pdpa-2025/) covers the parallel reform on the personal data side.
+- [Taiwan's 2025 data protection overhaul](/join/privacy-guide/pdpa/) covers the parallel reform on the personal data side.
 - [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/) is the practical counterpart for organizations caught by over-compliance.
 
 [^hk]: [New Hong Kong Regulatory Requirements and Licensing Regime for Virtual Asset Trading Platforms](https://www.gibsondunn.com/wp-content/uploads/2023/06/new-hong-kong-regulatory-requirements-and-licensing-regime-for-virtual-asset-trading-platforms-finalised-as-legislation-takes-effect.pdf) - Gibson Dunn, on the VATP licensing regime taking effect in June 2023; see also the SFC's [list of licensed virtual asset trading platforms](https://www.sfc.hk/en/Welcome-to-the-Fintech-Contact-Point/Virtual-assets/Virtual-asset-trading-platforms-operators/Lists-of-virtual-asset-trading-platforms) for which tokens currently qualify.

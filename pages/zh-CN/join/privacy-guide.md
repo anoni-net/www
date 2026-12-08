@@ -27,9 +27,9 @@ description: 匿名网络社区 2026 年三大主题之一，按日常、敏感�
 - 概念：[匿名、隐私、假名、机密性的差别](docs:basics/anonymity-vs-privacy/)、[威胁模型如何建立](docs:basics/threat-model/)、[Metadata 是什么，为什么重要](docs:basics/metadata/)、[社交平台怎么收集你的数据](docs:basics/platform-tracking/)、[监控现在做得到什么](docs:basics/surveillance-capability/)、[怎么维持多个网络身分](docs:basics/multiple-identities/)、[浏览器指纹是什么，为什么很难摆脱](docs:basics/browser-fingerprinting/)、[端对端加密的保护范围](docs:basics/e2ee/)、[常被误认为匿名的网络](docs:basics/mistaken-for-anonymity/)
 - 工具：[什么是匿名网络？](docs:tools/what-is-anonymity-network/)、[什么是 Tor](docs:tools/what-is-tor/)、[什么是 Tails](docs:tools/what-is-tails/)、[Tor Browser 进阶设定](docs:tools/tor-browser-advanced/)、[Tor Snowflake](docs:tools/tor-snowflake/)、[Tails、Whonix、Qubes 的差别](docs:tools/tails-vs-whonix-vs-qubes/)、[GrapheneOS：高度隐私的行动作业系统](docs:tools/grapheneos/)、[匿名通讯工具比较](docs:tools/messaging-comparison/)、[OnionShare](docs:tools/onionshare/)、[什么是 CryptPad](docs:tools/what-is-cryptpad/)、[密码管理器入门](docs:tools/password-manager/)、[邮件别名怎么用，以及它把信任交给谁](docs:tools/email-alias/)、[Asian Diceware，带亚洲味的英文密语字典](docs:tools/asian-diceware/)、[VPN 的风险与选择](docs:tools/vpn-guide/)、[加密 DNS 怎么选、怎么确认真的生效](docs:tools/encrypted-dns/)、[用 AI 工作时怎么避免数据外泄](docs:tools/ai-privacy/)、[手机隐私设置逐步指引](docs:tools/phone-privacy-settings/)
 - 小工具：[威胁模型清单](docs:utils/threat-model/)
-- 场景：[一般人平常该做到什么](docs:scenarios/everyday-baseline/)、[记者保护消息来源](docs:scenarios/journalist/)、[社运行动者的数字准备](docs:scenarios/activist/)、[家暴受害者的数字准备](docs:scenarios/domestic-violence/)、[LGBTQ+ 与性少数的匿名社交](docs:scenarios/lgbtq/)、[选举观察员的自保](docs:scenarios/election-observer/)、[在中国大陆的公开平台传播信息](docs:scenarios/mainland-speech/)、[出差与研讨会的数字准备（东亚与东南亚）](docs:scenarios/asia-travel/)、[出国的手机号与网络连接](docs:scenarios/travel-connectivity/)、[出国前数字安全：用 AI 自助生成目的地概况](docs:scenarios/travel-ai-briefing/)
-- 技术文章：[后量子密码概观](/articles/post-quantum/)、[去中心化网站发布](/articles/dweb-ipfs-onion/)
-- 本地法规：[台湾个资法 2025 修法](docs:taiwan/pdpa-2025/)、[揭弊者保护法的技术观察](docs:taiwan/whistleblower-law/)
+- 场景：[一般人平常该做到什么](docs:scenarios/everyday-baseline/)、[记者保护消息来源](docs:scenarios/journalist/)、[社运行动者的数字准备](docs:scenarios/activist/)、[家暴受害者的数字准备](docs:scenarios/domestic-violence/)、[LGBTQ+ 与性少数的匿名社交](docs:scenarios/lgbtq/)、[选举观察员的自保](docs:scenarios/election-observer/)、[在中国大陆的公开平台传播信息](docs:scenarios/mainland-speech/)、[出差与研讨会的数字准备（东亚与东南亚）](docs:scenarios/asia-travel/)、[出国的手机号与网络连接](docs:scenarios/travel-connectivity/)、[出国前数字安全：用 AI 自助生成目的地概况](docs:scenarios/travel-ai-briefing/)、[内部人员揭弊的数字准备](docs:scenarios/whistleblower/)
+- 技术文章：[后量子密码概观](/articles/post-quantum/)、[去中心化网站发布](/articles/dweb-ipfs-onion/)、[实名要求与数据市场](/articles/realname-data-market/)、[数位凭证皮夹保护了什么](/articles/digital-wallet-privacy/)
+- 本地法规：[台湾个资法 2025 修法](/join/privacy-guide/pdpa/)、[揭弊者保护法的技术观察](/join/privacy-guide/whistleblower/)，两页放在本专题底下
 
 各篇初稿大多已上线，之后按季度节奏校订与补充。
 
@@ -37,7 +37,7 @@ description: 匿名网络社区 2026 年三大主题之一，按日常、敏感�
 
 - **概念层九篇**：[网络自由为什么重要](docs:basics/internet-freedom/)、[匿名、隐私、假名、机密性的差别](docs:basics/anonymity-vs-privacy/)、[威胁模型如何建立](docs:basics/threat-model/)、[Metadata 是什么，为什么重要](docs:basics/metadata/)、[为什么匿名支付重要](docs:basics/payments-anonymity/)、[社交平台怎么收集你的数据](docs:basics/platform-tracking/)、[监控现在做得到什么](docs:basics/surveillance-capability/)、[怎么维持多个网络身分](docs:basics/multiple-identities/)、[浏览器指纹是什么，为什么很难摆脱](docs:basics/browser-fingerprinting/)
 - **三个面向的框架**：在[网络自由为什么重要](docs:basics/internet-freedom/)一文确立连接层、个人信息与身份、资金流三个面向，作为个人隐私指引的整体架构
-- **本地法规参考**：[台湾个资法 2025 修法](docs:taiwan/pdpa-2025/)、[揭弊者保护法的技术观察](docs:taiwan/whistleblower-law/)两篇已完成
+- **本地法规参考**：[台湾个资法 2025 修法](/join/privacy-guide/pdpa/)、[揭弊者保护法的技术观察](/join/privacy-guide/whistleblower/)两篇已完成
 - **写作规范与分类**：制定[写作风格规范](/join/writing-style/)，文档站整理成七大分类并建立[指南](docs:guides/)入口页，读者可以按层次找到对应的文章
 
 ## 进行中的工作
