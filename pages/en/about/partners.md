@@ -14,7 +14,7 @@ Apart from the public projects listed under [Partnerships and collaborations](/a
 - Advocacy groups, social-service organizations, and research NGOs. The organizational groundwork is in the [Civil society](docs:start/civil-society/) starting path
 - Newsrooms with an editorial desk, legal, and IT. The newsroom-level practices are in the [Newsrooms](docs:start/media/) starting path
 - Independent media and one-person teams. The individual practices are in the [Independent journalists](docs:start/independent-journalist/) starting path
-- International organizations, researchers, and funders covering Internet freedom in the region. Our regional pages start at the [Regional Observatory](docs:regional/)
+- International organizations, researchers, and funders covering Internet freedom in the region. Our regulatory explainers sit under the [Personal Privacy Guide Track](/join/privacy-guide/), and the measurement work under [Projects](/projects/)
 - Universities considering a Tor relay. The campus track is the [Tor Relays on Campus Track](/join/relay-on-campus/)
 
 ## Ways to work together
@@ -51,7 +51,7 @@ Our past translation work is public: upstream translations for the Tor Project, 
 
 ### Local context review
 
-Before you publish a report, a guide, or an advocacy piece that touches Taiwan, we can read it for how it lands in Taiwan's legal and platform environment: which statutes apply, which platforms people actually use, which terms read naturally. Our regulatory explainers include [Taiwan's 2025 Data Protection Overhaul](docs:regional/taiwan-pdpa-2025/), [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/), [Taiwan's Whistleblower Protection Act, from a Technical Angle](docs:regional/taiwan-whistleblower-law/), and [Identity Binding and Taiwan's Data Market](docs:regional/taiwan-realname-data-market/), all linked from the [Regional Observatory](docs:regional/).
+Before you publish a report, a guide, or an advocacy piece that touches Taiwan, we can read it for how it lands in Taiwan's legal and platform environment: which statutes apply, which platforms people actually use, which terms read naturally. Our regulatory explainers include [Taiwan's 2025 Data Protection Overhaul](/join/privacy-guide/pdpa/), [Taiwan's Whistleblower Protection Act, from a Technical Angle](/join/privacy-guide/whistleblower/), [Identity Binding and Taiwan's Data Market](/articles/realname-data-market/), and [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/).
 
 For other jurisdictions, we can point out where a draft conflicts with the public sources we follow, and we label that clearly as second-hand.
 

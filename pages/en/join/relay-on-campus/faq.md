@@ -138,7 +138,7 @@ The regional notes come from the first campus relay in Taiwan and from Taiwanese
 
     Public attention in Taiwan to whistleblower protection, the prevention of domestic violence and stalking, and press freedom has grown in recent years. Tor's value to users in Taiwan in these situations matches its value elsewhere, and a campus relay is a concrete contribution to making that infrastructure available in Taiwan.
 
-    Further reading: [Taiwan's Whistleblower Protection Act, from a Technical Angle](docs:regional/taiwan-whistleblower-law/) and [Domestic violence and tech-enabled abuse — digital safety for survivors](docs:scenarios/domestic-violence/).
+    Further reading: [Taiwan's Whistleblower Protection Act, from a Technical Angle](/join/privacy-guide/whistleblower/) and [Domestic violence and tech-enabled abuse — digital safety for survivors](docs:scenarios/domestic-violence/).
 
 ## One-Page Summary for Network Administrators { #summary-for-network-administrators }
 
