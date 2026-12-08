@@ -295,7 +295,7 @@ VERIFIER_ATTESTATION("verifier_attestation")
 
 <div class="grid cards" markdown>
 
-- [<i data-icon="key-chain"></i> 什么是 passkey](docs:tools/what-is-passkey/)
+- [<i data-icon="key-chain"></i> 密码管理器入门的 Passkeys 一节](docs:tools/password-manager/#Passkeys取代密码的新方案)
 - [<i data-icon="account-multiple-outline"></i> 多重身份](docs:basics/multiple-identities/)
 - [<i data-icon="scale-balance"></i> 台湾个资法 2025 修法](/join/privacy-guide/pdpa/)
 - [<i data-icon="island"></i> 个人隐私指引研究专题](/join/privacy-guide/)
