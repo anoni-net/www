@@ -111,6 +111,8 @@ We have taken stock of our own services too. When your browser connects to our s
 
 Still to do: the leg from Cloudflare back to our server, our management SSH connections and the TLS on some servers are still classical until we upgrade operating systems and OpenSSL. The certificates on our sites are currently issued by a certificate authority with a P-256 key, and we will replace them before 15 March 2027.
 
+Some of our collaboration and messaging tools depend on upstream work. CryptPad uses X25519 and Ed25519 for sharing documents and verifying who edited them, while the document contents themselves are encrypted with symmetric keys. The post-quantum part waits on CryptPad upstream. Matrix's Olm and Megolm have no post-quantum mechanism yet, so for anything that needs to stay confidential for years, we suggest Signal instead. The PGP signatures on our newsletter use an Ed25519 key. We are watching the situation and are not changing it for now.
+
 Vessel tunnels use X25519 plus a preshared key for each device. The leg that carries that key from our server to the node already has post-quantum protection. The leg through Cloudflare waits on the upgrades above, and the copy left on our server after delivery still has to be cleared.
 
 ## Related reading
