@@ -25,7 +25,7 @@ Three projects on the day:
 
 1. [Updating the OONI website testing list](/join/ooni-test-list/)
 2. [ASN observation data analysis](/projects/asn-coverage/asn-diversity/)
-3. [Localization and terminology review](docs:community/i18n/)
+3. [Localization and terminology review](/join/i18n/)
 
 ### Updating the OONI website testing list
 
@@ -43,7 +43,7 @@ Given that OONI's observation data for Taiwan lacks diversity, how do we monitor
 
 Our annual terminology alignment is due. The existing Traditional Chinese translations contain terms that are used inconsistently or read awkwardly, and this is the moment to go through them and bring them into line with how people here actually write.
 
-[<i data-icon="arrow-right-circle-outline"></i> The full list of products we translate](docs:community/i18n/){ .btn }
+[<i data-icon="arrow-right-circle-outline"></i> The full list of products we translate](/join/i18n/){ .btn }
 
 ## <i data-icon="fontawesome-regular-circle-question"></i> Related
 

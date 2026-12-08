@@ -409,7 +409,7 @@ anoni.net 底下有四個網站，共用同一組 logo 與上方的色票。各�
 
 新聞導讀與頂層網站需要 accent 時照上方的「配色使用守則」，緊急紅只用在緊急情境。
 
-指南分類色、Material 介面色、示意圖用色與社群分享卡的規格寫在[文件站的視覺規範](docs:community/visual-guide/)。
+指南分類色、Material 介面色、示意圖用色與社群分享卡的規格寫在[文件站的視覺規範](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md)。
 
 ## <i data-icon="alert-octagon-outline"></i> 錯誤用法
 
@@ -434,7 +434,7 @@ anoni.net 底下有四個網站，共用同一組 logo 與上方的色票。各�
 
 ## <i data-icon="link-variant"></i> 接下來
 
-- [文件站的視覺規範](docs:community/visual-guide/)：指南分類色、示意圖的製作方式與社群分享卡
-- [貢獻者百科](docs:community/contributor-handbook/)：整體貢獻流程、PR 規範、翻譯流程
+- [文件站的視覺規範](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md)：指南分類色、示意圖的製作方式與社群分享卡
+- [貢獻者百科](/join/contributor-handbook/)：整體貢獻流程、PR 規範、翻譯流程
 - [服務](/services/)：社群自架的 Matrix、CryptPad、Etherpad、SearXNG、Send、Formbricks 的入口與帳號需求
 - [2026 年度路線圖](/join/roadmap-2026/)：三大主題與時程

@@ -79,7 +79,10 @@
 - [Tor Relay 校園建立](https://anoni.net/join/relay-on-campus/): 2026 三大主題之一，在校園架設 Tor relay 的研究專題。
 - [匿名支付研究](https://anoni.net/join/payments-research/): 2026 三大主題之一，匿名支付的研究專題。
 - [2026 年度路線圖](https://anoni.net/join/roadmap-2026/): 社群這一年的計畫與方向。
-- [成為 anoni](https://anoni.net/docs/community/become-anoni/): 怎麼從讀者變成社群參與者。
+- [BECOME_ANONI](https://anoni.net/join/become-anoni/): 貢獻者 AI 載入協定，貼給 AI 助手，照社群的寫作與安全標準起草、翻譯與校稿。
+- [貢獻者百科](https://anoni.net/join/contributor-handbook/): 文件站的檔案命名、連結與文章格式、PR 流程與翻譯流程。
+- [中文化與文件翻譯](https://anoni.net/join/i18n/): 文件站三語的翻譯流程與社群參與過的上游翻譯。
+- [自我技能評估表](https://anoni.net/join/skill-level/): Tor、Tails、OONI 各分認識、實作、貢獻三級的自我評估。
 
 ## 活動
 

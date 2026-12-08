@@ -168,7 +168,7 @@ description: 匿名网络社区 anoni.net 的成员角色、决策方式、争�
 ## 相关文档
 
 - [写作风格规范](/join/writing-style/)：三个网站共用的句型、标点、用词与译名规则
-- [贡献者百科](docs:community/contributor-handbook/)：文档站的文件命名、PR 流程与 Issue 分类
+- [贡献者百科](/join/contributor-handbook/)：文档站的文件命名、PR 流程与 Issue 分类
 - [参与](/join/)：第一次参与的入门路径
 - [上传机敏信息流程](/join/upload-sensitive/)：机敏内容的处理规范
 - [服务](/services/)：Matrix、CryptPad 等社区自架服务的入口与账号申请

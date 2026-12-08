@@ -39,7 +39,7 @@ OONI Probe 网站检测来自于各地区提供的名单，而台湾（`tw.csv`�
 
 目前 OONI 的服务与工具也越来越多，中文化也将持续协助进行，保持本地化的词汇与用语。另外我们也打算翻译重要的公告与技术文件，进一步降低理解与参与的门槛，吸引更多人加入研究与贡献。
 
-[<i data-icon="arrow-right-circle-outline"></i> 了解更多此项目的说明](docs:community/i18n/){ .btn }
+[<i data-icon="arrow-right-circle-outline"></i> 了解更多此项目的说明](/join/i18n/){ .btn }
 
 ## 参与方式
 

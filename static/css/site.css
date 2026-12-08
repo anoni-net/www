@@ -257,6 +257,8 @@ p { margin: .5rem 0 1rem; }
 .prose img.shot-narrow { max-width: min(100%, 550px); margin-inline: auto; }
 /* 手機的直式長截圖，寬度再縮到 80%，避免整張比一個螢幕還高 */
 .prose img.shot-phone { max-width: min(80%, 440px); margin-inline: auto; }
+/* 文件站直式手寫的示意圖（docs/diagrams/），畫布照手機寬度畫，桌面放大到 480px 為止，跟文件站的 .diagram-tall 一致 */
+.prose img.diagram-tall { display: block; width: 480px; max-width: 100%; margin-inline: auto; }
 /* 從文件站搬過來的頁面用 <figure> 包截圖，瀏覽器預設左右各縮 40px，手機上太窄 */
 .prose figure:not(.pulse-chart) { margin: 1rem 0 1.25rem; }
 .prose figure:not(.pulse-chart) figcaption { font-size: .85rem; line-height: 1.6; color: var(--c-muted); }

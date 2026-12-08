@@ -21,7 +21,7 @@ kind: event
 
 1. [OONI 網站檢測清單更新](/join/ooni-test-list/)
 2. [ASNs 自治網路觀測資料分析](/projects/asn-coverage/asn-diversity/)
-3. [中文化與詞彙校閱](docs:community/i18n/)
+3. [中文化與詞彙校閱](/join/i18n/)
 
 ### OONI 網站檢測清單更新
 
@@ -39,7 +39,7 @@ kind: event
 
 我們需要進行年度詞彙校準的作業！現有的正體中文翻譯中，可能存在一些誤用或不通順的詞句，這正是我們檢視並修正為更符合我們習慣用語的好時機。
 
-[<i data-icon="arrow-right-circle-outline"></i> 所有產品列表](docs:community/i18n/){ .btn }
+[<i data-icon="arrow-right-circle-outline"></i> 所有產品列表](/join/i18n/){ .btn }
 
 ## <i data-icon="fontawesome-regular-circle-question"></i> 其他資源
 

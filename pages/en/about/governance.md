@@ -172,7 +172,7 @@ In an emergency (for example, a new form of harassment that calls for an immedia
 ## Related documents
 
 - [Writing Style](/join/writing-style/): sentence patterns, punctuation, terminology, and translation rules shared by the three sites
-- [Contributor Handbook](docs:community/contributor-handbook/): file naming, the PR workflow, and issue labels on the docs site
+- [Contributor Handbook](/join/contributor-handbook/): file naming, the PR workflow, and issue labels on the docs site
 - [Take part](/join/): the entry path for first-time participants
 - [Sending Us Sensitive Material](/join/upload-sensitive/): how sensitive material is handled
 - [Services](/services/): entry points and account requests for Matrix, CryptPad, and the other self-hosted services

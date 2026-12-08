@@ -34,6 +34,26 @@ lead: 隨時都可以參與，不需要先具備技術背景。
 
 這幾個工具的帳號申請與入口見[服務](/services/)。
 
+## 依手上的資源參與
+
+四條路線互相獨立，挑一條開始即可。想先知道自己對 Tor、Tails、OONI 熟悉到什麼程度，可以用[自我技能評估表](/join/skill-level/)定位，每一級都列了補齊用的文章。
+
+### 長期開機的機器與穩定頻寬
+
+從 [Tor 中繼節點](/join/setup-tor-relay/)開始，頻寬不足或 IP 會變動的話改架 [WebTunnel 橋接](/join/setup-tor-webtunnel/)，各篇的步驟在下方「架設與營運」。門檻最低的是 [Snowflake](docs:tools/tor-snowflake/)，瀏覽器開著那一頁就在協助受審查地區的使用者連上 Tor。架設之前可以先看 [Tor 中繼節點觀測](/projects/pulse/)，了解台灣現在有多少節點、分布在哪些 ASN。
+
+### 程式與資料
+
+觀測資料缺的是能讀懂原始測量、寫成分析的人。[OONI 觀測涵蓋率](/projects/asn-coverage/)底下整理了 OONI 測量資料的結構、封鎖的判定方式、社群擷取程式的用法，以及台灣目前的觀測缺口。[AI 助理的 Tor 節點查詢](/projects/onionoo-mcp/)是社群架設的 Tor 中繼查詢服務（onionoo MCP），介面還可以延伸。要改程式的話，從[參與開發的環境準備](/join/dev-setup/)開始。
+
+### 校內或組織內的影響力
+
+校園中繼節點需要能跟行政與法務溝通的人，技術反而是容易的部分。[Tor Relay 校園建立研究專題](/join/relay-on-campus/)附有提案範本、架設 SOP 與給校方的 FAQ。
+
+### 文件與翻譯
+
+動筆前先讀[寫作風格規範](/join/writing-style/)。文件站的檔名、連結格式與 PR 流程寫在[貢獻者百科](/join/contributor-handbook/)，三個語系的翻譯流程與社群參與過的上游翻譯寫在[中文化與文件翻譯](/join/i18n/)。習慣用 AI 助手起草的話，把 [BECOME_ANONI](/join/become-anoni/) 貼給它，產出的草稿就會套用同一套規則。
+
 ## 架設與營運
 
 架起一個 Tor 中繼節點或橋接，受審查地區的使用者就多一個連上 Tor 的入口。各篇從安裝寫到上線之後的維運，也說明在台灣架設時要留意的法規與網路環境。在學校架設中繼節點的提案與溝通，見 [Tor Relay 校園建立研究專題](/join/relay-on-campus/)。
@@ -54,5 +74,8 @@ lead: 隨時都可以參與，不需要先具備技術背景。
   <li><a class="row" href="/join/dev-setup/"><span class="ic cat-dev">ICON:octicons-mark-github-24</span><span class="b"><span class="t">參與開發的環境準備</span><span class="d">參與文件站、Pulse 與 ASN Coverage 開發前需要的帳號、工具與 Pull Request 流程。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/about/partners/"><span class="ic cat-community">ICON:handshake-outline</span><span class="b"><span class="t">組織合作</span><span class="d">給公民團體、倡議組織與新聞媒體的合作說明。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/writing-style/"><span class="ic cat-content">ICON:format-letter-case</span><span class="b"><span class="t">寫作風格規範</span><span class="d">社群首頁、文件站與新聞導讀共用的句型、標點、用詞與譯名規則。</span></span><span class="go">ICON:arrow-right</span></a></li>
-  <li><a class="row" href="docs:community/contributor-handbook/"><span class="ic cat-content">ICON:folder-open-outline</span><span class="b"><span class="t">參與文件站的寫作與翻譯</span><span class="d">檔案命名、PR 流程與翻譯規範，寫在文件站的貢獻者百科。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/contributor-handbook/"><span class="ic cat-content">ICON:folder-open-outline</span><span class="b"><span class="t">貢獻者百科</span><span class="d">文件站的檔案命名、連結與文章格式、PR 流程與 Issue 分類，以及新貢獻者第一週會遇到的疑問。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/i18n/"><span class="ic cat-content">ICON:web</span><span class="b"><span class="t">中文化與文件翻譯</span><span class="d">文件站三個語系的翻譯流程、把外部文章翻成文件站文章的做法，以及社群參與過的上游翻譯。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/become-anoni/"><span class="ic cat-content">ICON:note-edit-outline</span><span class="b"><span class="t">BECOME_ANONI</span><span class="d">貼給 AI 助手的載入協定，讓它照社群的寫作與安全標準協助起草、翻譯與校稿。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/skill-level/"><span class="ic cat-content">ICON:checkbox-marked-circle-outline</span><span class="b"><span class="t">自我技能評估表</span><span class="d">Tor、Tails、OONI 三個工具各分認識、實作、貢獻三級，每一級列出補齊用的文章。</span></span><span class="go">ICON:arrow-right</span></a></li>
 </ul>

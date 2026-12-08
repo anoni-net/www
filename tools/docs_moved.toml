@@ -472,3 +472,44 @@ docs = "reports/interseclab-madlink/index_5.md"
 page = "library/interseclab-madlink/chapter-5"
 langs = ["zh-TW"]
 import = true
+
+# 2026-12-08 文件站改成個人隱私手冊之後，寫給貢獻者的頁面搬過來（toomore/anoni-net-ws#544）。
+# 貢獻者百科、翻譯規範、AI 載入協定與技能自評放在參與底下，正體中文的用語主張是社群的立場聲明，
+# 跟治理章程一起放在關於我們。BECOME_ANONI 在文件站是用 snippets 嵌入 repo 根目錄的 BECOME_ANONI*.md，
+# 內容沒有寫在頁面原始檔裡，轉入時手動組成，根目錄那三份仍是給 AI 用 curl 讀的正本
+[[moved]]
+docs = "community/contributor-handbook.md"
+page = "join/contributor-handbook"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "community/i18n.md"
+page = "join/i18n"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "community/become-anoni.md"
+page = "join/become-anoni"
+langs = ["zh-TW", "zh-CN", "en"]
+import = false
+
+[[moved]]
+docs = "community/skill-level.md"
+page = "join/skill-level"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "community/zh-hant-naming.md"
+page = "about/zh-hant-naming"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+# 文件站「開始」底下給開發者的入口頁，四條參與路線併進參與頁的「依手上的資源參與」一節，只轉址
+[[moved]]
+docs = "start/developer.md"
+page = "join"
+langs = ["zh-TW", "zh-CN", "en"]
+import = false

@@ -38,7 +38,7 @@ The schedule below covers the site as a whole, where Traditional Chinese is the 
 - **Q1 (complete)**: core [concepts](docs:basics/) first, local regulatory coverage ([Taiwan's 2025 Data Protection Overhaul](docs:regional/taiwan-pdpa-2025/) on the Personal Data Protection Act of Taiwan, and [Taiwan's 2026 Virtual Asset Service Act](docs:regional/taiwan-vasp-2026/) on the virtual asset service provider regime), the [Emergency Help](docs:help/) page, community governance, and this roadmap
 - **Q2 (first drafts published)**: in the tools layer, Tor Browser advanced settings, a comparison of anonymity operating systems, a comparison of messaging tools, password managers, and the cryptocurrency privacy spectrum, plus end-to-end encryption in the advanced layer, all under ongoing revision
 - **Q3 (first drafts published)**: the scenarios layer (journalists, activists, survivors of domestic violence, LGBTQ+ people, election observers, among others), post-quantum cryptography and decentralized website publishing in the advanced layer, and a technical look at Taiwan's whistleblower protection act
-- **Q4 (in progress)**: the draft [Governance Charter](/about/governance/) and the [Contributor Handbook](docs:community/contributor-handbook/) are published, and the annual retrospective follows at the end of the year
+- **Q4 (in progress)**: the draft [Governance Charter](/about/governance/) and the [Contributor Handbook](/join/contributor-handbook/) are published, and the annual retrospective follows at the end of the year
 
 Actual progress depends on volunteer writing capacity.
 
@@ -77,8 +77,8 @@ The code and issue trackers for the three projects are on GitHub at [anoni-net/p
 You do not need a technical background. Pick whichever entry point fits:
 
 - **Following the issues and the community**: subscribe to the newsletter (see [Stay informed](/contact/)) and join Matrix
-- **Translation and writing**: see [Localization and Translation](docs:community/i18n/) and [Take part](/join/)
-- **Working out how deep you want to go technically**: see the [Self-skills evaluation form](docs:community/skill-level/)
+- **Translation and writing**: see [Localization and Translation](/join/i18n/) and [Take part](/join/)
+- **Working out how deep you want to go technically**: see the [Skill self-assessment](/join/skill-level/)
 - **Understanding the collaboration tools**: see the community's [Services](/services/)
 
 Discussion happens mainly on Matrix (homeserver `im.anoni.net`), collaborative writing on CryptPad, and calls on Jitsi. Account requests and the entry points for each service are also on the [Services](/services/) page.
