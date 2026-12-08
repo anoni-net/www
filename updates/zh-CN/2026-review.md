@@ -303,7 +303,7 @@ Gears 能让文件不离开你的设备，但设备或浏览器本身如果已�
 
 接下来还会写虚拟资产交易所上的规定、支付隐私的代价，以及 2030 年评估前公民团体能做的事。
 
-2026 年文档站也整理了一篇给倡议组织的[匿名捐款渠道](docs:scenarios/nonprofit-anonymous-donation/)，我们还追踪了台湾的《[虚拟资产服务法](docs:taiwan/vasp-2026/)》到 6 月 30 日三读通过（研究的全貌见[匿名支付研究专题](/join/payments-research/)）。2027 年我们会继续做下去。
+2026 年文档站也整理了一篇给倡议组织的[匿名捐款渠道](/join/payments-research/nonprofit-donation/)，我们还追踪了台湾的《[虚拟资产服务法](/join/payments-research/vasp/)》到 6 月 30 日三读通过（研究的全貌见[匿名支付研究专题](/join/payments-research/)）。2027 年我们会继续做下去。
 
 ## COSCUP 两天的议程轨
 

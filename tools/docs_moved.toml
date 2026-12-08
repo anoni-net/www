@@ -513,3 +513,24 @@ docs = "start/developer.md"
 page = "join"
 langs = ["zh-TW", "zh-CN", "en"]
 import = false
+
+# 2026-12 文件站改成個人隱私手冊（toomore/anoni-net-ws#544），寫給組織的捐款管道與 VASP 法搬到匿名支付研究專題。
+# 捐款人與一般使用者的部分改寫後留在文件站的「為什麼匿名支付重要」。
+# 英文版的 VASP 法在文件站的路徑是 regional/，正體與簡體是 taiwan/
+[[moved]]
+docs = "scenarios/nonprofit-anonymous-donation.md"
+page = "join/payments-research/nonprofit-donation"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "taiwan/vasp-2026.md"
+page = "join/payments-research/vasp"
+langs = ["zh-TW", "zh-CN"]
+import = true
+
+[[moved]]
+docs = "regional/taiwan-vasp-2026.md"
+page = "join/payments-research/vasp"
+langs = ["en"]
+import = true

@@ -11,6 +11,24 @@ description: 匿名網路社群 2026 年三大主題之一，研究現金以外�
 
 現金是最成熟的匿名支付方式，但在跨境移動、線上付款、組織收受捐款等情境有明顯的限制。社群在合法的前提下整理可行的替代方案，包含加密貨幣、穩定幣、零知識身分驗證、多重簽署等技術應用，並對照台灣的法規環境，提供在地的判斷依據。
 
+## 匿名支付的法規範圍
+
+研究匿名支付的目的不是規避法律，討論時一定要連著法規一起看：
+
+- 多數國家對洗錢防制（AML）、反恐融資（CFT）有強制要求，義務落在金融機構與服務提供者身上，不一定直接針對個人使用者
+- 個人在自管錢包、移轉自有資金的範圍內，多數司法管轄不要求個人實名揭露每一筆交易
+- 對外提供支付服務、發行類貨幣資產、代為兌換，會落入監理範圍
+
+社群推廣匿名支付的立場一直清楚，合法是前提，工具是教育與風險理解的對象。台灣的監理框架見[台灣 VASP 法 2026](/join/payments-research/vasp/)，國際標準的來源見 [FATF 系列](#fatf-series)。
+
+## 金融中介的審查
+
+金流除了會被動地被看到、被分析、被連結回真實身分，也會被主動拿來當審查工具。過去十多年，PayPal、Venmo、Stripe 等金融中介反覆關停或凍結特定使用者的帳號，被波及的對象常常跟言論性質或地緣風險相關。教波斯詩歌的美國公民被 PayPal 凍結戶頭，紐約一位穆斯林市議員候選人因為 Venmo 轉帳備註出現「Al-Aqsa」（一間餐廳、也是知名清真寺的名字）而被擋，長年架設 Tor 中繼節點、用 PayPal 支付伺服器費用的個人被無預警關停帳號。前 EFF Activism Director Rainey Reitman 在新書《Transaction Denied》整理了這條脈絡，書中追問金融中介能否擔任線上言論的仲裁者。
+
+金流審查也發生在美國以外。為 2019 年反送中運動被捕者提供人道援助的「612 人道支援基金」，在壓力下於 2021 年宣布停止運作，五名信託人（包括陳日君樞機、前立法會議員吳靄儀、歌手何韻詩等）2022 年 5 月一度以《國安法》第 29 條「勾結外國勢力」被捕，最終檢方未循《國安法》起訴，改以《社團條例》未註冊定罪、各被罰款[^hk]。對香港的捐款人而言，風險層級遠高於帳號被平台停用，除了收款管道被切斷，資金用途本身可能被定性為危害國家安全。
+
+對個人來說，金流隱私包含別人能否看到我付了什麼，也包含我的收款管道是否會被單方面切斷。社群在文件站部落格的[金融公司也能當審查者](docs:blog/2026/05/2026-financial-companies-as-censors/)整理了相關案例與台灣的處境，組織準備備援管道的做法見[倡議組織的匿名捐款管道](/join/payments-research/nonprofit-donation/)。
+
 ## 2026 研究目標
 
 - **概念**：從威脅模型出發說明匿名支付為什麼重要，並銜接既有的隱私、匿名、假名、機密性詞彙
@@ -32,20 +50,20 @@ description: 匿名網路社群 2026 年三大主題之一，研究現金以外�
 
 ## 相關文章
 
-文章依文件站[指南](docs:guides/)的分層，分散在概念、工具、場景、進階與在地法規各區：
+給個人的概念與工具放在文件站，寫給組織的捐款管道與制度研究放在本專題底下：
 
 - 概念：[為什麼匿名支付重要](docs:basics/payments-anonymity/)
 - 工具：[加密貨幣的隱私光譜](docs:tools/crypto-privacy-spectrum/)
-- 場景：[倡議組織的匿名捐款管道](docs:scenarios/nonprofit-anonymous-donation/)
+- 組織：[倡議組織的匿名捐款管道](/join/payments-research/nonprofit-donation/)
 - 技術文章：[零知識身分驗證與支付](/articles/zk-identity-payments/)
 - 制度：[FATF 系列](#fatf-series)，閱讀順序見上一節
-- 在地：[台灣 VASP 法 2026](docs:taiwan/vasp-2026/)
+- 在地：[台灣 VASP 法 2026](/join/payments-research/vasp/)
 
 各篇初稿大多已上線，之後依季度節奏校訂與補充。
 
 ## 已完成的工作
 
-- **VASP 法的觀察**：行政院 2026 年 4 月通過《虛擬資產服務法》草案、送立法院審議後，社群在文件站部落格發表第一篇觀察文[《虛擬資產服務法》草案：行政院通過了什麼，還差什麼](docs:taiwan/vasp-2026/)，整理草案架構、罰則與業界公協會在公聽會的角色，再擴充成長期參考文件[台灣 VASP 法 2026](docs:taiwan/vasp-2026/)。參考文件在 2026 年 5 月補上證交所與櫃買中心委託會計研究發展基金會發布的兩份指引（穩定幣的會計處理、持有加密貨幣的內部控制），也追蹤到 2026 年 6 月 30 日的立法院三讀
+- **VASP 法的觀察**：行政院 2026 年 4 月通過《虛擬資產服務法》草案、送立法院審議後，社群在文件站部落格發表第一篇觀察文，整理草案架構、罰則與業界公協會在公聽會的角色，再擴充成長期參考文件[台灣 VASP 法 2026](/join/payments-research/vasp/)。參考文件在 2026 年 5 月補上證交所與櫃買中心委託會計研究發展基金會發布的兩份指引（穩定幣的會計處理、持有加密貨幣的內部控制），也追蹤到 2026 年 6 月 30 日的立法院三讀
 - **g0v Hackath71n 議題提案**：社群在 2026 年 1 月於高雄舉辦的 g0v Hackath71n 提出匿名支付的討論，集結初步的參與意願
 - **COSCUP 2026 議程合作**：與 [ETHTaipei](https://ethtaipei.org/) 合作，2026 年 8 月 8 日下午在國立臺灣科技大學聯合舉辦匿名支付場次（議程見 [COSCUP 2026 匿名網路社群議程軌](/events/coscup-2026/)，徵稿與聯合審稿的安排見 [COSCUP 2026 公開徵稿](/events/coscup-2026-cfp/)）
 - **Global Gathering 2026 的攤位**：2026 年 9 月 6 日在葡萄牙 Estoril 的 [Global Gathering 2026](/events/gg2026/) 以匿名支付為攤位主題，向現場的公民團體與技術工作者收集實際的使用情境
@@ -70,7 +88,7 @@ description: 匿名網路社群 2026 年三大主題之一，研究現金以外�
 - **跨境捐款**：倡議組織在合規前提下接受加密貨幣捐款的個案研究
 - **金融審查**：Rainey Reitman 的《Transaction Denied》（Beacon Press, 2026），整理十多年來金融中介擔任言論審查者的案例
 - **EFF 的金融審查系列文章（2012–2025）**：Smashwords、Nifty Archive、OnlyFans、Palestinians PayPal、Naked Yoga、Tor PayPal、Tornado Cash 等
-- **美國 2025–2026 的加密市場結構立法**：GENIUS Act（穩定幣，2025 年 7 月簽署成為法律）、CLARITY Act（市場結構，2026 年 5 月參議院銀行委員會通過）、Anti-CBDC Surveillance State Act（眾議院 2025 年 7 月通過，參議院 S.1124 待審）的條文重點與時間線，作為與台灣《虛擬資產服務法》對照的素材（初步的對照見[台灣 VASP 法 2026](docs:taiwan/vasp-2026/) 的國際對照一節）
+- **美國 2025–2026 的加密市場結構立法**：GENIUS Act（穩定幣，2025 年 7 月簽署成為法律）、CLARITY Act（市場結構，2026 年 5 月參議院銀行委員會通過）、Anti-CBDC Surveillance State Act（眾議院 2025 年 7 月通過，參議院 S.1124 待審）的條文重點與時間線，作為與台灣《虛擬資產服務法》對照的素材（初步的對照見[台灣 VASP 法 2026](/join/payments-research/vasp/#美國-2025-Crypto-Week-三法的對照)）
 
 ## 參與方式
 
@@ -88,3 +106,5 @@ description: 匿名網路社群 2026 年三大主題之一，研究現金以外�
 ## 議題守則
 
 社群的所有討論以合法用途為前提，匿名支付主題尤其需要謹慎。工作坊與議程內容以教育與理解風險為目的，不協助洗錢、逃漏稅或其他違法行為。涉及具體個案的法律問題請諮詢專業人士，社群成員的觀察不能取代法律意見。
+
+[^hk]: 「612 人道支援基金」信託人案見 [Cardinal Zen and 4 others appeal against conviction over failing to register protester relief fund as society](https://hongkongfp.com/2022/12/14/cardinal-zen-and-4-others-appeal-against-conviction-over-failing-to-register-protester-relief-fund-as-society/) - Hong Kong Free Press。

@@ -273,7 +273,7 @@ Anonymous payments may take longer to find an answer. For now, we want to go bac
 
 In November we started a series on FATF. It begins with the questions people are asked at bank counters in Taiwan ([Taiwan's anti-money laundering regime, origins and current supervision](/join/payments-research/fatf/taiwan/)) and moves out to FATF itself ([FATF, the body that sets anti-money laundering standards](/join/payments-research/fatf/)). Next we will write about the rules on virtual asset exchanges, the cost of payment privacy, and what civil society groups can do before the 2030 evaluation.
 
-This year the docs site also put together a guide to [anonymous donation channels](docs:scenarios/nonprofit-anonymous-donation/) for advocacy organizations, and we followed Taiwan's [Virtual Asset Service Act](docs:taiwan/vasp-2026/) until it passed its third reading on 30 June (the full picture of the research is on the [Anonymous Payments Track](/join/payments-research/)). We will keep at it in 2027.
+This year the docs site also put together a guide to [anonymous donation channels](/join/payments-research/nonprofit-donation/) for advocacy organizations, and we followed Taiwan's [Virtual Asset Service Act](/join/payments-research/vasp/) until it passed its third reading on 30 June (the full picture of the research is on the [Anonymous Payments Track](/join/payments-research/)). We will keep at it in 2027.
 
 ## Our two-day track at COSCUP
 

@@ -47,7 +47,7 @@
 - [性少數族群的匿名社交](https://anoni.net/docs/scenarios/lgbtq/): LGBTQ+ 在匿名社交與身分保護上的考量。
 - [家暴受害者的數位準備](https://anoni.net/docs/scenarios/domestic-violence/): 跟蹤騷擾情境下的裝置與帳號安全。
 - [選舉觀察員的自保](https://anoni.net/docs/scenarios/election-observer/): 選舉觀察工作中的資料與身分保護。
-- [倡議組織的匿名捐款](https://anoni.net/docs/scenarios/nonprofit-anonymous-donation/): 非營利組織如何在保護捐款人下接受匿名捐款。
+- [倡議組織的匿名捐款](https://anoni.net/join/payments-research/nonprofit-donation/): 非營利組織如何在保護捐款人下接受匿名捐款。
 
 ## 進階
 
@@ -63,7 +63,7 @@
 - [ASN 多樣性與台灣的觀測缺口](https://anoni.net/projects/asn-coverage/asn-diversity/): 台灣 OONI 測量集中在少數 ASN 的現況與單筆測量的讀法。
 - [台灣 Tor 中繼觀測](https://anoni.net/projects/pulse/): 追蹤台灣 Tor relay 節點的數量與分布。
 - [台灣個資法 2025 修法](https://anoni.net/docs/taiwan/pdpa-2025/): 個資法修法對隱私與身分保護的影響。
-- [台灣 VASP 法 2026](https://anoni.net/docs/taiwan/vasp-2026/): 虛擬資產服務業立法與金流匿名性的觀察。
+- [台灣 VASP 法 2026](https://anoni.net/join/payments-research/vasp/): 虛擬資產服務業立法與金流匿名性的觀察。
 - [揭弊者保護法的技術觀察](https://anoni.net/docs/taiwan/whistleblower-law/): 從技術角度看揭弊者保護制度。
 
 ## 報告翻譯

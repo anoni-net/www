@@ -253,7 +253,7 @@ Gears 能讓檔案不離開你的裝置，但裝置或瀏覽器本身如果已�
 
 11 月我們開始寫 FATF 系列，先從大家在台灣的銀行櫃檯被問到的問題寫起（[台灣洗錢防制的起源與監理現況](/join/payments-research/fatf/taiwan/)），再延伸到 FATF 本身（[FATF，制定防制洗錢國際標準的組織](/join/payments-research/fatf/)）。接下來還會寫虛擬資產交易所上的規定、支付隱私的代價，以及 2030 年評鑑前公民團體能做的事。
 
-這一年文件站也整理了一篇給倡議組織的[匿名捐款管道](docs:scenarios/nonprofit-anonymous-donation/)，我們還追蹤了台灣的《[虛擬資產服務法](docs:taiwan/vasp-2026/)》到 6 月 30 日三讀（研究的全貌見[匿名支付研究專題](/join/payments-research/)）。2027 年我們會繼續做下去。
+這一年文件站也整理了一篇給倡議組織的[匿名捐款管道](/join/payments-research/nonprofit-donation/)，我們還追蹤了台灣的《[虛擬資產服務法](/join/payments-research/vasp/)》到 6 月 30 日三讀（研究的全貌見[匿名支付研究專題](/join/payments-research/)）。2027 年我們會繼續做下去。
 
 ## COSCUP 兩天的議程軌
 

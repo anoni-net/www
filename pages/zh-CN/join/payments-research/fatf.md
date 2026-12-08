@@ -106,7 +106,7 @@ FATF 在 2021 年启动非预期后果的研究项目，2023-10 的大会通过�
 
 !!! tip ""
 
-    公民团体遇到账户被关或捐款被退回时，可以参考文档站的[倡议组织的匿名捐款管道](docs:scenarios/nonprofit-anonymous-donation/)，里面整理了兼顾捐款人保护与对外透明的合法收款流程。
+    公民团体遇到账户被关或捐款被退回时，可以参考[倡议组织的匿名捐款管道](/join/payments-research/nonprofit-donation/)，里面整理了兼顾捐款人保护与对外透明的合法收款流程。
 
 ### 对隐私的影响
 
@@ -168,7 +168,7 @@ FATF 的规则从洗钱一路扩大到资助恐怖主义、资助武器扩散、
 ## 相关阅读
 
 - [匿名支付研究专题](/join/payments-research/)
-- [台湾 VASP 法 2026](docs:taiwan/vasp-2026/)
+- [台湾 VASP 法 2026](/join/payments-research/vasp/)
 - [为什么匿名支付重要](docs:basics/payments-anonymity/)
 - [报告与指引中译](/library/)
 
