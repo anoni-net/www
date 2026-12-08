@@ -14,6 +14,7 @@ In early December, claims that "AI has broken encryption" spread along with two 
 - **Research paused**: Reuters reports that Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request, with no response yet from those involved
 - **Migration timelines**: the NSA and Cloudflare are speeding up the move to post-quantum cryptography, and Chrome and Edge plan to stop trusting certificate authorities with P-256 keys by 15 March 2027. In Taiwan, the Financial Supervisory Commission's guidelines and the Administration for Cyber Security's plans (according to media reports) both target 2035
 - **Ordinary users**: keeping Signal and your browser updated is enough, with no need to switch tools
+- **Tor and VPNs**: the Tor Project has not published an official statement, and a core developer says the timeline has been accelerated. WireGuard recommends its preshared key and has begun planning a v2; see [Tor, Tails and VPNs](#tor-vpn)
 - **Cryptocurrency**: the Ethereum Foundation separately issued a security warning about the BN254 curve, and Tornado Cash users should withdraw within weeks; see [Cryptocurrency and anonymous payments](#crypto)
 
 ## What each party has said
@@ -24,13 +25,13 @@ On 2 December, the US National Security Agency (NSA) told national security syst
 
 A 5 December joint statement from Anthropic and OpenAI says the discoveries the NSA referred to are separate weaknesses their researchers found while testing unreleased models, unrelated to the lattice papers and not affecting the post-quantum standards[^5]. The chief technology officer of the UK National Cyber Security Centre (NCSC) has also confirmed that the discovery is new and valid[^6].
 
-Neither the NSA nor the two companies have named any algorithms. Based on the inventory checklist attached to the NSA advisory, the cryptographer Filippo Valsorda suspects that elliptic curves widely used by browsers and SSH are likely broken or significantly weaker[^7]. The security firm Bitsight sees only a checklist for taking stock[^8], and officials have confirmed neither reading.
+Neither the NSA nor the two companies have named any algorithms. Based on the inventory checklist attached to the NSA advisory, the cryptographer Filippo Valsorda suspects that elliptic curves widely used by browsers and SSH are likely broken or significantly weaker[^7]. The security firm Bitsight sees only a checklist for taking stock[^8], and officials have confirmed neither reading. In the days since, Let's Encrypt, Tor and WireGuard have all been moving towards longer curves or post-quantum algorithms[^9][^10][^11], while the NSA has still not confirmed any problem with 256-bit curves.
 
-In the days since, the US National Institute of Standards and Technology (NIST) said it remains confident in its post-quantum standards and will soon publish a revised, more aggressive timeline for retiring older algorithms[^9]. Citing people familiar with the matter, Reuters reported on 6 December that Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request. Neither the NSA nor the three companies immediately responded to requests for comment[^10].
+In the days since, the US National Institute of Standards and Technology (NIST) said it remains confident in its post-quantum standards and will soon publish a revised, more aggressive timeline for retiring older algorithms[^12]. Citing people familiar with the matter, Reuters reported on 6 December that Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request. Neither the NSA nor the three companies immediately responded to requests for comment[^13].
 
-Industry timelines have moved forward too. Cloudflare moved its target for going fully post-quantum from 2029 up to 2027[^11]. Chrome and Edge both plan to stop trusting certificate authorities that use P-256 keys by 15 March 2027, after which sites that have not replaced their certificates will show a full-page warning[^12][^13].
+Industry timelines have moved forward too. Cloudflare moved its target for going fully post-quantum from 2029 up to 2027[^14]. Chrome and Edge both plan to stop trusting certificate authorities that use P-256 keys by 15 March 2027, after which sites that have not replaced their certificates will show a full-page warning[^15][^16].
 
-In Taiwan, the Administration for Cyber Security under the Ministry of Digital Affairs plans to publish a post-quantum migration policy for government agencies by the end of this year, along with a practical reference handbook[^14]. According to media reports on 4 December, the target is to complete the migration across government agencies by 2035[^15]. Guidelines the Financial Supervisory Commission issued in June recommend that the financial sector complete its migration by 2035, with the timeline to be reviewed as international standards evolve[^16]. Both plans cover agencies and financial institutions, and ordinary users do not need to do anything because of them.
+In Taiwan, the Administration for Cyber Security under the Ministry of Digital Affairs plans to publish a post-quantum migration policy for government agencies by the end of this year, along with a practical reference handbook[^17]. According to media reports on 4 December, the target is to complete the migration across government agencies by 2035[^18]. Guidelines the Financial Supervisory Commission issued in June recommend that the financial sector complete its migration by 2035, with the timeline to be reviewed as international standards evolve[^19]. Both plans cover agencies and financial institutions, and ordinary users do not need to do anything because of them.
 
 ## What this means for ordinary users
 
@@ -46,21 +47,33 @@ Most of the responses this time add an algorithm that resists quantum computers 
 
 An attacker has to break both to decrypt a recorded connection. If the weakness the NSA referred to lies in elliptic curves such as X25519, the ML-KEM half still holds.
 
-The classical algorithm stays because post-quantum algorithms have had far less scrutiny from cryptographers: in 2022, SIKE, a candidate in NIST's selection process, was broken in about an hour on an ordinary computer[^17]. With a hybrid, even if the post-quantum half fails, security is no worse than with the classical algorithm alone. Signal, connections between Tor relays, age 1.4.0 and Tailscale 1.106 all use a hybrid design[^18][^19][^20].
+The classical algorithm stays because post-quantum algorithms have had far less scrutiny from cryptographers: in 2022, SIKE, a candidate in NIST's selection process, was broken in about an hour on an ordinary computer[^20]. With a hybrid, even if the post-quantum half fails, security is no worse than with the classical algorithm alone. Signal, connections between Tor relays, age 1.4.0 and Tailscale 1.106 all use a hybrid design[^21][^22][^23].
 
-For now, hybrids cover key exchange only, protecting the content of connections and files. Authentication such as website certificates still relies on classical signatures, with no hybrid version yet. Chrome and Edge will first drop certificate authorities with P-256 keys, and post-quantum certificates are expected from early 2027[^12].
+For now, hybrids cover key exchange only, protecting the content of connections and files. Authentication such as website certificates still relies on classical signatures, with no hybrid version yet. Chrome and Edge will first drop certificate authorities with P-256 keys, and post-quantum certificates are expected from early 2027[^15].
+
+## Tor, Tails and VPNs { #tor-vpn }
+
+Tor and WireGuard both use X25519 for key exchange, one of the 256-bit elliptic curves Valsorda suspects may be weakened, which the NSA has not confirmed. As of 8 December, neither the Tor Project nor Tails has published an official statement (we checked the Tor blog, forum announcements, the tor-announce mailing list, and the Tails news and security advisory pages). There is also no setting users can change themselves; fixes will arrive through software updates.
+
+On 4 December, Tor core developer Nick Mathewson replied on the relay operators' mailing list that the timeline "has indeed been accelerated" and that the X448 curve "does indeed seem a likely candidate"[^10]. The outer TLS layer of Tor connections already supports hybrid X25519MLKEM768, while the circuit key handshake and onion service addresses still use X25519 and Ed25519 (see [Post-Quantum Cryptography](/articles/post-quantum/) for where each layer stands). A community member has also posted a draft on the tor-dev mailing list for post-quantum identity keys in onion services, which is not yet an official Tor proposal. Relay and bridge operators can upgrade the OpenSSL that tor links against to 3.5 or later, and users should keep Tor Browser and Tails updated.
+
+On 2 December, WireGuard author Jason Donenfeld wrote on the mailing list that anyone worried about these advances can use WireGuard's existing preshared key, or run a post-quantum key exchange inside the tunnel and put the result in the preshared key slot, and that he has begun planning a WireGuard v2[^11]. Mullvad takes the second approach: its 7 December guidance says the app enables quantum-resistant tunnels by default, using ML-KEM-1024 and HQC-256 to derive the preshared key[^24]. The same post states that elliptic curve cryptography has been broken by conventional computers, citing Valsorda and others; no other primary source says this. Tailscale 1.106 instead adds ML-KEM to its handshake[^23].
+
+OpenVPN's plan, published on 4 December, negotiates hybrid X25519MLKEM768 when both ends run OpenSSL 3.5 or later, with the Windows client update planned for December and its cloud service CloudConnexa planned for January 2027[^25]. As of 8 December, the Signal, Proton and Matrix blogs had no new posts on the subject.
+
+If you use a VPN, check that its post-quantum option is turned on in the app's settings (Mullvad calls it Quantum-resistant tunnel). If you import WireGuard configuration files yourself, you need to set a preshared key separately. Where a provider offers no post-quantum option, the connection is protected only by classical elliptic curves.
 
 ## Cryptocurrency and anonymous payments { #crypto }
 
-If you have used an Ethereum privacy tool such as Tornado Cash, there is something to deal with now, and it has nothing to do with quantum computers. On 6 December the Ethereum Foundation published a security warning that BN254, a curve widely used for zero-knowledge proofs, should be treated as insecure, including against attackers without quantum computers[^21]. Tornado Cash, RAILGUN and Privacy Pools all depend on this curve. ETH and tokens in ordinary wallets are not affected.
+If you have used an Ethereum privacy tool such as Tornado Cash, there is something to deal with now, and it has nothing to do with quantum computers. On 6 December the Ethereum Foundation published a security warning that BN254, a curve widely used for zero-knowledge proofs, should be treated as insecure, including against attackers without quantum computers[^26]. Tornado Cash, RAILGUN and Privacy Pools all depend on this curve. ETH and tokens in ordinary wallets are not affected.
 
 The Foundation recommends that Tornado Cash users calmly withdraw their deposits, one at a time, to a wallet they control over the coming weeks, and watch out for fake sites and fake recovery services. RAILGUN and Privacy Pools users should look to those projects for guidance. The warning gives no reason and does not mention the NSA or the AI companies' findings.
 
 The quantum risk lies further ahead, but blockchain transactions are public forever and anyone can store them, so they have in effect already been harvested. Bitcoin, Ethereum and Monero signatures all rely on elliptic curves. If those curves are broken by a quantum computer, any public key that has appeared on chain could yield its private key, and the funds could be moved. Privacy coins carry an extra risk: the anonymity of past transactions could be undone after the fact.
 
-Most projects began planning their transition before these events, and none has finished. Bitcoin's draft BIP-360 proposes a new output type that keeps public keys from sitting exposed on chain for long, leaving post-quantum signatures to a later proposal[^22]. Zcash's finalized ZIP 2005 plans a new shielded pool whose funds can still be recovered after the curves are broken and the old protocols are disabled[^23]. Funds in the older shielded pools have to be moved there first.
+Most projects began planning their transition before these events, and none has finished. Bitcoin's draft BIP-360 proposes a new output type that keeps public keys from sitting exposed on chain for long, leaving post-quantum signatures to a later proposal[^27]. Zcash's finalized ZIP 2005 plans a new shielded pool whose funds can still be recovered after the curves are broken and the old protocols are disabled[^28]. Funds in the older shielded pools have to be moved there first.
 
-A Monero Research Lab discussion notes that even with the new address format about to be adopted, a quantum attacker who learns a single wallet address could recover most of that wallet's incoming payments and amounts[^24]. Organizations that publish a donation address should keep this in mind, and post-quantum encryption to prevent it is being chosen for the next address format. The differences and legal risks of privacy coins, mixers and other ways to pay anonymously are covered in [The cryptocurrency privacy spectrum](docs:tools/crypto-privacy-spectrum/) on the docs site and in the [Anonymous Payments Track](/join/payments-research/).
+A Monero Research Lab discussion notes that even with the new address format about to be adopted, a quantum attacker who learns a single wallet address could recover most of that wallet's incoming payments and amounts[^29]. Organizations that publish a donation address should keep this in mind, and post-quantum encryption to prevent it is being chosen for the next address format. The differences and legal risks of privacy coins, mixers and other ways to pay anonymously are covered in [The cryptocurrency privacy spectrum](docs:tools/crypto-privacy-spectrum/) on the docs site and in the [Anonymous Payments Track](/join/payments-research/).
 
 ## What you can do
 
@@ -75,22 +88,22 @@ This table is for anyone who runs a website, server or VPN, and can be passed st
 
 | Where it is used | Common algorithm today | Replace with | Deadline and basis |
 |---|---|---|---|
-| Certificate authorities in your site's chain (intermediate and root) | ECDSA P-256 | Get a new certificate from your CA or hosting provider, issued by a CA that does not use P-256. Chrome recommends a CNSA 1.0 compliant CA (P-384 or RSA 3072 and above) | Before 15 March 2027, after which Chrome and Edge show a full-page warning[^12][^13] |
-| Your site's own certificate key | ECDSA P-256 | ECDSA P-384 or RSA 3072. Post-quantum Merkle Tree Certificates (MTCs) are expected from early 2027 | Recommended by Chrome and Edge, no deadline[^12][^13]. Let's Encrypt also recommends requesting P-384 or RSA 3072 by default[^25] |
-| Key exchange for website connections (TLS) | X25519, P-256 | Hybrid X25519MLKEM768 | Available now, offered by default from OpenSSL 3.5[^26] |
-| Key exchange for SSH connections | curve25519-sha256, ecdh-sha2-nistp256 | Hybrid mlkem768x25519-sha256 | Default from OpenSSH 10.0, both ends must support it[^27] |
-| SSH host and login keys | ssh-ed25519, ecdsa-sha2-nistp256 | Hybrid signature ssh-mldsa44-ed25519 | Available from OpenSSH 10.5, both ends must upgrade[^27]. The NSA inventory list asks for EdDSA and curves other than P-384 and P-521 to be flagged (as quoted by Valsorda)[^7] |
+| Certificate authorities in your site's chain (intermediate and root) | ECDSA P-256 | Get a new certificate from your CA or hosting provider, issued by a CA that does not use P-256. Chrome recommends a CNSA 1.0 compliant CA | Before 15 March 2027, after which Chrome and Edge show a full-page warning[^15][^16] |
+| Your site's own certificate key | ECDSA P-256 | ECDSA P-384 or RSA 3072. Post-quantum Merkle Tree Certificates (MTCs) are expected from early 2027 | Recommended by Chrome and Edge, no deadline[^15][^16]. Let's Encrypt also recommends requesting P-384 or RSA 3072 by default[^9] |
+| Key exchange for website connections (TLS) | X25519, P-256 | Hybrid X25519MLKEM768 | Available now, offered by default from OpenSSL 3.5[^30] |
+| Key exchange for SSH connections | curve25519-sha256, ecdh-sha2-nistp256 | Hybrid mlkem768x25519-sha256 | Default from OpenSSH 10.0, both ends must support it[^31] |
+| SSH host and login keys | ssh-ed25519, ecdsa-sha2-nistp256 | Hybrid signature ssh-mldsa44-ed25519 | Available from OpenSSH 10.5, both ends must upgrade[^31]. The NSA inventory list asks for EdDSA and curves other than P-384 and P-521 to be flagged (as quoted by Valsorda)[^7] |
 | Internal PKI (VPN, intranet, devices) | ECDSA P-256, RSA 2048 | ML-DSA, or RSA 3072 or P-384 for roots where that is not yet possible | NSA guidance (as quoted by Valsorda)[^7] |
-| VPN | Elliptic-curve key exchange in WireGuard and IPsec | WireGuard with a preshared key generated by a post-quantum algorithm, IPsec with ML-KEM added | Protects against harvest now, decrypt later; see [Post-Quantum Cryptography](/articles/post-quantum/) |
-| File and email encryption | age X25519 keys, PGP RSA or Curve25519 keys | age 1.4.0 post-quantum keys. Post-quantum support in PGP still varies between programs | Replace first where data must stay secret for years[^19] |
-| Software and firmware signing | RSA, ECDSA, EdDSA | ML-DSA or SLH-DSA | NIST timeline: all quantum-vulnerable public-key algorithms deprecated after 2030 and disallowed after 2035[^28] |
-| Symmetric encryption and hashing | AES, SHA-256 | No change needed | NIST assesses AES-128 and above as meeting post-quantum security categories; SHA-1 is disallowed after 2030[^28] |
+| VPN | Elliptic-curve key exchange in WireGuard and IPsec | WireGuard with a preshared key generated by a post-quantum algorithm, IPsec with ML-KEM added | Protects against harvest now, decrypt later; see [Tor, Tails and VPNs](#tor-vpn) for each provider's approach |
+| File and email encryption | age X25519 keys, PGP RSA or Curve25519 keys | age 1.4.0 post-quantum keys. Post-quantum support in PGP still varies between programs | Replace first where data must stay secret for years[^22] |
+| Software and firmware signing | RSA, ECDSA, EdDSA | ML-DSA or SLH-DSA | NIST timeline: all quantum-vulnerable public-key algorithms deprecated after 2030 and disallowed after 2035[^32] |
+| Symmetric encryption and hashing | AES, SHA-256 | No change needed | NIST assesses AES-128 and SHA-256 and above as meeting post-quantum security categories; SHA-1 is disallowed after 2030[^32] |
 
 To check a site's certificate chain, pull each certificate with `openssl s_client -showcerts` and inspect it with `openssl x509 -noout -text`. If `ASN1 OID` shows `prime256v1` for any of the CA certificates, that CA uses P-256. If your site sits behind Cloudflare or another hosting service, the provider chooses the CA, so ask them about their reissuance plans.
 
-Key exchange is mostly a matter of upgrading software. Once a server's OpenSSL is 3.5 or later, nginx offers X25519MLKEM768 without configuration changes, and setting your own `ssl_ecdh_curve` list removes it[^29]. For SSH, look at `kex: algorithm` in the output of `ssh -v`. Other checks are in [Post-Quantum Cryptography](/articles/post-quantum/).
+Key exchange is mostly a matter of upgrading software. Once a server's OpenSSL is 3.5 or later, nginx offers X25519MLKEM768 without configuration changes, and setting your own `ssl_ecdh_curve` list removes it[^33]. For SSH, look at `kex: algorithm` in the output of `ssh -v`. Other checks are in [Post-Quantum Cryptography](/articles/post-quantum/).
 
-The 2035 date in the table is the NIST timeline finalised in October. NIST's December statement says a revised, more aggressive timeline is coming soon[^9], so the deadlines may move earlier.
+The 2035 date in the table is the NIST timeline finalised in October. NIST's December statement says a revised, more aggressive timeline is coming soon[^12], so the deadlines may move earlier.
 
 ## Checking the community's own services
 
@@ -115,24 +128,28 @@ Vessel tunnels use X25519 plus a preshared key for each device. The leg that car
 [^6]: [UK cyber agency confirms new encryption threat, separate from Anthropic research](https://therecord.media/uk-cryptography-cyber-encryption), The Record
 [^7]: [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/), Filippo Valsorda
 [^8]: [The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't](https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams), Bitsight
-[^9]: [NIST Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security), NIST
-[^10]: [NSA is weighing restrictions on AI-powered cryptography work: Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html), CNBC (Reuters)
-[^11]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/), Cloudflare
-[^12]: [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/), Google
-[^13]: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/), Microsoft Edge Blog
-[^14]: [資通安全網路月報（115年7月）](https://moda.gov.tw/ACS/press/report/20430), Administration for Cyber Security, Ministry of Digital Affairs
-[^15]: [資安署：拚年底發布政府後量子密碼遷移策略　助盤點評估](https://www.cna.com.tw/news/afe/202612040272.aspx), Central News Agency
-[^16]: [金管會發布「金融業後量子密碼遷移參考指引」 引導金融機構強化量子風險整備](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0%2C2&mcustomize=news_view.jsp&dataserno=202606180001&dtable=News), Financial Supervisory Commission
-[^17]: [An efficient key recovery attack on SIDH](https://eprint.iacr.org/2022/975), Wouter Castryck and Thomas Decru
-[^18]: [Signal Protocol and Post-Quantum Ratchets](https://signal.org/blog/spqr/), Signal
-[^19]: [age v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0), age
-[^20]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange), Tailscale
-[^21]: [A security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning), Ethereum Foundation
-[^22]: [BIP-360: Pay-to-Merkle-Root (P2MR)](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki), Bitcoin BIPs
-[^23]: [ZIP 2005: Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005), Zcash
-[^24]: [Post-quantum encryption (monero-project/research-lab#151)](https://github.com/monero-project/research-lab/issues/151), Monero Research Lab
-[^25]: [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms), Let's Encrypt
-[^26]: [OpenSSL 3.5 Series Release Notes](https://openssl-library.org/news/openssl-3.5-notes/), OpenSSL
-[^27]: [OpenSSH Release Notes](https://www.openssh.org/releasenotes.html), OpenSSH
-[^28]: [IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final), NIST
-[^29]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx), NGINX
+[^9]: [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms), Let's Encrypt
+[^10]: [On the emergency deprecation of 256-bit elliptic curve cryptography](https://lists.torproject.org/mailman3/hyperkitty/list/tor-relays@lists.torproject.org/thread/SXHMBMGZ5EYKBY5WAEUMDM4MDP2DU27H/), tor-relays mailing list
+[^11]: [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html), Jason A. Donenfeld
+[^12]: [NIST Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security), NIST
+[^13]: [NSA is weighing restrictions on AI-powered cryptography work: Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html), CNBC (Reuters)
+[^14]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/), Cloudflare
+[^15]: [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/), Google
+[^16]: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/), Microsoft Edge Blog
+[^17]: [資通安全網路月報（115年7月）](https://moda.gov.tw/ACS/press/report/20430), Administration for Cyber Security, Ministry of Digital Affairs
+[^18]: [資安署：拚年底發布政府後量子密碼遷移策略　助盤點評估](https://www.cna.com.tw/news/afe/202612040272.aspx), Central News Agency
+[^19]: [金管會發布「金融業後量子密碼遷移參考指引」 引導金融機構強化量子風險整備](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0%2C2&mcustomize=news_view.jsp&dataserno=202606180001&dtable=News), Financial Supervisory Commission
+[^20]: [An efficient key recovery attack on SIDH](https://eprint.iacr.org/2022/975), Wouter Castryck and Thomas Decru
+[^21]: [Signal Protocol and Post-Quantum Ratchets](https://signal.org/blog/spqr/), Signal
+[^22]: [age v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0), age
+[^23]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange), Tailscale
+[^24]: [The new post-quantum guidance](https://mullvad.net/en/blog/the-new-post-quantum-guidance), Mullvad VPN
+[^25]: [Migrating to Post-Quantum Cryptography: OpenVPN's Plan](https://blog.openvpn.net/ai-threat-to-encryption-post-quantum), OpenVPN
+[^26]: [A security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning), Ethereum Foundation
+[^27]: [BIP-360: Pay-to-Merkle-Root (P2MR)](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki), Bitcoin BIPs
+[^28]: [ZIP 2005: Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005), Zcash
+[^29]: [Post-quantum encryption (monero-project/research-lab#151)](https://github.com/monero-project/research-lab/issues/151), Monero Research Lab
+[^30]: [OpenSSL 3.5 Series Release Notes](https://openssl-library.org/news/openssl-3.5-notes/), OpenSSL
+[^31]: [OpenSSH Release Notes](https://www.openssh.org/releasenotes.html), OpenSSH
+[^32]: [IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final), NIST
+[^33]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx), NGINX

@@ -14,6 +14,7 @@ date: 2026-12-08
 - **研究暫停**：路透社報導 Google、OpenAI 與 Anthropic 應 NSA 要求暫停用 AI 做密碼學研究，當事方還沒有回應
 - **遷移時程**：NSA 與 Cloudflare 加快改用後量子密碼，Chrome 與 Edge 計畫在 2027 年 3 月 15 日前停止信任 P-256 金鑰的憑證機構。台灣的金管會指引與資安署的規劃（資安署的部分依媒體報導）都以 2035 年為遷移目標
 - **一般使用者**：保持 Signal 與瀏覽器更新即可，不必換工具
+- **Tor 與 VPN**：Tor Project 還沒有發布正式說明，核心開發者表示時程已經加快。WireGuard 建議使用預先共享金鑰，並開始規劃 v2，見[Tor、Tails 與 VPN 的應對](#tor-vpn)
 - **加密貨幣**：以太坊基金會另外發布 BN254 曲線的安全警告，Tornado Cash 使用者需在幾週內提領，見[加密貨幣與匿名支付](#crypto)
 
 ## 各方的說明
@@ -24,13 +25,13 @@ date: 2026-12-08
 
 12 月 5 日 Anthropic 與 OpenAI 的聯合聲明寫明，NSA 提到的發現是研究人員測試未發布的模型時另外找到的弱點，與格密碼論文無關，也不影響後量子標準[^5]。英國國家網路安全中心（NCSC）的技術長也證實這項發現是新的而且成立[^6]。
 
-NSA 與兩家公司都沒有指名演算法。密碼學家 Filippo Valsorda 依 NSA 附上的盤點清單，推測瀏覽器與 SSH 常用的橢圓曲線很可能已被破解或大幅削弱[^7]。資安公司 Bitsight 認為那只是盤點用的檢查表[^8]，官方沒有證實任何一種讀法。
+NSA 與兩家公司都沒有指名演算法。密碼學家 Filippo Valsorda 依 NSA 附上的盤點清單，推測瀏覽器與 SSH 常用的橢圓曲線很可能已被破解或大幅削弱[^7]。資安公司 Bitsight 認為那只是盤點用的檢查表[^8]，官方沒有證實任何一種讀法。之後幾天 Let's Encrypt、Tor 與 WireGuard 的動作都在往更長的曲線或後量子演算法移動[^9][^10][^11]，NSA 仍沒有證實 256 位元的曲線出了問題。
 
-之後幾天，美國國家標準與技術研究院（NIST）表示對後量子標準仍有信心，很快會發布修訂後、更積極的舊演算法汰換時程[^9]。路透社 12 月 6 日引述知情人士，Google、OpenAI 與 Anthropic 已應 NSA 的要求暫停用 AI 做密碼學研究，三家公司與 NSA 都沒有立即回應置評請求[^10]。
+之後幾天，美國國家標準與技術研究院（NIST）表示對後量子標準仍有信心，很快會發布修訂後、更積極的舊演算法汰換時程[^12]。路透社 12 月 6 日引述知情人士，Google、OpenAI 與 Anthropic 已應 NSA 的要求暫停用 AI 做密碼學研究，三家公司與 NSA 都沒有立即回應置評請求[^13]。
 
-業者的時程也跟著提前。Cloudflare 把全面改用後量子加密的目標從 2029 年提前到 2027 年[^11]。Chrome 與 Edge 都計畫最晚在 2027 年 3 月 15 日停止信任使用 P-256 金鑰的憑證機構，屆時沒換憑證的網站會出現整頁警告[^12][^13]。
+業者的時程也跟著提前。Cloudflare 把全面改用後量子加密的目標從 2029 年提前到 2027 年[^14]。Chrome 與 Edge 都計畫最晚在 2027 年 3 月 15 日停止信任使用 P-256 金鑰的憑證機構，屆時沒換憑證的網站會出現整頁警告[^15][^16]。
 
-台灣的數位發展部資安署預計在今年底前發布政府機關的後量子密碼遷移政策，並擬訂實務參考手冊[^14]，依 12 月 4 日的媒體報導，目標是 2035 年完成整體政府機關的遷移[^15]。金管會 6 月的指引也建議金融業在 2035 年前完成遷移，實際期程會依國際標準滾動調整[^16]。兩者規劃的是機關與業者的遷移，一般使用者不需要因此做什麼。
+台灣的數位發展部資安署預計在今年底前發布政府機關的後量子密碼遷移政策，並擬訂實務參考手冊[^17]，依 12 月 4 日的媒體報導，目標是 2035 年完成整體政府機關的遷移[^18]。金管會 6 月的指引也建議金融業在 2035 年前完成遷移，實際期程會依國際標準滾動調整[^19]。兩者規劃的是機關與業者的遷移，一般使用者不需要因此做什麼。
 
 ## 對一般使用者的影響
 
@@ -46,21 +47,33 @@ NSA 與兩家公司都沒有指名演算法。密碼學家 Filippo Valsorda 依 
 
 攻擊者要兩種都破解，才能解開錄下的連線。NSA 提到的弱點如果落在 X25519 這類橢圓曲線，ML-KEM 那一半仍然擋著。
 
-保留傳統演算法，是因為後量子演算法受密碼學界檢驗的時間還短，2022 年就有一個 NIST 評選中的候選演算法 SIKE 被人用一般電腦在約一小時內破解[^17]。混合之後，就算後量子那一半出了問題，安全性也不會低於只用傳統演算法的時候。Signal、Tor 中繼節點之間的連線、age 1.4.0 與 Tailscale 1.106 都採用混合設計[^18][^19][^20]。
+保留傳統演算法，是因為後量子演算法受密碼學界檢驗的時間還短，2022 年就有一個 NIST 評選中的候選演算法 SIKE 被人用一般電腦在約一小時內破解[^20]。混合之後，就算後量子那一半出了問題，安全性也不會低於只用傳統演算法的時候。Signal、Tor 中繼節點之間的連線、age 1.4.0 與 Tailscale 1.106 都採用混合設計[^21][^22][^23]。
 
-混合做法目前只用在金鑰交換，保護的是連線與檔案的內容。網站憑證這類身分驗證仍用傳統的簽章，還沒有混合的版本。Chrome 與 Edge 會先淘汰 P-256 金鑰的憑證機構，後量子的憑證預計 2027 年初開始提供[^12]。
+混合做法目前只用在金鑰交換，保護的是連線與檔案的內容。網站憑證這類身分驗證仍用傳統的簽章，還沒有混合的版本。Chrome 與 Edge 會先淘汰 P-256 金鑰的憑證機構，後量子的憑證預計 2027 年初開始提供[^15]。
+
+## Tor、Tails 與 VPN 的應對 { #tor-vpn }
+
+Tor 與 WireGuard 的金鑰交換都用 X25519，屬於 Valsorda 推測可能被削弱的 256 位元橢圓曲線，NSA 沒有證實這個推測。到 12 月 8 日，Tor Project 與 Tails 都還沒有發布正式說明（查過 Tor 的部落格、論壇公告、tor-announce 郵件論壇，以及 Tails 的新聞與安全公告頁）。使用者這一端也沒有可以自行調整的設定，修正會隨軟體更新送到。
+
+Tor 的核心開發者 Nick Mathewson 12 月 4 日在中繼營運者的郵件論壇回覆，時程「確實已經加快」，X448 曲線看來是可能的選項[^10]。Tor 連線最外層的 TLS 已經支援混合的 X25519MLKEM768，電路金鑰的握手與洋蔥服務的位址仍用 X25519 與 Ed25519（各層的現況見[後量子密碼概觀](/articles/post-quantum/)）。tor-dev 郵件論壇上也有社群成員提出洋蔥服務改用後量子身分金鑰的草案，還不是 Tor 的正式提案。中繼與橋接的營運者可以先把 tor 連結的 OpenSSL 升到 3.5 以上，使用者保持 Tor Browser 與 Tails 更新。
+
+WireGuard 的作者 Jason Donenfeld 12 月 2 日在郵件論壇建議，擔心這次進展的人可以使用 WireGuard 原本就有的預先共享金鑰，或在隧道裡另外執行後量子金鑰交換、把結果放進預先共享金鑰，也表示已開始規劃 WireGuard v2[^11]。Mullvad 用的就是第二種做法，12 月 7 日的說明寫明 app 預設開啟後量子隧道，以 ML-KEM-1024 與 HQC-256 產生預先共享金鑰[^24]。同一篇文章把原因寫成橢圓曲線已被一般電腦破解，依據是 Valsorda 等人的文章，其他一手來源都沒有這樣寫。Tailscale 1.106 則在握手裡另外加入 ML-KEM[^23]。
+
+OpenVPN 12 月 4 日公布的計畫，是兩端的 OpenSSL 都在 3.5 以上時協商混合的 X25519MLKEM768，Windows 版用戶端預計 12 月更新，雲端服務 CloudConnexa 預計 2027 年 1 月全面提供[^25]。到 12 月 8 日，Signal、Proton 與 Matrix 的部落格沒有相關的新文章。
+
+用 VPN 的人可以在 app 的設定裡確認後量子選項有開啟（Mullvad 稱為 Quantum-resistant tunnel），自行匯入 WireGuard 設定檔的人要另外設定預先共享金鑰。服務商沒有提供後量子選項時，連線就只有傳統橢圓曲線的保護。
 
 ## 加密貨幣與匿名支付 { #crypto }
 
-用過 Tornado Cash 這類以太坊匿名支付工具的人，現在就有一件與量子電腦無關的事要處理。以太坊基金會 12 月 6 日發布安全警告，零知識證明常用的 BN254 曲線應視為不安全，沒有量子電腦的攻擊者也包含在內[^21]。Tornado Cash、RAILGUN 與 Privacy Pools 都依賴這條曲線，一般錢包裡的 ETH 與代幣不受影響。
+用過 Tornado Cash 這類以太坊匿名支付工具的人，現在就有一件與量子電腦無關的事要處理。以太坊基金會 12 月 6 日發布安全警告，零知識證明常用的 BN254 曲線應視為不安全，沒有量子電腦的攻擊者也包含在內[^26]。Tornado Cash、RAILGUN 與 Privacy Pools 都依賴這條曲線，一般錢包裡的 ETH 與代幣不受影響。
 
 基金會建議 Tornado Cash 使用者在接下來幾週內逐筆提領到自己控制的錢包，不必急，也要提防假冒的網站與救援服務。RAILGUN 與 Privacy Pools 的使用者請看各自專案的說明。公告沒有說明原因，也沒有提到 NSA 或 AI 公司的發現。
 
 量子電腦的風險在更遠的未來，但區塊鏈上的交易永久公開、任何人都能保存，等於已經被「現在收集」。比特幣、以太坊與 Monero 的簽章都建立在橢圓曲線上，曲線一旦被量子電腦破解，鏈上公開過的公鑰可能被算出私鑰、資金被轉走。隱私幣還多一層風險，過去交易的匿名性可能被回溯揭露。
 
-各專案的轉換多半在這次事件之前就已開始規劃，都還沒完成。比特幣的 BIP-360 草案提出新的輸出類型，避免公鑰長期公開在鏈上，後量子簽章留待之後的提案[^22]。Zcash 已定案的 ZIP 2005 規劃新的遮蔽池，曲線被破解、舊協定停用之後，裡面的資金仍能取回[^23]。留在舊遮蔽池的資金需先移過去。
+各專案的轉換多半在這次事件之前就已開始規劃，都還沒完成。比特幣的 BIP-360 草案提出新的輸出類型，避免公鑰長期公開在鏈上，後量子簽章留待之後的提案[^27]。Zcash 已定案的 ZIP 2005 規劃新的遮蔽池，曲線被破解、舊協定停用之後，裡面的資金仍能取回[^28]。留在舊遮蔽池的資金需先移過去。
 
-Monero 研究實驗室的討論寫明，即使是即將採用的新位址格式，量子攻擊者只要知道一個錢包位址，仍能還原該錢包大部分的收款與金額[^24]。公開張貼捐款位址的組織要特別留意這點，下一代位址格式正在挑選能防範的後量子加密。隱私幣、混幣器與其他匿名支付方式的差異與法律風險，整理在文件站的[加密貨幣的隱私光譜](docs:tools/crypto-privacy-spectrum/)與[匿名支付研究專題](/join/payments-research/)。
+Monero 研究實驗室的討論寫明，即使是即將採用的新位址格式，量子攻擊者只要知道一個錢包位址，仍能還原該錢包大部分的收款與金額[^29]。公開張貼捐款位址的組織要特別留意這點，下一代位址格式正在挑選能防範的後量子加密。隱私幣、混幣器與其他匿名支付方式的差異與法律風險，整理在文件站的[加密貨幣的隱私光譜](docs:tools/crypto-privacy-spectrum/)與[匿名支付研究專題](/join/payments-research/)。
 
 ## 你可以怎麼做
 
@@ -75,22 +88,22 @@ Monero 研究實驗室的討論寫明，即使是即將採用的新位址格式�
 
 | 用在哪裡 | 目前常見的演算法 | 換成 | 期限與依據 |
 |---|---|---|---|
-| 網站憑證鏈裡的憑證機構（中繼與根憑證） | ECDSA P-256 | 請憑證機構或託管業者換發，改由不使用 P-256 的憑證機構簽發，Chrome 建議選符合 CNSA 1.0 的（P-384 或 RSA 3072 以上） | 2027 年 3 月 15 日前，之後 Chrome 與 Edge 會顯示整頁警告[^12][^13] |
-| 網站自己的憑證金鑰 | ECDSA P-256 | ECDSA P-384 或 RSA 3072，後量子的 Merkle Tree Certificates（MTC）預計 2027 年初開始提供 | Chrome 與 Edge 建議，沒有期限[^12][^13]。Let's Encrypt 也建議申請時預設 P-384 或 RSA 3072[^25] |
-| 網站連線（TLS）的金鑰交換 | X25519、P-256 | 混合的 X25519MLKEM768 | 現在就能升級，OpenSSL 3.5 起預設提供[^26] |
-| SSH 連線的金鑰交換 | curve25519-sha256、ecdh-sha2-nistp256 | 混合的 mlkem768x25519-sha256 | OpenSSH 10.0 起預設，兩端都要支援[^27] |
-| SSH 的主機與登入金鑰 | ssh-ed25519、ecdsa-sha2-nistp256 | 混合簽章 ssh-mldsa44-ed25519 | OpenSSH 10.5 起可用，兩端都要升級[^27]。NSA 的盤點清單要求標出 EdDSA 與 P-384、P-521 以外的曲線（依 Valsorda 引述）[^7] |
+| 網站憑證鏈裡的憑證機構（中繼與根憑證） | ECDSA P-256 | 請憑證機構或託管業者換發，改由不使用 P-256 的憑證機構簽發，Chrome 建議選符合 CNSA 1.0 的憑證機構 | 2027 年 3 月 15 日前，之後 Chrome 與 Edge 會顯示整頁警告[^15][^16] |
+| 網站自己的憑證金鑰 | ECDSA P-256 | ECDSA P-384 或 RSA 3072，後量子的 Merkle Tree Certificates（MTC）預計 2027 年初開始提供 | Chrome 與 Edge 建議，沒有期限[^15][^16]。Let's Encrypt 也建議申請時預設 P-384 或 RSA 3072[^9] |
+| 網站連線（TLS）的金鑰交換 | X25519、P-256 | 混合的 X25519MLKEM768 | 現在就能升級，OpenSSL 3.5 起預設提供[^30] |
+| SSH 連線的金鑰交換 | curve25519-sha256、ecdh-sha2-nistp256 | 混合的 mlkem768x25519-sha256 | OpenSSH 10.0 起預設，兩端都要支援[^31] |
+| SSH 的主機與登入金鑰 | ssh-ed25519、ecdsa-sha2-nistp256 | 混合簽章 ssh-mldsa44-ed25519 | OpenSSH 10.5 起可用，兩端都要升級[^31]。NSA 的盤點清單要求標出 EdDSA 與 P-384、P-521 以外的曲線（依 Valsorda 引述）[^7] |
 | 內部自建的憑證系統（VPN、內網、裝置） | ECDSA P-256、RSA 2048 | ML-DSA，暫時做不到時根憑證用 RSA 3072 或 P-384 | NSA 的建議（依 Valsorda 引述）[^7] |
-| VPN | WireGuard 與 IPsec 的橢圓曲線金鑰交換 | WireGuard 加上以後量子演算法產生的預先共享金鑰，IPsec 加上 ML-KEM | 防範現在收集、未來解密，做法見[後量子密碼概觀](/articles/post-quantum/) |
-| 檔案與郵件加密 | age 的 X25519 金鑰、PGP 的 RSA 或 Curve25519 金鑰 | age 1.4.0 的後量子金鑰，PGP 的後量子支援各軟體還不一致 | 需要長期保密的先換[^19] |
-| 軟體與韌體簽章 | RSA、ECDSA、EdDSA | ML-DSA 或 SLH-DSA | NIST 的時程，所有會被量子電腦破解的公鑰演算法 2030 年後不建議使用，2035 年後禁止使用[^28] |
-| 對稱加密與雜湊 | AES、SHA-256 | 不必更換 | NIST 評估 AES-128 以上仍符合後量子的安全等級，SHA-1 在 2030 年後禁用[^28] |
+| VPN | WireGuard 與 IPsec 的橢圓曲線金鑰交換 | WireGuard 加上以後量子演算法產生的預先共享金鑰，IPsec 加上 ML-KEM | 防範現在收集、未來解密，各家的做法見[Tor、Tails 與 VPN 的應對](#tor-vpn) |
+| 檔案與郵件加密 | age 的 X25519 金鑰、PGP 的 RSA 或 Curve25519 金鑰 | age 1.4.0 的後量子金鑰，PGP 的後量子支援各軟體還不一致 | 需要長期保密的先換[^22] |
+| 軟體與韌體簽章 | RSA、ECDSA、EdDSA | ML-DSA 或 SLH-DSA | NIST 的時程，所有會被量子電腦破解的公鑰演算法 2030 年後不建議使用，2035 年後禁止使用[^32] |
+| 對稱加密與雜湊 | AES、SHA-256 | 不必更換 | NIST 評估 AES-128 與 SHA-256 以上仍符合後量子的安全等級，SHA-1 在 2030 年後禁用[^32] |
 
 網站的憑證鏈可以用 `openssl s_client -showcerts` 取出每一層，再用 `openssl x509 -noout -text` 檢查，憑證機構那幾層的 `ASN1 OID` 出現 `prime256v1` 就是 P-256。網站放在 Cloudflare 或其他託管服務後面時，憑證機構由業者選擇，請直接詢問業者的換發計畫。
 
-金鑰交換多半升級軟體即可。伺服器的 OpenSSL 升到 3.5 以上之後，nginx 不必改設定就會提供 X25519MLKEM768，自行指定 `ssl_ecdh_curve` 的清單反而會把它拿掉[^29]。SSH 用 `ssh -v` 看輸出的 `kex: algorithm`，其餘檢查方法見[後量子密碼概觀](/articles/post-quantum/)。
+金鑰交換多半升級軟體即可。伺服器的 OpenSSL 升到 3.5 以上之後，nginx 不必改設定就會提供 X25519MLKEM768，自行指定 `ssl_ecdh_curve` 的清單反而會把它拿掉[^33]。SSH 用 `ssh -v` 看輸出的 `kex: algorithm`，其餘檢查方法見[後量子密碼概觀](/articles/post-quantum/)。
 
-表裡 NIST 的 2035 年是 10 月定案的時程，NIST 在 12 月的聲明寫明很快會發布更積極的修訂版[^9]，期限可能再提前。
+表裡 NIST 的 2035 年是 10 月定案的時程，NIST 在 12 月的聲明寫明很快會發布更積極的修訂版[^12]，期限可能再提前。
 
 ## 社群服務的檢查
 
@@ -115,24 +128,28 @@ Vessel 的隧道除了 X25519，每台裝置另有一把預先共享金鑰。金
 [^6]: [UK cyber agency confirms new encryption threat, separate from Anthropic research](https://therecord.media/uk-cryptography-cyber-encryption) - The Record
 [^7]: [What to Make of the NSA Advisory](https://words.filippo.io/nsa-advisory/) - Filippo Valsorda
 [^8]: [The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't](https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams) - Bitsight
-[^9]: [NIST Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) - NIST
-[^10]: [NSA is weighing restrictions on AI-powered cryptography work: Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html) - CNBC（轉載路透社）
-[^11]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - Cloudflare
-[^12]: [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) - Google
-[^13]: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/) - Microsoft Edge Blog
-[^14]: [資通安全網路月報（115年7月）](https://moda.gov.tw/ACS/press/report/20430) - 數位發展部資通安全署
-[^15]: [資安署：拚年底發布政府後量子密碼遷移策略　助盤點評估](https://www.cna.com.tw/news/afe/202612040272.aspx) - 中央社
-[^16]: [金管會發布「金融業後量子密碼遷移參考指引」 引導金融機構強化量子風險整備](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0%2C2&mcustomize=news_view.jsp&dataserno=202606180001&dtable=News) - 金融監督管理委員會
-[^17]: [An efficient key recovery attack on SIDH](https://eprint.iacr.org/2022/975) - Wouter Castryck、Thomas Decru
-[^18]: [Signal Protocol and Post-Quantum Ratchets](https://signal.org/blog/spqr/) - Signal
-[^19]: [age v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0) - age
-[^20]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) - Tailscale
-[^21]: [A security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning) - Ethereum Foundation
-[^22]: [BIP-360: Pay-to-Merkle-Root (P2MR)](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) - Bitcoin BIPs
-[^23]: [ZIP 2005: Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005) - Zcash
-[^24]: [Post-quantum encryption（monero-project/research-lab#151）](https://github.com/monero-project/research-lab/issues/151) - Monero Research Lab
-[^25]: [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms) - Let's Encrypt
-[^26]: [OpenSSL 3.5 Series Release Notes](https://openssl-library.org/news/openssl-3.5-notes/) - OpenSSL
-[^27]: [OpenSSH Release Notes](https://www.openssh.org/releasenotes.html) - OpenSSH
-[^28]: [IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final) - NIST
-[^29]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx) - NGINX
+[^9]: [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms) - Let's Encrypt
+[^10]: [On the emergency deprecation of 256-bit elliptic curve cryptography](https://lists.torproject.org/mailman3/hyperkitty/list/tor-relays@lists.torproject.org/thread/SXHMBMGZ5EYKBY5WAEUMDM4MDP2DU27H/) - tor-relays 郵件論壇
+[^11]: [Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth](https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html) - Jason A. Donenfeld
+[^12]: [NIST Statement on Implications of Recent Research on Cryptographic Security](https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security) - NIST
+[^13]: [NSA is weighing restrictions on AI-powered cryptography work: Reuters](https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html) - CNBC（轉載路透社）
+[^14]: [Cloudflare will be fully post-quantum in 2027](https://blog.cloudflare.com/project-quantum-leap/) - Cloudflare
+[^15]: [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) - Google
+[^16]: [Post-quantum certificate changes coming to Microsoft Edge](https://blogs.windows.com/msedgedev/2026/12/04/post-quantum-certificate-changes-coming-to-microsoft-edge/) - Microsoft Edge Blog
+[^17]: [資通安全網路月報（115年7月）](https://moda.gov.tw/ACS/press/report/20430) - 數位發展部資通安全署
+[^18]: [資安署：拚年底發布政府後量子密碼遷移策略　助盤點評估](https://www.cna.com.tw/news/afe/202612040272.aspx) - 中央社
+[^19]: [金管會發布「金融業後量子密碼遷移參考指引」 引導金融機構強化量子風險整備](https://www.fsc.gov.tw/ch/home.jsp?id=96&parentpath=0%2C2&mcustomize=news_view.jsp&dataserno=202606180001&dtable=News) - 金融監督管理委員會
+[^20]: [An efficient key recovery attack on SIDH](https://eprint.iacr.org/2022/975) - Wouter Castryck、Thomas Decru
+[^21]: [Signal Protocol and Post-Quantum Ratchets](https://signal.org/blog/spqr/) - Signal
+[^22]: [age v1.4.0](https://github.com/FiloSottile/age/releases/tag/v1.4.0) - age
+[^23]: [Post-quantum key exchange in Tailscale v1.106](https://tailscale.com/blog/pqc-key-exchange) - Tailscale
+[^24]: [The new post-quantum guidance](https://mullvad.net/en/blog/the-new-post-quantum-guidance) - Mullvad VPN
+[^25]: [Migrating to Post-Quantum Cryptography: OpenVPN's Plan](https://blog.openvpn.net/ai-threat-to-encryption-post-quantum) - OpenVPN
+[^26]: [A security warning about the BN254 curve](https://blog.ethereum.org/2026/12/06/bn254-security-warning) - Ethereum Foundation
+[^27]: [BIP-360: Pay-to-Merkle-Root (P2MR)](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) - Bitcoin BIPs
+[^28]: [ZIP 2005: Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005) - Zcash
+[^29]: [Post-quantum encryption（monero-project/research-lab#151）](https://github.com/monero-project/research-lab/issues/151) - Monero Research Lab
+[^30]: [OpenSSL 3.5 Series Release Notes](https://openssl-library.org/news/openssl-3.5-notes/) - OpenSSL
+[^31]: [OpenSSH Release Notes](https://www.openssh.org/releasenotes.html) - OpenSSH
+[^32]: [IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final) - NIST
+[^33]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx) - NGINX
