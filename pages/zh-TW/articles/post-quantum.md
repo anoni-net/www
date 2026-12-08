@@ -71,7 +71,7 @@ ML-KEM 與 ML-DSA 都建立在結構化格（module lattice）的數學問題上
 
 CIRG 的建議有四點：繼續轉換到後量子密碼，採用 NIST 標準時選擇應用能負擔的最高安全等級，鼓勵組合不同數學基礎的混合方案，以及把系統設計成能快速替換個別演算法。Cloudflare 的評估也是這項研究純屬理論，不影響已部署密碼系統的安全[^31]。
 
-2026-12-02，NSA 要求國家安全系統的擁有者、營運者與供應商立即加速轉換到後量子密碼，理由是前沿 AI 公司私下揭露了影響部分在用密碼的發現，加上原本對量子電腦的疑慮[^32]。聲明裡沒有點名受影響的演算法，NSA、CISA 與白宮國家網路總監辦公室（ONCD）的聯合聲明則寫明這些進展「並非立即且廣泛的威脅」[^33]。NSA 聲明中的發現是否就是 Anthropic 的論文，截至 2026-12-04 沒有官方說明。
+2026-12-02，NSA 要求國家安全系統的擁有者、營運者與供應商立即加速轉換到後量子密碼，理由是前沿 AI 公司私下揭露了影響部分在用密碼的發現，加上原本對量子電腦的疑慮[^32]。聲明裡沒有點名受影響的演算法，NSA、CISA 與白宮國家網路總監辦公室（ONCD）的聯合聲明則寫明這些進展「並非立即且廣泛的威脅」[^33]。2026-12-05，Anthropic 與 OpenAI 的聯合聲明寫明，NSA 提到的發現是研究人員測試未發布的模型時另外找到的弱點，與上述格密碼論文無關，也不影響後量子標準[^44]。
 
 密碼學家 Filippo Valsorda 依 NSA 附帶的盤點清單（要求標出 P-384、P-521 以外的橢圓曲線）推論，256 位元的橢圓曲線（P-256 與 X25519、Ed25519）很可能已被傳統攻擊破解，或比原先認為的弱，建議盡快停用 256 位元橢圓曲線的金鑰交換[^34]。Bitsight 對同一份清單的讀法不同，認為它只是盤點的項目，不代表其中的曲線已被破解[^41]。NSA 沒有證實任何一種解讀。如果 Valsorda 的推論成立，受影響最大的是 Tor、WireGuard 這類以 Curve25519 為核心的協定，混合金鑰交換裡的 ML-KEM 與 WireGuard 的預先共享金鑰在這種情況下仍能保護機密性。
 
@@ -123,8 +123,8 @@ TLS 層的保護只涵蓋兩端都支援的那一段連線。依 Tor 規格，�
 
 WireGuard 的金鑰交換用 X25519，協定另外留了一個選用的預先共享金鑰（preshared key，PSK）。兩端事先共有的 32 bytes 秘密會混進握手，只要這把 PSK 沒有經過傳統密碼保護的通道傳遞，量子電腦解開 X25519 也還原不了流量。Mullvad 與 Rosenpass 都用後量子金鑰封裝來產生這把 PSK，Tailscale 則在握手裡另外加入 ML-KEM：
 
-- Mullvad 用 ML-KEM 與 Classic McEliece 協商 PSK，2025 年起桌面版預設開啟[^38]。
-- Rosenpass 是搭配 WireGuard 使用的開源後量子金鑰交換協定，同樣使用 Classic McEliece 與 Kyber，可以用在所有支援 PSK 的軟體[^39]。
+- Mullvad 的 app 原本用 ML-KEM 與 Classic McEliece 協商 PSK，2025 年起桌面版預設開啟[^38]。2026-12-07 的說明寫明目前組合 ML-KEM-1024 與 HQC-256，所有平台都預設開啟[^45]。
+- Rosenpass 是搭配 WireGuard 使用的開源後量子金鑰交換協定，使用 Classic McEliece 與 Kyber，可以用在所有支援 PSK 的軟體[^39]。
 - Tailscale 在 2026-12 的 1.106 版，於兩台裝置之間建立隧道時加入 ML-KEM-768 的混合步驟，兩端都是 1.106 以上才會啟用，其中一端是舊版就退回原本的握手[^40]。
 
 自架 WireGuard 時，可以手動為每個 peer 設定 PSK，同時確認產生與傳遞 PSK 的每一段連線都有後量子保護。
@@ -222,3 +222,5 @@ Signal 與主流瀏覽器的轉換隨軟體更新自動完成，一般使用者�
 [^41]: [The Post-Quantum Push: What the NSA Advisory Means, and What It Doesn't](https://www.bitsight.com/blog/what-the-nsa-post-quantum-pqc-advisory-means-for-security-teams) - Bitsight
 [^42]: [Creating and extending circuits](https://spec.torproject.org/tor-spec/create-created-cells.html) - Tor Specifications
 [^43]: [Keeping HTTPS connections safe in Chrome](https://blog.google/security/keeping-https-connections-safe-in-chrome/) - Google
+[^44]: [Joint statement from Anthropic and OpenAI on recent advances in cryptography](https://www.anthropic.com/news/joint-statement-cryptography) - Anthropic
+[^45]: [The new post-quantum guidance](https://mullvad.net/en/blog/the-new-post-quantum-guidance) - Mullvad
