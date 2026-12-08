@@ -68,6 +68,7 @@ Every Tor relay or bridge gives people under censorship one more way into the To
   <li><a class="row" href="/join/setup-signal-proxy/"><span class="ic cat-relay">ICON:chat-processing-outline</span><span class="b"><span class="t">Signal Proxy Setup Guide</span><span class="d">Running Signal's own Docker package as a relay host so people in censored regions can reach Signal again.</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/setup-onion-service/"><span class="ic cat-relay">ICON:web-box</span><span class="b"><span class="t">Onion Service Setup Guide</span><span class="d">Setting up a v3 onion service the way Tor documents it, wiring it to nginx and subdomains, and running it after launch.</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/pin-ipfs-mirror/"><span class="ic cat-dev">ICON:server-network-outline</span><span class="b"><span class="t">Pinning the Docs Site's IPFS Mirror</span><span class="d">An always-on IPFS node and a scheduled script that keep one more copy of the docs site's IPFS mirror.</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/self-hosted-vpn/"><span class="ic cat-secure">ICON:lock-outline</span><span class="b"><span class="t">Self-hosting a VPN</span><span class="d">WireGuard, Algo VPN and Outline, and what to weigh before moving trust from a VPN provider to yourself.</span></span><span class="go">ICON:arrow-right</span></a></li>
 </ul>
 
 ## Other ways to take part

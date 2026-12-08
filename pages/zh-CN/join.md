@@ -64,6 +64,7 @@ lead: 随时都可以参与，不需要先具备技术背景。
   <li><a class="row" href="/join/setup-signal-proxy/"><span class="ic cat-relay">ICON:chat-processing-outline</span><span class="b"><span class="t">Signal Proxy 架设指南</span><span class="d">用 Signal 官方的 Docker 套件架一台转接服务器，让被封锁地区的人连回 Signal。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/setup-onion-service/"><span class="ic cat-relay">ICON:web-box</span><span class="b"><span class="t">.onion 服务架设指南</span><span class="d">用 Tor 官方的方式架设 v3 onion 服务，接上 nginx 与子域名，以及上线之后的运维。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/pin-ipfs-mirror/"><span class="ic cat-dev">ICON:server-network-outline</span><span class="b"><span class="t">文档站 IPFS 镜像的 pin 节点</span><span class="d">用常驻的 IPFS 节点加定时脚本，替文档站的 IPFS 镜像多保存一份副本。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/self-hosted-vpn/"><span class="ic cat-secure">ICON:lock-outline</span><span class="b"><span class="t">自架 VPN 的取舍</span><span class="d">WireGuard、Algo VPN、Outline 三种常见工具，以及把信任从 VPN 业者移到自己手上之前要想清楚的事。</span></span><span class="go">ICON:arrow-right</span></a></li>
 </ul>
 
 ## 其他参与方式
