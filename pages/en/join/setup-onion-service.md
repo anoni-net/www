@@ -7,7 +7,7 @@ An onion service lets people reach your server over Tor without the server's IP 
 
 !!! info "Differences from Relays and Bridges"
 
-    Running a [Tor relay](/join/setup-tor-relay/), a [WebTunnel bridge](/join/setup-tor-webtunnel/), or [Snowflake](docs:tools/tor-snowflake/) **contributes bandwidth to the Tor network** by carrying other people's traffic.
+    Running a [Tor relay](/join/setup-tor-relay/), a [WebTunnel bridge](/join/setup-tor-webtunnel/), or [Snowflake](/join/tor-snowflake/) **contributes bandwidth to the Tor network** by carrying other people's traffic.
 
     An onion service **uses Tor to host your own site**. It serves only your content, carries nobody else's traffic, and adds nothing to the network's capacity. The risks, the legal position, and the operational burden all differ between the two.
 

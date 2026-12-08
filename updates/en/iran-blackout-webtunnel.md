@@ -116,7 +116,7 @@ Community discussion happens on [Matrix](/contact/) (home server `im.anoni.net`)
 - [Tor WebTunnel Bridge Setup Guide](/join/setup-tor-webtunnel/)
 - [Snowflake (Tor Project)](https://snowflake.torproject.org/)
 - [Set up a Tor relay (Tor Project)](https://community.torproject.org/relay/)
-- [Why internet freedom matters](docs:basics/internet-freedom/)
+- [Why internet freedom matters](/about/internet-freedom/)
 - [Tor relay observation in Taiwan](/projects/pulse/)
 
 [^1]: [Cloudflare Radar — Iran](https://radar.cloudflare.com/ir) - Cloudflare Radar

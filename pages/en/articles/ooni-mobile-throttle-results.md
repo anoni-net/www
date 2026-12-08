@@ -4,7 +4,7 @@ description: An analysis of OONI's public data from the 30-minute mobile throttl
 date: 2026-08-15
 ---
 
-Taiwan has long gone without large-scale throttling or shutdowns, which leaves anyone trying to understand network anomalies there without a local sample to compare against. In the public database of [OONI](docs:tools/what-is-ooni/) (Open Observatory of Network Interference), Taiwan's record has consistently shown a network working normally.
+Taiwan has long gone without large-scale throttling or shutdowns, which leaves anyone trying to understand network anomalies there without a local sample to compare against. In the public database of [OONI](/projects/asn-coverage/what-is-ooni/) (Open Observatory of Network Interference), Taiwan's record has consistently shown a network working normally.
 
 In the 30 days before 13 August, the three mobile carriers in Taiwan recorded 564 successful connection speed tests (the test is named `ndt`), with a median download of `12,425` kbit/s. Only 4 measurements fell below `2,000` kbit/s, and two of those were failures (`1,000` kbit/s is roughly 1 Mbps).
 

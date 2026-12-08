@@ -102,5 +102,5 @@ Where to start, depending on what you want to work on:
 
 - [Development Environment Setup](/join/dev-setup/): the environment needed to run the community's analysis tools
 - [Tor Relay Watch](/projects/pulse/): the community's other observation project, collecting hourly data on Tor relays in Taiwan and nearby regions
-- [What Is OONI?](docs:tools/what-is-ooni/): how OONI works, and what it is and is not suited for
-- [Why networked freedom matters](docs:basics/internet-freedom/): background on internet censorship and internet freedom
+- [What Is OONI?](/projects/asn-coverage/what-is-ooni/): how OONI works, and what it is and is not suited for
+- [Networked freedom in the Asia-Pacific](/about/internet-freedom/): background on internet censorship and internet freedom

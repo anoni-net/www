@@ -152,7 +152,7 @@ OONI 的公开数据目前没有被大量恶意污染，看到的异常多半来
 - [OONI Run v2 使用样态普查，336 条检测链接的检测量分布](/articles/ooni-run-v2-usage-patterns/)
 - [OONI 观测覆盖率](/projects/asn-coverage/)
 - [OONI 的封锁判定方式](/projects/asn-coverage/ooni-blocking-determination/)
-- [什么是 OONI](docs:tools/what-is-ooni/)
+- [什么是 OONI](/projects/asn-coverage/what-is-ooni/)
 - [ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)
 
 [^1]: [From Heuristics to Anonymous Credentials: Assessing OONI's Approach to Bad Measurements, OONI 2026-07-06](https://ooni.org/post/2026-faulty-measurements/)

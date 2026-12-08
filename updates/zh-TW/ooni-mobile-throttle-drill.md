@@ -32,7 +32,7 @@ kind: event
 
 ### 事前準備
 
-安裝 [OONI Probe](https://ooni.org/install/)，App Store、Google Play 與 F-Droid 都可下載，開源免費（工具介紹見[什麼是 OONI](docs:tools/what-is-ooni/)）。首次啟動有一段設定流程，當天才安裝會來不及。裝好後先執行一次，確認能正常完成。
+安裝 [OONI Probe](https://ooni.org/install/)，App Store、Google Play 與 F-Droid 都可下載，開源免費（工具介紹見[什麼是 OONI](/projects/asn-coverage/what-is-ooni/)）。首次啟動有一段設定流程，當天才安裝會來不及。裝好後先執行一次，確認能正常完成。
 
 接著設一個 `14:35` 的鬧鐘，降速中的量測最重要，行有餘力再加上 `14:15` 與 `15:10`。下午開會時很容易忘記，鬧鐘比記憶可靠。錯過的話補做 `15:10` 那一次即可，只有一筆一樣能送出。
 

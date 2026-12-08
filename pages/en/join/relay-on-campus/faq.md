@@ -30,7 +30,7 @@ The regional notes come from the first campus relay in Taiwan and from Taiwanese
 
     Yes. The Tor network needs every type of relay to stay healthy. By default, a relay acts as a guard (entry) or middle relay and only forwards encrypted traffic between Tor nodes. Guard and middle relays are the lowest-maintenance form, and they draw no complaints about exit traffic.
 
-    You can also run a bridge or a [Tor Snowflake](docs:tools/tor-snowflake/) proxy alongside it, to help users in censored regions reach Tor.
+    You can also run a bridge or a [Tor Snowflake](/join/tor-snowflake/) proxy alongside it, to help users in censored regions reach Tor.
 
     **Regional note**
 

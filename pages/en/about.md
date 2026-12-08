@@ -53,6 +53,13 @@ We also publish measurement write-ups built from public data, so that others can
 - **Translated regional reports**: full Traditional Chinese translations of two reports so far, the 2025 InterSecLab report on the Geedge Networks / MESA Lab leak and the MADLink report on the Taiwanese link in the Geedge supply chain, both in the zh-TW edition. We add translations case by case, when a regional report fills a gap in Chinese-language coverage. InterSecLab's originals and our translations are both linked from the English [Translated Reports and Guidance](/library/) index.
 - **Community updates and blog posts**: [Updates](/updates/) on community work and conference participation (RightsCon, COSCUP, ETHTaipei), and translated upstream announcements from the Tor Project, OONI and Tails on the [docs site's blog](docs:blog/).
 
+## Where the community stands
+
+<ul class="rows">
+  <li><a class="row" href="/about/internet-freedom/"><span class="ic cat-community">ICON:web</span><span class="b"><span class="t">Networked freedom in the Asia-Pacific</span><span class="d">How anoni.net frames networked freedom in three layers, and censorship and surveillance across East and Southeast Asia.</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/about/anonymity-network/"><span class="ic cat-community">ICON:chat-question</span><span class="b"><span class="t">Anonymity networks</span><span class="d">How anonymity, privacy and circumvention relate, who needs anonymity networks, and the four layers of tools.</span></span><span class="go">ICON:arrow-right</span></a></li>
+</ul>
+
 ## Governance
 
 The community works by consensus with little formal structure. The full rules are in the [Governance Charter](/about/governance/), which is still a draft under community review and serves as the working reference until it is ratified.

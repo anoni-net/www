@@ -1,15 +1,16 @@
 ---
 title: Tails vs Whonix vs Qubes
 description: Tails for short tasks on a machine you don't trust, Whonix for a long-running Tor workflow, Qubes with Whonix for strict separation of activities.
+date: 2026-05-01
 ---
 
 For most anonymous browsing, the [Tor Browser](docs:tools/tor-browser-advanced/) on your everyday computer is enough. Some work pulls the whole machine into the threat model: reviewing untrusted files, keeping a long-running workflow walled off from your daily identity, or doing sensitive tasks on hardware you do not control. At that point you isolate the operating system, not just the browser.
 
 Three systems come up together for this: [Tails](https://tails.net/), [Whonix](https://www.whonix.org/), and [Qubes OS](https://www.qubes-os.org/). They are easy to read as a ranked ladder, with Qubes "best" and Tails "entry level." They are not a ladder. They solve different problems and answer to different threats, and the right one depends on what you are protecting and how much you can invest, which is the work of [threat modeling](docs:basics/threat-model/).
 
-This page is the neutral side-by-side. It does not re-document install steps; the projects' own docs do that better and keep it current. The depth links at the end route you there.
+This article is a neutral side-by-side comparison. It does not repeat the install steps, which the projects' own documentation covers and keeps current; the links at the end point there.
 
-## Three philosophies, not three tiers
+## Three design philosophies
 
 Each system is built around a different core idea.
 
@@ -19,15 +20,15 @@ Each system is built around a different core idea.
 
 The shorthand: Tails forgets, Whonix routes, Qubes separates. Tails and Whonix are organized around Tor traffic. Qubes is organized around keeping unrelated activities from contaminating each other, and adds Tor by layering Whonix on top.
 
-<figure markdown="span">
-    <img class="diagram-tall" src="https://assets.anoni.net/diagrams/isolation-models-v4.en.svg"
+<figure>
+    <img class="shot-narrow" src="https://assets.anoni.net/diagrams/isolation-models-v4.en.svg"
         alt="The structure of three systems side by side. Tails is a whole-machine reset booted from USB: one session holds everything, it disappears at shutdown, and all traffic is forced through Tor. Whonix runs two virtual machines inside your usual operating system: the Workstation is where you work and its traffic can only leave through the Gateway, which forces it through Tor, while the host system carries on as normal. Qubes uses the Xen hypervisor to split one computer into separate qubes, one each for work, personal, and finance, with a Whonix qube installed separately if Tor is needed.">
     <figcaption>The three systems draw the boundary at different layers</figcaption>
 </figure>
 
 What the three really differ in is which layer the boundary sits at. Tails puts it between one session and all your other time, Whonix between two virtual machines, and Qubes at the hardware layer.
 
-## Which one fits which threat
+## Matching the system to the threat
 
 | If your situation is... | The fit is | Why |
 |---|---|---|
@@ -37,7 +38,7 @@ What the three really differ in is which layer the boundary sits at. Tails puts 
 
 These map onto the roles in your [threat model](docs:basics/threat-model/). A journalist meeting a source on the road leans Tails; an IT practitioner or researcher running a continuous sensitive workflow leans Whonix or Qubes. A user who only needs anonymous browsing needs none of the three: the [Tor Browser](docs:tools/tor-browser-advanced/) covers that.
 
-## The trade-offs that actually decide it
+## Hardware and learning curve
 
 The choice usually comes down to hardware and learning curve, not security philosophy.
 
@@ -47,13 +48,13 @@ The choice usually comes down to hardware and learning curve, not security philo
 
 A reasonable progression for people without Qubes-ready hardware is to start with Tails for one-off tasks or Whonix for an ongoing workflow, then move to Qubes once the hardware and the time to learn it are both available.
 
-## A note on Apple Silicon
+## Apple Silicon
 
 If your only machine is an Apple Silicon Mac, the practical options narrow sharply. Tails and Qubes both require x86-64 and do not run on ARM.[^5][^6] Whonix has no ready-to-download prebuilt ARM image; running it on Apple Silicon means building from source, which the project flags as developer-oriented and not recommended for security-sensitive use. Most people who need serious whole-machine isolation keep a separate x86-64 PC for it (a used business-class laptop is a common choice; confirm any model against the Qubes HCL first).
 
-## Where to go from here
+## Related reading
 
-This page is the comparison. For what each system *is* and how to install it, the projects' own documentation is the authority, and we don't try to duplicate it.
+For what each system *is* and how to install it, the projects' own documentation is the authority, and we don't try to duplicate it.
 
 - [Maintaining multiple online identities](docs:basics/multiple-identities/) for the account-level version of the same idea: which accounts belong to which layer, and what they must never share. Qubes takes that principle down to the operating system.
 - [Privacy Guides: Desktop/PC](https://www.privacyguides.org/en/desktop/) for the broader, regularly maintained recommendation set across operating systems.

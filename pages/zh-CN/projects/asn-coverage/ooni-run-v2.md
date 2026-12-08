@@ -1,64 +1,60 @@
 ---
 title: OONI Run v2 操作说明
-description: 如何建立动态的 OONI Probe 检测名单，协助观察特定网站是否被审查或封锁。
+description: 建立可以动态更新的 OONI Probe 检测名单，分享给协助者，观察特定网站是否被审查或封锁。
 ---
 
-![OONI RUN v2 Header](https://assets.anoni.net/docs/ooni-run-v2-header.png){.brand-frame}
+![OONI RUN v2 Header](https://assets.anoni.net/docs/ooni-run-v2-header.png){ .shot }
 
-你想追踪一批网站是否被特定地区封锁，但又无法亲自到当地测试。OONI Run v2 的解法是：建立一个移动装置链接、把要测的网站列进去、分享给当地协助者，协助者用 [OONI Probe](https://ooni.org/install/mobile) 开启链接就能执行测试，结果即时上传到 [OONI](/projects/asn-coverage/what-is-ooni/) 的公开数据库。
+想追踪一批网站是否在特定地区被封锁，又无法亲自到当地测试时，可以用 OONI Run v2 建立一个移动设备链接，把要测的网站列进去、分享给当地协助者。协助者用 [OONI Probe](https://ooni.org/install/mobile) 打开链接就能执行测试，结果即时上传到 [OONI](/projects/asn-coverage/what-is-ooni/) 的公开数据库。
 
-[OONI Run](https://run.ooni.org/) 是这个流程的入口。委内瑞拉、马来西亚、印度等地的社区长期[用它做审查测量活动](https://ooni.org/support/ooni-censorship-measurement-campaigns#examples-of-ooni-censorship-measurement-campaigns)，把当地的封锁事件即时观测下来。OONI 团队根据 2020 年[可用性研究](https://ooni.org/post/2020-06-09-ooni-run-usability-study-findings/)的社区回馈，于 [2024 年 10 月推出 v2](https://ooni.org/post/2024-launch-ooni-run-v2/)，链接变短、可动态更新、协助者已安装过就会自动同步新加的网站，不用重发。测量结果可以直接在 [OONI Explorer](https://explorer.ooni.org/zh-Hans) 用链接 ID 搜索。
+[OONI Run](https://run.ooni.org/) 是这个流程的入口。委内瑞拉、马来西亚、印度等地的社区长期[用它进行审查测量活动](https://ooni.org/support/ooni-censorship-measurement-campaigns#examples-of-ooni-censorship-measurement-campaigns)，即时记录当地的封锁事件。OONI 团队根据 2020 年[可用性研究](https://ooni.org/post/2020-06-09-ooni-run-usability-study-findings/)的社区反馈，在 [2024 年 10 月推出 v2](https://ooni.org/post/2024-launch-ooni-run-v2/)，链接变短、可以动态更新，协助者安装过之后会自动同步新加入的网站，不必重发链接。测量结果可以在 [OONI Explorer](https://explorer.ooni.org/zh-Hans) 用链接 ID 搜索。
 
-## OONI Run v2 适合谁
+## OONI Run v2 的适用对象
 
-OONI Run 适合需要追踪特定网站封锁状况的人：研究员针对个案做纵贯观察、记者要为其他国家的封锁事件取证、倡议者组织社区驱动的检测活动。透过 OONI Run，你可以**分享一个移动装置链接，让协助者用 OONI Probe 测试你选定的网站是否被审查**，测试结果会即时上传到 OONI 的公开数据库。
+OONI Run 适合需要追踪特定网站封锁状况的人，例如针对个案做纵向观察的研究员、为其他国家的封锁事件取证的记者，以及组织社区检测活动的倡议者。你可以**分享一个移动设备链接，让协助者用 OONI Probe 测试你选定的网站是否被审查**，测试结果即时上传到 OONI 的公开数据库。
 
-跟 v1 比，v2 的链接更短、更容易分享，也可以自定义链接要呈现给协助者的资讯。建立链接后，登录 OONI Run v2 平台就能编辑，把你想加进来的网站直接更新到既有链接，**不必另发一条新链接**。协助者只要在 OONI Probe 移动 App 内安装过你的链接，后续的更新会自动同步，链接内的网站也会持续被测试，覆盖量会随时间累积。所有测量结果即时公开在 OONI Explorer 上。
+跟 v1 比，v2 的链接更短、更容易分享，也可以自定义链接呈现给协助者的信息。建立链接后，登录 OONI Run v2 平台就能编辑，把想加入的网站直接更新到既有链接，**不必另发一条新链接**。协助者在 OONI Probe 移动 App 里安装过你的链接之后，后续的更新会自动同步，链接里的网站会持续被测试，覆盖量随时间累积。所有测量结果即时公开在 OONI Explorer 上。
 
-!!! tip "你是哪一种读者"
+!!! tip "两种读者的读法"
 
-    - **只想帮忙执行测试**：看下面「anoni.net 如何使用」，移动装置装好 [OONI Probe](https://ooni.org/install/mobile)、点一下链接就完成，不必往下读建立流程。
-    - **想自己建立一条观测名单**：先读「你应该知道的事」掌握风险前提，再照「操作说明」一步步建立、分享。
+    - **只想帮忙执行测试**：看下面的「anoni.net 的链接」，在移动设备装好 [OONI Probe](https://ooni.org/install/mobile)、点一下链接即可，不必读建立流程。
+    - **想自行建立一份观测名单**：先读「建立前的风险前提」，再照「建立与分享链接」一步步建立、分享。
 
-## 你应该知道的事
+## 建立前的风险前提
 
-建立或分享 OONI Run 链接之前，了解以下几点会更安心：
+建立或分享 OONI Run 链接之前，先了解以下几点：
 
-- **建立者的 email 会跟链接绑定**。OONI 用建立者的 email 作为协助者识别链接来源的依据，你的 email 会显示在链接卡片上，后端也会储存。
-- **测试结果完全公开**。所有测量会出现在 [OONI Explorer](https://explorer.ooni.org/)，含协助者所在的 ASN 与时间戳。OONI 不公开个人 IP，但 ASN 加时间已可推断协助者大致位置。
-- **不要随便把链接传给高审查地区的协助者**。运行 OONI Probe 在某些地区可能违法或引起 ISP 注意，当地是否能安全运行请先评估。
-- **VPN、Tor 同时开不会得到「当地的」测试结果**。OONI 测量的是测试装置实际走的网络，VPN 开着会测到 VPN 业者所在地的网络，不是协助者本地的封锁状况。
-- **链接到期后数据仍保留**。OONI Run 链接是分发机制，到期后协助者就无法再加入测试，但已收集的测量数据留在 OONI 公开数据库永久保存。
+- **建立者的 email 会跟链接绑定**。协助者根据建立者的 email 判断链接的来源，你的 email 会显示在链接卡片上，OONI 的后端也会储存。
+- **测试结果完全公开**。所有测量都会出现在 [OONI Explorer](https://explorer.ooni.org/)，包含协助者所在的 ASN 与时间戳。OONI 不公开个人 IP，但 ASN 加上时间已经可以推断协助者的大致位置。
+- **不要随意把链接传给高审查地区的协助者**。在某些地区执行 OONI Probe 可能违法或引起 ISP 注意，请先评估当地能否安全执行。
+- **开着 VPN 或 Tor 测不到当地的结果**。OONI 测量的是测试设备实际走的网络，VPN 开着时测到的是 VPN 服务商所在地的网络，反映不出协助者本地的封锁状况。
+- **链接到期后数据仍保留**。OONI Run 链接是分发的机制，到期后协助者无法再加入测试，已收集的测量数据仍永久保存在 OONI 的公开数据库。
 
-要更系统地评估这些风险，可参考 [威胁模型如何建立](docs:basics/threat-model/)。
+要更系统地评估这些风险，可以参考[威胁模型如何建立](docs:basics/threat-model/)。
 
-## anoni.net 如何使用
+## anoni.net 的链接
 
-社区维运的 OONI Run 链接 ID 是 `10328`，网址 [run.ooni.org/v2/10328](https://run.ooni.org/v2/10328)，清单目前有 10 个网址，涵盖官网、Etherpad、CryptPad、SearXNG、Send、Matrix、Cinny、电子报表单与静态资源站。协助者用 OONI Probe 安装这条链接后，每次执行测试都会把这几个自架服务的可达性回传到 OONI 公开数据库。对社区来说，这是长期确认「我们的服务在台湾不同电信商眼中还连得上」的低成本方式。
+社区维护的 OONI Run 链接 ID 是 `10328`，网址是 [run.ooni.org/v2/10328](https://run.ooni.org/v2/10328)，清单目前有 10 个网址，涵盖社区首页、Etherpad、CryptPad、SearXNG、Send、Matrix、Cinny、电子报表单与静态资源站。协助者用 OONI Probe 安装链接之后，每次执行测试都会把这些自建服务的可达性回传到 OONI 的公开数据库。社区用这个方式，以很低的成本长期确认自建服务在台湾各家电信运营商的网络上是否都能连线。
 
-安装过一次之后让它留在背景持续执行，效果比偶尔手动测一轮好得多。社区做过的[全站普查](/articles/ooni-run-v2-usage-patterns/)显示，336 条 Run v2 清单里有 112 条生涯检测量挂零，193 条不到 100 笔，真正产出数据的清单，共通点都是背后有一台持续运行的装置。
+安装之后让它留在后台持续执行，效果比偶尔手动测一轮好得多。社区做过的[全站普查](/articles/ooni-run-v2-usage-patterns/)显示，336 条 Run v2 清单里有 112 条累计检测量是零，193 条不到 100 笔，真正产出数据的清单，背后都有一台持续运行的设备。
 
-链接之外，[OONI 网站检测清单的维护](/join/ooni-test-list/) 整理了台湾脉络下值得长期观测的网站清单，配套的 [ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/) 把 OONI 全部结果按 ASN 切开，看不同电信商连到不同国际服务的状况。如果你想协助执行这条链接的测试，移动装置安装 OONI Probe 后点上面的网址即可。
+[OONI 网站检测清单的维护](/join/ooni-test-list/)整理了台湾脉络下值得长期观测的网站，[ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)把 OONI 的全部结果按 ASN 分开，比较不同电信运营商连到各个国际服务的状况。想协助执行这条链接的测试，在移动设备安装 OONI Probe 后点上面的网址即可。
 
-## 操作说明
+## 建立与分享链接
 
-### 建立和分享链接
+先到 [OONI Run 网站](https://run.ooni.org/)，照以下步骤建立和分享 OONI Run v2 链接。
 
-要开始使用 OONI Run v2，请访问 OONI Run 网站：<https://run.ooni.org/>
-
-你可以透过以下步骤来建立和分享 OONI Run v2 链接。
-
-![取得 Log in 链接](https://assets.anoni.net/docs/ooni-run-v2-1.png){.brand-frame}
+![OONI Run 的登录画面](https://assets.anoni.net/docs/ooni-run-v2-1.png){ .shot }
 
 * **步骤 1.** 点击「**Log In To Create OONI Run Link**」按钮。
-* **步骤 2.** 在电子邮件栏位中填入你的电子邮件地址。
+* **步骤 2.** 在电子邮件字段填入你的电子邮件地址。
 * **步骤 3.** 点击「**传送链接给我**」按钮。
 
 !!! info "关于电子邮件地址"
 
-    当你登录时，OONI 网站不会储存电子邮件地址，只有在你建立 OONI Run 链接时才会储存。OONI 网站储存你的电子邮件地址，这样当 OONI Probe 用户收到你发送的 OONI Run 链接时，可以根据你的电子邮件地址来信任该链接（这会显示在你建立的 OONI Run 链接中），有助于降低执行恶意链接的风险。
+    登录时 OONI 网站不会储存电子邮件地址，建立 OONI Run 链接时才会储存。储存的用意是让收到链接的 OONI Probe 用户可以根据你的电子邮件地址判断是否信任该链接（地址会显示在你建立的 OONI Run 链接里），降低执行恶意链接的风险。
 
-送出后请到信箱中找到 OONI 团队寄来的信件：
+送出后，到邮箱找 OONI 团队寄来的信：
 
 ``` txt
 寄件人：admin@ooni.org
@@ -72,121 +68,95 @@ Welcome to OONI
 The link can be used on multiple devices and will expire in 24 hours.
 ```
 
-* **步骤 4.** 点击发送到你电子邮件中的链接「**Please login here**」来登录 OONI Run v2 平台。登录 OONI Run 平台后，可以在「**Create OONI Run Link**」页面开始建立 OONI Run v2 链接。
+* **步骤 4.** 点击信里的「**Please login here**」链接，登录 OONI Run v2 平台。登录后，在「**Create OONI Run Link**」页面开始建立 OONI Run v2 链接。
 
-![取得 Log in 链接](https://assets.anoni.net/docs/ooni-run-v2-2.png){.brand-frame}
+![Create OONI Run Link 页面](https://assets.anoni.net/docs/ooni-run-v2-2.png){ .shot }
 
-你可以随意的透过挑选图标、颜色来自定义你的 OONI Run 链接。并完成页面中必要的数据栏位填写。
+你可以挑选图标与颜色来自定义链接的外观，并填写页面上的必要字段。
 
-<figure markdown="span">
-    <img class="brand-frame" src="https://assets.anoni.net/docs/ooni-run-v2-4.png" alt="填写标题、说明文字" style="width:80%">
-</figure>
+![填写标题、说明文字](https://assets.anoni.net/docs/ooni-run-v2-4.png){ .shot .shot-narrow }
 
-* **步骤 5.** 为你的 OONI Run 链接建立一个标题。你也可以选择性地为你的标题增加翻译。「标题」将会显示在测试者安装于其 OONI Probe 移动应用程序内的 OONI Run 链接卡片中。建议使用一个简短且能清晰传达测试类型的标题。在上述范例中，我们将标题设为「**匿名网络社区 anoni.net**」，因为我们希望在 OONI Run 链接中纳入社区所建立的服务网站进行测试。
-* **步骤 6.** 为你的 OONI Run 链接新增一个简短的描述。你也可以选择性地增加多语言的翻译。在上述范例中，我们已指定计划新增到 OONI Run 链接中的网站服务，并请求 OONI Probe 移动应用程序用户进行测试。我们建议具体标明测试的平台或新增其他有用的内容，以鼓励进行测试。
-* **步骤 7.** 为你的 OONI Run 链接新增一个「较长的」描述。透过这样的方式来详细说明测试内容，以及为什么这些测试很重要。你也可以选择性地增加翻译。
+* **步骤 5.** 为 OONI Run 链接取一个标题，也可以加上标题的翻译。标题会显示在测试者 OONI Probe 移动 App 里的链接卡片上，建议用简短、能清楚传达测试类型的标题。范例的标题是「**匿名网络社区 anoni.net**」，因为链接要测试社区搭建的服务网站。
+* **步骤 6.** 为链接加上简短的描述，也可以加上多语言的翻译。范例里写明了要加入链接的服务网站，并请 OONI Probe 移动 App 的用户协助测试。建议具体写出测试的平台或其他有用的信息，鼓励更多人测试。
+* **步骤 7.** 为链接加上较长的描述，详细说明测试内容，以及这些测试为什么重要。同样可以加上翻译。
 
-<figure markdown="span">
-    <img class="brand-frame" src="https://assets.anoni.net/docs/ooni-run-v2-5.png" alt="新增到期日期、检测网址" style="width:80%">
-</figure>
+![新增到期日期、检测网址](https://assets.anoni.net/docs/ooni-run-v2-5.png){ .shot .shot-narrow }
 
-* **步骤 8.** 为你的 OONI Run 链接新增一个到期日期（Expiration Date）。根据你希望 OONI Probe 用户执行你的 OONI Run 链接的时间长度来决定到期日期。
-* **步骤 9.** 点击「Add URL+」来开始将网址加入你的 OONI Run 链接。在开始增加网址之前，请确保每个网址输入正确。如果输入错误，OONI Probe 将无法测试预期的网站，这可能会导致测试结果不准确。
+* **步骤 8.** 设置链接的到期日期（Expiration Date），根据你希望 OONI Probe 用户执行这条链接的时间长度决定。
+* **步骤 9.** 点击「Add URL+」开始把网址加入链接。加入之前，确认每个网址都输入正确，输入错误的话 OONI Probe 会测不到预期的网站，测试结果也会不准确。
 
     ??? warning "网址格式"
 
         有几点需要注意：
 
-        * 网站是使用 **HTTP** 还是 **HTTPS**？如果是后者，请在 `http` 后加一个 `s`。
+        * 网站使用 **HTTP** 还是 **HTTPS**？如果是后者，在 `http` 后面加一个 `s`。
         * 域名是否包含 `www`？如果有，请一并加上。
-        * 如果网站是使用 HTTPS（例如：`https://www.hrw.org/`），你不需要指定网页（例如：`https://www.hrw.org/publications`），因为当网站使用 HTTPS 托管时，互联网服务提供商（ISP）通常无法只封锁特定网页。他们必须封锁整个网站的访问。
+        * 网站使用 HTTPS 时（例如 `https://www.hrw.org/`），不需要指定网页（例如 `https://www.hrw.org/publications`）。网站以 HTTPS 提供时，互联网服务提供商（ISP）通常无法只封锁特定网页，只能封锁整个网站。
 
-        为了确保每个网址输入正确，**请从浏览器中复制贴上**。
+        为了确保每个网址都正确，**请从浏览器复制粘贴**。
 
-        建议可以**在文字编辑器中建立一个网站清单**，将每个网址分别写在单独一行。不需要用逗号或其他方式分隔网址。全选复制所有内容后，在第一个网址栏位贴上，表格会自动处理协助分别、分开、依序贴到多个栏位中。
+        也可以**先在文本编辑器建立网站清单**，每个网址写一行，不需要用逗号或其他符号分隔。全选复制后粘贴到第一个网址字段，表单会自动把网址依序分到多个字段。
 
-* **步骤 10.** 点击「**Create link**」按钮，来建立你的 OONI Run 链接。将看到 OONI Run 链接页面，其中包括你新增的标题和描述、链接的到期日期，以及你新增的待测试网址清单。
+* **步骤 10.** 点击「**Create link**」按钮建立链接。接着会看到 OONI Run 链接页面，包含你填的标题和描述、链接的到期日期，以及要测试的网址清单。
 
-<figure markdown="span">
-    <img class="brand-frame" src="https://assets.anoni.net/docs/ooni-run-v2-6.png" alt="建立完成的 OONI Run 链接页面">
-</figure>
+![建立完成的 OONI Run 链接页面](https://assets.anoni.net/docs/ooni-run-v2-6.png){ .shot }
 
-* **步骤 11.** 如果你想编辑你的 OONI Run 链接，请点击右上角的「Edit」按钮。或者，点击链接到期日期旁的「**Update Now**」按钮。这两种操作都能让你编辑你的 OONI Run 链接中的数据。
-* **步骤 12.** 要**分享**你的 OONI Run 链接，在「**Share this link**」部分，点击你的 OONI Run 链接旁的「**<i data-icon="content-copy"></i> 复制图标**」。然后将复制的链接分享给你想要进行测试的 OONI Probe 用户。
+* **步骤 11.** 要编辑链接时，点击右上角的「Edit」按钮，或点击到期日期旁的「**Update Now**」按钮，两种方式都能编辑链接里的数据。
+* **步骤 12.** 要**分享**链接时，在「**Share this link**」区块点击链接旁的「**<i data-icon="content-copy"></i> 复制图标**」，再把复制的链接分享给要协助测试的 OONI Probe 用户。
 
-### 使用链接
+## 链接的使用
 
-![分享、安装页面](https://assets.anoni.net/docs/ooni-run-v2-7.png){.brand-frame}
+![分享、安装页面](https://assets.anoni.net/docs/ooni-run-v2-7.png){ .shot }
 
-在建立页面完成后取得的 <https://run.ooni.org/v2/10328> 链接，可以直接透过分享给协助者，透过链接可以带到一个简单的介绍页面，如果检测者没有安装 OONI Probe，页面的链接也会协助他们前往应用程序商店下载、安装。
+建立完成后取得的链接（例如 <https://run.ooni.org/v2/10328>）可以直接分享给协助者，打开后会看到一个简单的介绍页面。协助者还没安装 OONI Probe 的话，页面会引导他们到应用商店下载安装。
 
-对于有安装 OONI Probe 的协助者，则会开启 OONI Probe 应用程序，进入到询问是否加入此检测项目的徵询流程，按下「Install Link」确认安装。在安装前，请确认此检测名单的建立者是否正确无误。
+已经安装 OONI Probe 的协助者打开链接时，会进到 OONI Probe 询问是否加入这个检测项目的画面，按下「Install Link」确认安装。安装前，请先确认检测名单的建立者是否正确。
 
-<figure markdown="span">
-    <img class="brand-frame" src="https://assets.anoni.net/docs/ooni-run-v2-m1.png" alt="移动装置上的 Install Link 徵询画面" style="width:50%">
-</figure>
+![移动设备上的 Install Link 征询画面](https://assets.anoni.net/docs/ooni-run-v2-m1.png){ .shot .shot-phone }
 
-透过 OONI Probe 安装完成后，在「仪表板」列表中可以找到标题为「**匿名网络社区 anoni.net**」的检测卡片。进入卡片后可以按下上方「**执行 <i data-icon="timer-outline"></i>**」的按钮后，画面移动到最下方按下「**Run 1 tests**」的按钮开启执行检测。
+安装完成后，在 OONI Probe 的「仪表板」可以找到标题为「**匿名网络社区 anoni.net**」的检测卡片。进入卡片，按下上方的「**执行 <i data-icon="timer-outline"></i>**」按钮，再滚到最下方按下「**Run 1 tests**」开始检测。
 
-<figure markdown="span">
-    <img class="brand-frame" src="https://assets.anoni.net/docs/ooni-run-v2-m2.png" alt="OONI Probe 仪表板上的检测卡片与执行按钮" style="width:50%">
-</figure>
+![OONI Probe 仪表板上的检测卡片与执行按钮](https://assets.anoni.net/docs/ooni-run-v2-m2.png){ .shot .shot-phone }
 
-要在服务器、研究脚本或定时任务里用命令行运行清单，见社区首页的 [miniooni 与 OONI Run v2 清单](/projects/asn-coverage/howto/#miniooni)。
+要在服务器、研究脚本或定时任务里用命令行运行清单，见 [miniooni 与 OONI Run v2 清单](/projects/asn-coverage/howto/#miniooni)。
 
-## 观察数据
+## 检测结果的查询
 
-所有的检测数据最后都会上传到 OONI 的公开数据库中，在 [OONI Explorer](https://explorer.ooni.org/zh-Hans/chart/mat?test_name=web_connectivity&axis_x=measurement_start_day&since=2025-09-01&until=2025-10-16&time_grain=day&ooni_run_link_id=10328) 的搜索接口中，可以直接在「OONI Run Link ID」栏位输入分享链接的编号，例如范例为 `https://run.ooni.org/v2/10328`，其编码为 `10328`，就可以输入此编码搜索协助者的检测结果。
+所有检测数据最后都会上传到 OONI 的公开数据库。在 [OONI Explorer](https://explorer.ooni.org/zh-Hans/chart/mat?test_name=web_connectivity&axis_x=measurement_start_day&since=2025-09-01&until=2025-10-16&time_grain=day&ooni_run_link_id=10328) 的搜索界面，在「OONI Run Link ID」字段输入链接的编号，就能查到协助者的检测结果。以 `https://run.ooni.org/v2/10328` 为例，编号是 `10328`。
 
-<figure markdown="span">
-    <img class="brand-frame" src="https://assets.anoni.net/docs/ooni-run-v2-8.png" alt="OONI Explorer 用 OONI Run Link ID 搜索的结果">
-</figure>
+![OONI Explorer 用 OONI Run Link ID 搜索的结果](https://assets.anoni.net/docs/ooni-run-v2-8.png){ .shot }
 
-可以透过图表上的「[检视测量数据 >](https://explorer.ooni.org/search?since=2025-09-15&until=2026-04-16&test_name=web_connectivity&failure=true&ooni_run_link_id=10328)」，输入 `10328` 后看到每一笔检测结果的详细数据。
+点图表上的「[检视测量数据 >](https://explorer.ooni.org/search?since=2025-09-15&until=2026-04-16&test_name=web_connectivity&failure=true&ooni_run_link_id=10328)」，输入 `10328` 之后可以看到每一笔检测结果的详细数据。
 
-<figure markdown="span">
-    <img class="brand-frame" src="https://assets.anoni.net/docs/ooni-run-v2-9.png" alt="OONI Explorer 列出每一笔检测结果的详细数据">
-</figure>
+![OONI Explorer 列出每一笔检测结果的详细数据](https://assets.anoni.net/docs/ooni-run-v2-9.png){ .shot }
 
 ## 常见问题
 
 ??? question "名单更新后，需要重新发布吗？"
 
-    当更新名单后，之前已经安装的用户不需要重新安装，在开启 OONI Probe 应用程序的时候会检查 OONI Run 的名单并完成更新。
+    不需要。已经安装的用户不必重新安装，打开 OONI Probe 时会检查 OONI Run 的名单并完成更新。
 
 ??? question "可以开着 VPN 执行 OONI Probe 吗？"
 
-    不建议在开启 VPN 的情况下执行 OONI Probe。这是因为在使用 VPN 执行测试时，所测量的将不再是您本地的网络环境，而是 VPN 提供者的网络。如要捕捉当地用户的网络审查情况，您需要在执行 OONI Probe 测试前关闭 VPN 或其他翻墙软件。
+    不建议。开着 VPN 测试时，测到的是 VPN 服务商的网络环境，反映不出协助者本地的封锁状况。执行 OONI Probe 之前，请先关闭 VPN 或其他翻墙软件。
 
-??? question "如果检测出来发现网站有问题，我还可以做什么？"
+??? question "如果检测发现网站有问题，我还可以做什么？"
 
-    如果你透过 OONI Probe 检测发现网站有问题，可以采取以下步骤：
+    可以依序做以下几件事：
 
-    1. 确认问题：使用 [OONI Explorer](https://explorer.ooni.org/zh-Hans) 进一步调查，查询具体的测量结果，了解该网站是否已被确认封锁或出现异常情况。
-    2. 分析结果：根据测量结果分析问题类型，看是否是暂时性的网络问题或是内容审查所导致。
-    3. 分享测试结果：考虑将你的测试结果分享给 [OONI 社区](https://slack.ooni.org/)和[其他](/about/)关注**网络自由**的组织，帮助更多人了解问题的范围和严重性。
-    4. 报告问题：若确认为网络封锁，你可以向相关监督机关或法律顾问反映问题，探索进一步的合法行动。
-    5. 尝试解决方法：如果你需要访问该网站，可尝试透过 VPN 换区域、Tor 浏览或其他绕过审查的方法来解决访问限制问题。
+    1. 确认问题：用 [OONI Explorer](https://explorer.ooni.org/zh-Hans) 查询具体的测量结果，了解该网站是否已确认被封锁或出现异常。
+    2. 分析结果：根据测量结果判断问题类型，是暂时性的网络问题，还是内容审查造成的。
+    3. 分享测试结果：把测试结果分享给 [OONI 社区](https://slack.ooni.org/)与其他关注网络自由的组织（例如[匿名网络社区 anoni.net](/about/)），让更多人了解问题的范围与严重程度。
+    4. 报告问题：确认是网络封锁的话，可以向相关监督机关或法律顾问反映，评估进一步的法律行动。
+    5. 访问网站内容：需要连上该网站时，可以用 VPN 切换地区、改用 Tor Browser，或其他绕过审查的方法（做法见文档站的[网络封锁的手法与绕过方式](docs:basics/network-censorship/)）。
 
-## <i data-icon="chat-question"></i> 一同了解
+## 相关阅读
 
-<div class="grid cards" markdown>
-
-- [<i data-icon="chat-question"></i> 网络自由为什么重要](/about/internet-freedom/)
-- [<i data-icon="chat-question"></i> 什么是 OONI？](/projects/asn-coverage/what-is-ooni/)
-- [<i data-icon="chat-question"></i> 什么是 Tor？](docs:tools/what-is-tor/)
-- [<i data-icon="snowflake"></i> Tor Snowflake](/join/tor-snowflake/)
-
-</div>
-
-## <i data-icon="fontawesome-solid-diagram-project"></i> 下一步可参与的项目
-
-<div class="grid cards" markdown>
-
-- [<i data-icon="list-status"></i> OONI 网站检测清单](/join/ooni-test-list/)
-- [<i data-icon="access-point-network"></i> ASNs 自治网络观测数据分析](/projects/asn-coverage/asn-diversity/)
-- [<i data-icon="table-search"></i> OONI 测项速查表](/projects/asn-coverage/ooni-nettests-map/)
-- [<i data-icon="code-json"></i> OONI 测量数据的结构](/projects/asn-coverage/ooni-data-format/)
-- [<i data-icon="server-network"></i> Tor Relay 架设指南](/join/setup-tor-relay/)
-
-</div>
+- [什么是 OONI](/projects/asn-coverage/what-is-ooni/)：OONI 的工具与数据集，以及它适合做什么
+- [OONI 网站检测清单的维护](/join/ooni-test-list/)：OONI Probe 使用的网站检测清单与维护方式
+- [ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)：台湾各 ASN 的 OONI 观测覆盖率分析
+- [OONI 测项速查表](/projects/asn-coverage/ooni-nettests-map/)：各个测项测什么、哪些还在产出数据
+- [OONI 测量数据的结构](/projects/asn-coverage/ooni-data-format/)：一笔测量由哪些字段组成
+- [OONI Run v2 使用样态普查](/articles/ooni-run-v2-usage-patterns/)：全站 Run v2 清单的检测量分布
+- [Tor Snowflake](/join/tor-snowflake/)：打开浏览器标签页，协助受审查地区的用户连上 Tor
+- [亚洲的网络自由](/about/internet-freedom/)：社区对网络自由的观点

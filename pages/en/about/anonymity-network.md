@@ -1,23 +1,23 @@
 ---
-title: What Is an Anonymity Network?
+title: Anonymity Networks
 description: An anonymity network lets you connect, read, and collaborate without handing over your identity or leaving a complete trail by default. How the tool families divide the work, and what each one is for.
 ---
 
 An **anonymity network** lets you reach the internet without handing over your identity or leaving a complete record of your behaviour as the price of entry, while still reading, communicating, and collaborating freely. The scope runs from how you connect, through the environment you work in, to making network interference observable and on the record.
 
-## Anonymity, privacy, and circumvention are three different things
+## Anonymity, privacy, and circumvention
 
-An anonymity network serves three related goals. **Anonymity** means others cannot establish who you are. **Privacy** means others cannot establish what you are doing. **Circumvention** means you can still reach restricted resources in an environment that blocks them. They overlap constantly, and which one is critical depends on your situation. Add pseudonymity and confidentiality, which get mixed into the same conversation, and the full set is covered in [anonymity, privacy, pseudonymity, and confidentiality](docs:basics/anonymity-vs-privacy/).
+An anonymity network serves three related goals. **Anonymity** means others cannot establish who you are. **Privacy** means others cannot establish what you are doing. **Circumvention** means you can still reach restricted resources in an environment that blocks them. They overlap constantly, and which one is critical depends on your situation. Pseudonymity and confidentiality often get mixed into the same conversation, and the documentation site defines all of these in [anonymity, privacy, pseudonymity, and confidentiality](docs:basics/anonymity-vs-privacy/).
 
-## How this connects to networked freedom
+## Anonymity networks and networked freedom
 
 **Networked freedom** is about whether people can use the network, obtain information, and express views without interference. Across much of Asia, censorship, blocking, and surveillance are narrowing that space.
 
-Anonymity networks offer one concrete response. A combination of tools lets people keep their privacy and their connectivity in a constrained environment, while leaving verifiable records of the interference itself.
+A combination of anonymity tools lets people keep their privacy and their connectivity in a constrained environment, while leaving verifiable records of the interference itself.
 
-For the regional picture, see [why networked freedom matters](/about/internet-freedom/).
+For the regional picture, see [networked freedom in the Asia-Pacific](/about/internet-freedom/).
 
-## Why different people end up needing this { #stakeholders-why }
+## Who needs anonymity networks { #stakeholders-why }
 
 News organizations, independent journalists, civil society groups, and open source communities come at this from different angles and hit the same three problems: exposure of identity and behaviour, whether the connection works at all, and whether open data can evidence that interference happened.
 
@@ -37,9 +37,9 @@ Advocacy, petitions, and cross-border collaboration involve protecting members a
 
 Anonymity networks depend on verifiable code and reproducible builds. Maintaining and contributing to the infrastructure is itself part of letting others connect safely and see whether interference is happening. Running a Tor relay, a Snowflake bridge, OONI tests, or translating documentation connects an individual user's need back to the resilience and observability of the network as a whole.
 
-## What this looks like across the Sinophone Asia-Pacific
+## Differences across the Sinophone Asia-Pacific
 
-The reason this site exists as a regional observatory rather than a general privacy resource is that the same tool means different things in different jurisdictions:
+The community works as a regional observatory rather than a general privacy resource because the same tool means different things in different jurisdictions:
 
 - **Mainland China**: the Great Firewall actively blocks Tor's public relays, so a direct connection generally fails and bridges (`obfs4`, Snowflake, WebTunnel) are the working configuration. Real-name registration on domestic platforms means the identity layer is already established before any network question arises
 - **Hong Kong**: connections are largely unfiltered, and the pressure sits at the legal and platform level after 2020 rather than at the network layer. What people need most is often confidentiality and pseudonymity rather than circumvention
@@ -49,51 +49,26 @@ The reason this site exists as a regional observatory rather than a general priv
 
 Which tool matters, and how it needs to be configured, follows from which of these you are in.
 
-## How the tool families divide the work
+## The four layers of tools
 
-No single tool covers this. The site groups tools into four layers, each handling a class of problem. Read the group that matches your situation.
+No single tool covers all of this. The documentation site groups tools into four layers, each handling one class of problem, so readers can go straight to the group that matches their situation (the full article list is on the documentation site's [Tools index](docs:tools/)).
 
-<div class="grid cards" markdown>
+- **Connection layer, the Tor family**: hides a connection inside layered encryption and a randomized path, making the IP address and the behaviour hard to follow. Anonymous browsing, file transfer, and contributing bridges all start here. See [What is Tor](docs:tools/what-is-tor/).
+- **Environment layer, anonymity operating systems**: runs the whole operating system on an anonymous footing. Boot from USB, route through Tor by default, leave nothing behind at shutdown. Suited to interviews, handling files from outside, and working in the field. See [What is Tails](docs:tools/what-is-tails/).
+- **Measurement layer, verifiable records of censorship**: turns the experience of blocking, throttling, and interference into public observations with a time, a place, and an autonomous system number attached, leaving a record that can be cited and reproduced. See [What is OONI](/projects/asn-coverage/what-is-ooni/).
+- **Everyday privacy fundamentals**: which messaging app, how to manage passwords, what to use when a payment needs to be anonymous. Three independent subjects, all part of ordinary daily use. A good starting point is [Secure messaging compared](docs:tools/messaging-comparison/).
 
-- **<i data-icon="simple-torproject"></i> Connection layer: the Tor family**
-
-    Hides a connection inside layered encryption and a randomized path, making the IP address and the behaviour hard to follow. Anonymous browsing, file transfer, and contributing bridges all start here.
-
-    [<i data-icon="fontawesome-regular-circle-question"></i> What is Tor?](docs:tools/what-is-tor/)
-
-- **<i data-icon="simple-tails"></i> Environment layer: anonymity operating systems**
-
-    Moves the whole operating system onto an anonymous footing. Boot from USB, route through Tor by default, leave nothing behind at shutdown. Suited to interviews, handling files from outside, and working in the field.
-
-    [<i data-icon="fontawesome-regular-circle-question"></i> What is Tails?](docs:tools/what-is-tails/)
-
-- **<i data-icon="access-point-network"></i> Measurement layer: verifiable records of censorship**
-
-    Turns the experience of blocking, throttling, and interference into public observations with a time, a place, and an autonomous system number attached, leaving a record that can be cited and reproduced.
-
-    [<i data-icon="fontawesome-regular-circle-question"></i> What is OONI?](/projects/asn-coverage/what-is-ooni/)
-
-- **<i data-icon="key-variant"></i> Everyday privacy fundamentals**
-
-    Which messaging app, how to manage passwords, what to use when a payment needs to be anonymous. Three independent subjects, all of which land in ordinary daily use.
-
-    [<i data-icon="fontawesome-regular-circle-question"></i> Secure messaging compared](docs:tools/messaging-comparison/)
-
-</div>
-
-The full article list for each family is on the [Tools index](docs:tools/).
-
-<figure markdown="span">
-    <img class="diagram-tall" src="https://assets.anoni.net/diagrams/tool-layers-v4.en.svg"
+<figure>
+    <img class="shot-narrow" src="https://assets.anoni.net/diagrams/tool-layers-v4.en.svg"
         alt="The structural relationship between four tool layers. The Tor family at the connection layer is the core. The environment layer, the anonymous operating systems, wraps the entire connection layer, so the system defaults to Tor and leaves nothing behind at shutdown. The observation layer sits alongside rather than inside: it records what a connection ran into, turning blocking and throttling into public data with a time, a place, and an ASN, and it protects nothing itself. Everyday privacy basics run underneath all of it, since messengers, password management, and anonymous payment matter whichever layer you use above.">
     <figcaption>Which layer wraps which. The four are not a ladder and have no fixed order. Read the group that matches your situation, and let your threat model decide.</figcaption>
 </figure>
 
-The four cards above cover what each family does. There are relationships between them as well. The environment layer wraps the connection layer entirely, so installing Tails gives you both. The measurement layer sits alongside rather than inside, recording what a connection ran into without protecting it. The everyday fundamentals run underneath all of it, whichever layer you use above.
+The layers also relate to each other. The environment layer wraps the connection layer entirely, so using Tails gives you both. The measurement layer sits alongside rather than inside, recording what a connection ran into without protecting it. The everyday fundamentals run underneath all of it, whichever layer you use above.
 
-## What the community is building out in 2026
+## The community's three tracks for 2026
 
-Tools are the foundation, and using an anonymity network in practice is considerably more involved than installing an application. Three tracks this year aim at making the choices concrete:
+Using an anonymity network in practice is considerably more involved than installing an application. Three tracks this year aim at making the choices concrete:
 
 - **A personal privacy guide**: operational guidance graded by situation, so people know how tools and behaviour should change under different levels of risk
 - **Tor relays on campus**: getting relays deployed at universities in Taiwan, so local bandwidth becomes part of the global Tor network and the infrastructure gets more resilient
@@ -101,22 +76,9 @@ Tools are the foundation, and using an anonymity network in practice is consider
 
 The full description of all three is on the [Community](/join/) page and in [From 2025 into 2026](/updates/2026/01/2025to2026/).
 
-## <i data-icon="chat-question"></i> Related concepts
+## Related reading
 
-<div class="grid cards" markdown>
-
-- [<i data-icon="chat-question"></i> Why networked freedom matters](/about/internet-freedom/)
-- [<i data-icon="chat-question"></i> Anonymity, privacy, pseudonymity, and confidentiality](docs:basics/anonymity-vs-privacy/)
-- [<i data-icon="chat-question"></i> How to build a threat model](docs:basics/threat-model/)
-
-</div>
-
-## <i data-icon="fontawesome-solid-diagram-project"></i> Tracks you can join
-
-<div class="grid cards" markdown>
-
-- [<i data-icon="shield-account-outline"></i> Personal privacy guide](/join/privacy-guide/)
-- [<i data-icon="school-outline"></i> Tor relays on campus](/join/relay-on-campus/)
-- [<i data-icon="currency-btc"></i> Anonymous payments research](/join/payments-research/)
-
-</div>
+- [Networked freedom in the Asia-Pacific](/about/internet-freedom/): what the community sees changing across connectivity, personal data, and money
+- [Anonymity, privacy, pseudonymity, and confidentiality](docs:basics/anonymity-vs-privacy/): the terms that get mixed up, defined one by one
+- [How to build a threat model](docs:basics/threat-model/): what you are protecting, from whom, and at what cost
+- [Personal privacy guide](/join/privacy-guide/), [Tor relays on campus](/join/relay-on-campus/), and [Anonymous payments research](/join/payments-research/): the community's three tracks for 2026

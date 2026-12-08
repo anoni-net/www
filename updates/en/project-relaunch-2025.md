@@ -4,7 +4,7 @@ description: anoni.net Docs relaunches in 2025 with three sub-projects on intern
 date: 2025-01-06
 ---
 
-Hello everyone, anoni.net Docs is set to reboot in 2025, with three sub-projects currently planned as the focus and goals for our 2025 research. If you are interested in this topic, consider joining us to explore, discuss, and work on issues related to ["Internet Freedom"](docs:basics/internet-freedom/).
+Hello everyone, anoni.net Docs is set to reboot in 2025, with three sub-projects currently planned as the focus and goals for our 2025 research. If you are interested in this topic, consider joining us to explore, discuss, and work on issues related to ["Internet Freedom"](/about/internet-freedom/).
 
 This document site will also serve as a place for ongoing updates, event announcements, and the publication of research results. We recommend subscribing to the [mailing list](/contact/), as we will use it to send notifications about any new information updates.
 

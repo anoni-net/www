@@ -5,9 +5,11 @@ description: OONI is a set of open tools and public datasets that make network c
 
 When a site will not load, the first instinct is usually to wonder whether it is your own connection. OONI (Open Observatory of Network Interference) exists to turn that experience into verifiable data. It provides an open source measurement tool, [OONI Probe](https://ooni.org/install/), and a public data platform, [OONI Explorer](https://explorer.ooni.org/), so anyone can run a test, look up records, and leave blocking, monitoring, and throttling with a trace that has a time, a location, and an autonomous system number (ASN) attached.
 
-The value is that it moves an argument onto data. A site being unreachable does not have to stop at speculation about whether it was blocked. OONI leaves a record that communities, journalists, and researchers can cite and reproduce. That is also why [ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/) is worth tracking over time: the more varied the vantage points, the more representative the record.
+OONI moves the argument onto data. When a site is unreachable, the discussion does not have to stop at speculation about whether it was blocked, because OONI leaves a record that communities, journalists, and researchers can cite and reproduce. That is also why [ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/) is worth tracking over time: the more varied the vantage points, the more representative the record.
 
-## What the OONI project does
+If you only want to check whether your own connection is being blocked, the docs site walks through it in [checking whether you are blocked](docs:basics/network-censorship/#Checking-whether-you-are-blocked).
+
+## The OONI project's work
 
 The work divides into four parts. At the core is [OONI Probe](https://ooni.org/install/), the measurement application that checks whether a particular site or online service is blocked. Results become a [public dataset](https://ooni.org/data/) that anyone can [query and analyze online](https://explorer.ooni.org/) to see [censorship conditions by country](https://explorer.ooni.org/countries). OONI works with researchers and advocates to analyze that data and track [regional and global trends](https://ooni.org/post/), and with [partner organizations](https://ooni.org/partners/) and local communities to extend measurement into more corners of the network.
 
@@ -15,14 +17,8 @@ Running measurements adds your own network's observations to the public dataset.
 
 ## How it works
 
-<figure markdown="span">
-    <a href="../../assets/images/how-ooni-works.svg">
-        <img src="../../assets/images/how-ooni-works.svg"
-            alt="How OONI works, comparing page responses to infer whether content was interfered with"
-            title="How OONI works, comparing page responses to infer whether content was interfered with"
-            style="border-radius: 10px;border:1px solid hsl(0, 0%, 0%);">
-    </a>
-</figure>
+Each measurement involves four roles. A probe connects from the user's network, and the result is compared with a connection made from outside, so differences in the response point to interference.
+
 
 - **Probe**: the measurement application, testing websites, messaging app connectivity, VPN connectivity, and performance
 - **Censor**: whoever monitors traffic in transit, which could be a corporate IT network, a telecommunications company, or national infrastructure. The methods differ and the effect is the same, preventing the content from being seen:
@@ -31,11 +27,11 @@ Running measurements adds your own network's observations to the public dataset.
     3. **HTTP blocking**: intercepting at the web layer, commonly returning a block notice page
     4. **TLS-based interference**: cutting the connection as encryption is being negotiated, for example a reset or timeout right after the ClientHello
 - **Tor**: the onion routing network, relaying requests through three nodes
-- **Helper**: OONI's test helper servers on unaffected networks. After a probe tests a URL, the helper tests the same URL from a network without interference, and the difference between the two results is what the determination rests on. The full mechanism is in [how OONI determines that a site is blocked](/projects/asn-coverage/ooni-blocking-determination/)
+- **Helper**: OONI's test helper servers on unaffected networks. After a probe tests a URL, the helper tests the same URL from a network without interference, and the difference between the two results is what the determination rests on. The full mechanism is in [OONI Blocking Verdicts](/projects/asn-coverage/ooni-blocking-determination/)
 
-### Blocking is not always censorship, and the data does not pretend to know
+### Blocking and censorship
 
-One reason this site treats OONI as a regional instrument rather than an activism tool is that the same measurement means different things in different places. Taiwan is a useful demonstration because most of the DNS-layer blocking that shows up there is uncontroversial: Chunghwa Telecom's opt-in paid content filtering subscription for households, ad and malware blocking through [AdGuard](https://adguard.com/) or [Pi-hole](https://pi-hole.net/), and the DNS response policy zone mechanism that the Taiwan Network Information Center (TWNIC) coordinates and participating ISPs execute against fraud domains, under orders from agencies including the Criminal Investigation Bureau. All of it can register as a DNS anomaly. None of it is political blocking.
+One reason anoni.net treats OONI as a regional instrument rather than an activism tool is that the same measurement means different things in different places. Taiwan is a useful demonstration because most of the DNS-layer blocking that shows up there is uncontroversial: Chunghwa Telecom's opt-in paid content filtering subscription for households, ad and malware blocking through [AdGuard](https://adguard.com/) or [Pi-hole](https://pi-hole.net/), and the DNS response policy zone mechanism that the Taiwan Network Information Center (TWNIC) coordinates and participating ISPs execute against fraud domains, under orders from agencies including the Criminal Investigation Bureau. All of it can register as a DNS anomaly. None of it is political blocking.
 
 Compare that with Mainland China, where the Great Firewall's interference spans DNS tampering, IP blocking, and TLS interruption at national scale, or with jurisdictions where specific statutes drive selective blocking of individual URLs. The measurement technique is identical. The interpretation is entirely contextual, and OONI deliberately leaves that interpretation to people.
 
@@ -43,11 +39,11 @@ Compare that with Mainland China, where the Great Firewall's interference spans 
 
     The examples above are mostly benign blocking aimed at malicious sites, ads, and phishing. The harder question is what happens when blocking is deliberate, or when it comes from an ASN nobody is measuring. **Current data for Taiwan shows no large-scale blocking**, with anomalies at roughly 3% and confirmed blocking well under 0.01% of web measurements over the year to August 2026. The largest single share of observations comes from one carrier, Chunghwa Telecom ([`AS3462`](https://radar.cloudflare.com/as3462)), at about a third of the total, with a long tail of networks contributing far less. Evening out that distribution is what the [ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/) work exists to address, by identifying which networks in Taiwan still have no vantage point at all.
 
-    Worth keeping apart: the fraud domains handled through DNS RPZ are not on OONI's test list for Taiwan, so that mechanism does not appear in these figures at all. No large-scale blocking is an accurate reading. No blocking would not be.
+    The fraud domains handled through DNS RPZ are not on OONI's test list for Taiwan, so that mechanism does not appear in these figures at all. No large-scale blocking is an accurate reading. No blocking would not be.
 
-## What OONI is good for, and what it is not
+## Where OONI fits
 
-OONI sits differently from [Tor](docs:tools/what-is-tor/) and [Tails](docs:tools/what-is-tails/). Those protect the person using them. OONI gives communities, journalists, and researchers a way to observe the network environment. Checking against [how to build a threat model](docs:basics/threat-model/) first helps clarify whether your need is actually the one OONI addresses.
+OONI sits differently from [Tor](docs:tools/what-is-tor/) and [Tails](docs:tools/what-is-tails/). Those protect the person using them. OONI gives communities, journalists, and researchers a way to observe the network environment. Reading [how to build a threat model](docs:basics/threat-model/) first helps clarify whether your need is actually the one OONI addresses.
 
 **Good for**:
 
@@ -65,14 +61,6 @@ OONI sits differently from [Tor](docs:tools/what-is-tor/) and [Tails](docs:tools
 
 OONI Probe is available for [mobile](https://ooni.org/install/) (Android, iOS), [desktop](https://ooni.org/install/) (Windows 64-bit, macOS), and as a [command-line tool](https://ooni.org/install/cli).
 
-<figure markdown="span">
-    <a href="../../assets/images/ooni_screen_desktop.png">
-        <img src="../../assets/images/ooni_screen_desktop.png"
-            alt="The OONI Probe desktop application"
-            title="The OONI Probe desktop application"
-            style="border-radius: 10px;border:1px solid hsl(0, 0%, 50%);width:75%;">
-    </a>
-</figure>
 
 On the command line, `ooniprobe run` executes all test suites. A cron job runs it automatically at quiet hours:
 
@@ -87,29 +75,13 @@ On the command line, `ooniprobe run` executes all test suites. A cron job runs i
 
 ## OONI Explorer
 
-<figure markdown="span">
-    <a href="../../assets/images/ooni_explorer.png">
-        <img src="../../assets/images/ooni_explorer.png"
-            alt="The OONI Explorer data site"
-            title="The OONI Explorer data site"
-            style="border-radius: 10px;border:1px solid hsl(0, 0%, 50%);width:75%;">
-    </a>
-</figure>
 
-Measurements return to OONI's database and can be analyzed by region and by test through [OONI Explorer](https://explorer.ooni.org/). The raw data is also on [S3 through the Registry of Open Data on AWS](https://registry.opendata.aws/ooni/), about an hour behind, for deeper cross-analysis. Which one you want depends on whether the question calls for a quick look or a full dataset.
+Measurements go back to OONI's database and can be analyzed by region and by test through [OONI Explorer](https://explorer.ooni.org/). The raw data is also on [S3 through the Registry of Open Data on AWS](https://registry.opendata.aws/ooni/), about an hour behind, for deeper cross-analysis. Which one you want depends on whether the question calls for a quick look or a full dataset.
 
 !!! info "Breaking results out by ASN"
 
     Setting the vertical axis to ASN separates the observations by network.
 
-    <figure markdown="span">
-        <a href="../../assets/images/ooni_explorer_asn.png">
-            <img src="../../assets/images/ooni_explorer_asn.png"
-                alt="OONI Explorer with the vertical axis set to ASN, separating observations by network"
-                title="OONI Explorer with the vertical axis set to ASN, separating observations by network"
-                style="border-radius: 10px;border:1px solid hsl(0, 0%, 50%);width:80%;">
-        </a>
-    </figure>
 
 ## Common questions
 
@@ -131,35 +103,16 @@ Measurements return to OONI's database and can be analyzed by region and by test
 
 ??? question "What is the easiest way to contribute?"
 
-    Install [OONI Probe](https://ooni.org/install/) on your phone and let it run once a day. If you have a Linux machine at home, the cron job above accumulates observations continuously. Going further, the [Maintaining the OONI Test List](/join/ooni-test-list/) covers adding sites of local interest, and [ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/) shows which networks still lack a vantage point.
+    Install [OONI Probe](https://ooni.org/install/) on your phone and let it run once a day. If you have a Linux machine at home, the cron job above accumulates observations continuously. Going further, [Maintaining the OONI Test List](/join/ooni-test-list/) covers adding sites of local interest, and [ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/) shows which networks still lack a vantage point.
 
-## <i data-icon="chat-question"></i> Related concepts
+## Related reading
 
-<div class="grid cards" markdown>
-
-- [<i data-icon="chat-question"></i> How to build a threat model](docs:basics/threat-model/)
-- [<i data-icon="chat-question"></i> Why networked freedom matters](/about/internet-freedom/)
-- [<i data-icon="chat-question"></i> What is an anonymity network](/about/anonymity-network/)
-
-</div>
-
-## <i data-icon="fontawesome-solid-diagram-project"></i> Where to go next
-
-<div class="grid cards" markdown>
-
-- [<i data-icon="list-status"></i> OONI Website Testing List](/join/ooni-test-list/)
-- [<i data-icon="access-point-network"></i> ASN observation data analysis](/projects/asn-coverage/asn-diversity/)
-- [<i data-icon="server-network"></i> Tor Relay Watch](/projects/pulse/)
-
-</div>
-
-## <i data-icon="code-json"></i> Reading the measurement data
-
-<div class="grid cards" markdown>
-
-- [<i data-icon="code-json"></i> The Structure of an OONI Measurement](/projects/asn-coverage/ooni-data-format/)
-- [<i data-icon="shield-search"></i> OONI Blocking Verdicts](/projects/asn-coverage/ooni-blocking-determination/)
-- [<i data-icon="table-search"></i> OONI Nettest Quick Reference](/projects/asn-coverage/ooni-nettests-map/)
-- [<i data-icon="database-search"></i> ASN Observation Data Retrieval and Analysis](/projects/asn-coverage/howto/)
-
-</div>
+- [OONI Run v2](/projects/asn-coverage/ooni-run-v2/): turning a batch of URLs into a link that others can run
+- [Maintaining the OONI Test List](/join/ooni-test-list/): the list OONI Probe uses for Taiwan and how it is maintained
+- [ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/): how OONI coverage is spread across Taiwan's networks
+- [The Structure of an OONI Measurement](/projects/asn-coverage/ooni-data-format/): the fields that make up a single measurement
+- [OONI Blocking Verdicts](/projects/asn-coverage/ooni-blocking-determination/): how the verdict fields are computed
+- [OONI Nettest Quick Reference](/projects/asn-coverage/ooni-nettests-map/): what each test measures and which still produce data
+- [ASN Observation Data Retrieval and Analysis](/projects/asn-coverage/howto/): pulling measurements in bulk from the public datasets
+- [Tor Relay Watch](/projects/pulse/): relay counts, bandwidth, and versions in Taiwan and nearby regions
+- [How to build a threat model](docs:basics/threat-model/): working out what you protect and from whom

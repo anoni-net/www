@@ -304,7 +304,7 @@ Operators graduate, and that is the largest difference between a campus relay an
 
     - **Report your case**: get in touch through the channels on the [Services](/services/) page, and we will add your case to "Done so far" on the [Tor Relays on Campus Track](/join/relay-on-campus/), so institutions that join later have more to work from
     - **Ongoing operation**: the [Tor Relay Setup Guide](/join/setup-tor-relay/) covers monitoring with nyx, and its common questions cover software updates and how guard relays are selected
-    - **Other ways to contribute**: running a [Tor Snowflake](docs:tools/tor-snowflake/) proxy alongside it helps users in censored regions reach Tor
+    - **Other ways to contribute**: running a [Tor Snowflake](/join/tor-snowflake/) proxy alongside it helps users in censored regions reach Tor
 
 ## Related reading
 

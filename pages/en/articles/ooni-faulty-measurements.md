@@ -152,7 +152,7 @@ OONI's public data is not heavily polluted by malicious submissions. The anomali
 - [OONI Run v2 Usage Patterns, a Census of 336 Links](/articles/ooni-run-v2-usage-patterns/)
 - [OONI Coverage](/projects/asn-coverage/)
 - [OONI Blocking Verdicts](/projects/asn-coverage/ooni-blocking-determination/)
-- [What is OONI](docs:tools/what-is-ooni/)
+- [What is OONI](/projects/asn-coverage/what-is-ooni/)
 - [ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/)
 
 [^1]: [From Heuristics to Anonymous Credentials: Assessing OONI's Approach to Bad Measurements, OONI 2026-07-06](https://ooni.org/post/2026-faulty-measurements/)

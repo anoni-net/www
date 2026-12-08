@@ -32,7 +32,7 @@ Universities are a good place to close that gap:
 - **International**: our guest post on the Tor Project blog, [Setting Up a Tor University Relay in Taiwan](https://blog.torproject.org/setting-up-tor-university-relay-taiwan/)
 - **Setup guides**: [Tor Relay Setup Guide](/join/setup-tor-relay/), [Tor WebTunnel Bridge Setup Guide](/join/setup-tor-webtunnel/)
 - **Observation**: [Tor Relay Watch](/projects/pulse/)
-- **Concepts**: [What Is Tor?](docs:tools/what-is-tor/), [Tor Snowflake](docs:tools/tor-snowflake/)
+- **Concepts**: [What Is Tor?](docs:tools/what-is-tor/), [Tor Snowflake](/join/tor-snowflake/)
 - **Articles**: [Deployment Paths and Open Problems for Stateless Tor Relays](/articles/stateless-relays/)
 
 ## Done so far

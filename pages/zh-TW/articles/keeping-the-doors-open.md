@@ -66,7 +66,7 @@ Unredacted 引用的那段使用者留言格外少見，身處審查環境的人
 
 anoni.net 社群透過 [Tor 中繼節點觀測](/projects/pulse/)追蹤台灣 Tor 中繼節點的數量與分布。截至 2026-05-31，Onionoo（Tor 官方的中繼資料查詢服務）的資料裡，位在台灣、正在運作的中繼節點有 12 個，其中帶 Exit 旗標的只有 3 個。Unredacted 一個組織就執行 123 個出口節點，30 天承載近 300 TiB 流量，台灣全國的出口節點數量還不到他們的 3%。最新的數字見 [Tor 中繼節點觀測](/projects/pulse/)，頁面上的資料持續更新。台灣各 ASN 的 OONI 觀測涵蓋率另見 [ASN 多樣性與台灣的觀測缺口](/projects/asn-coverage/asn-diversity/)。
 
-正體中文的抗審查資源相對稀缺，anoni.net 的工作之一就是補齊中文資源，包括[什麼是 Tor](docs:tools/what-is-tor/)、[Tor Snowflake 橋接點](docs:tools/tor-snowflake/)、[什麼是 OONI](docs:tools/what-is-ooni/) 等基礎文件，方向與 Unredacted Education 相同。
+正體中文的抗審查資源相對稀缺，anoni.net 的工作之一就是補齊中文資源，包括[什麼是 Tor](docs:tools/what-is-tor/)、[Tor Snowflake 橋接點](/join/tor-snowflake/)、[什麼是 OONI](/projects/asn-coverage/what-is-ooni/) 等基礎文件，方向與 Unredacted Education 相同。
 
 ## GreenWare 在台灣的可行性
 
@@ -76,14 +76,14 @@ Unredacted 用 400W 執行 123 個出口節點。以台灣一般工商業電價�
 
 Tor Relay 校園建立是 anoni.net 2026 年的三大主題之一，社群正把校園架設的經驗整理成 SOP（見 [Tor Relay 校園建立研究專題](/join/relay-on-campus/)與[台師大架設 Tor Relay 的經驗](/updates/2025/12/ntnu-nz/)）。之後評估架設方案的學校，可以參考 Unredacted 在 GreenWare 上的工程做法，先用 PoE 供電的 Raspberry Pi 5 試做一台 middle relay，運作穩定之後再考慮出口節點與機箱密度。
 
-個人或小團體可以從 Snowflake proxy 開始（瀏覽器擴充套件或 Docker），幾乎沒有電費負擔，是參與抗審查基礎設施門檻最低的方式（見 [Tor Snowflake 橋接點](docs:tools/tor-snowflake/)）。
+個人或小團體可以從 Snowflake proxy 開始（瀏覽器擴充套件或 Docker），幾乎沒有電費負擔，是參與抗審查基礎設施門檻最低的方式（見 [Tor Snowflake 橋接點](/join/tor-snowflake/)）。
 
 ## 參與方式
 
 想替審查地區的人多維持一條對外的路，可以從下面幾項開始：
 
 - **了解 Unredacted**：到 [unredacted.org](https://unredacted.org/) 查看服務與透明度資訊，再決定是否透過官方管道支持伺服器、頻寬與人力成本。
-- **執行 Snowflake**：門檻最低的參與方式，用瀏覽器擴充套件或 Docker 即可執行（見 [Tor Snowflake 橋接點](docs:tools/tor-snowflake/)）。
+- **執行 Snowflake**：門檻最低的參與方式，用瀏覽器擴充套件或 Docker 即可執行（見 [Tor Snowflake 橋接點](/join/tor-snowflake/)）。
 - **架設 Tor relay 或 bridge**：需要穩定的網路與一些維運時間，步驟見 [Tor Relay 架設指南](/join/setup-tor-relay/)與 [Tor WebTunnel 橋接架設指南](/join/setup-tor-webtunnel/)。
 - **校園 Tor Relay**：在大專院校工作或就讀的人，可以從 [Tor Relay 校園建立研究專題](/join/relay-on-campus/)開始評估。
 - **加入社群討論**：在 Matrix 與其他社群成員交換經驗，入口見[參與](/join/)，其他聯絡管道見[持續關注](/contact/)。
@@ -91,7 +91,7 @@ Tor Relay 校園建立是 anoni.net 2026 年的三大主題之一，社群正把
 ## 相關閱讀
 
 - [什麼是 Tor](docs:tools/what-is-tor/)
-- [什麼是 OONI](docs:tools/what-is-ooni/)
+- [什麼是 OONI](/projects/asn-coverage/what-is-ooni/)
 - [伊朗封網後湧進社群 Tor WebTunnel 橋接的流量](/updates/2026/05/iran-blackout-webtunnel/)
 - [台師大架設 Tor Relay 的經驗](/updates/2025/12/ntnu-nz/)
 - [Tor 中繼節點觀測](/projects/pulse/)

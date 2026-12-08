@@ -15,7 +15,7 @@ description: 2025 年 8 月 9 日到 10 日在国立台湾科技大学举办的�
 
     工作坊已经结束，页面保留当时公布的议程。各场次的协作笔记可以从议程表的「协作笔记」链接阅读，活动之后的整理见[2025/08 项目进度更新](/updates/2025/09/updates-202508/)。
 
-匿名网络社区 anoni.net 负责技术支持与实操指导，介绍 [Tor](docs:tools/what-is-tor/)、[Tails](docs:tools/what-is-tails/)、[OONI](docs:tools/what-is-ooni/) 等开源匿名网络工具，带参与者准备第二台安全设备、以匿名方式连接，并实际测量网络审查。
+匿名网络社区 anoni.net 负责技术支持与实操指导，介绍 [Tor](docs:tools/what-is-tor/)、[Tails](docs:tools/what-is-tails/)、[OONI](/projects/asn-coverage/what-is-ooni/) 等开源匿名网络工具，带参与者准备第二台安全设备、以匿名方式连接，并实际测量网络审查。
 
 ## 工作坊的学习内容
 
@@ -24,7 +24,7 @@ description: 2025 年 8 月 9 日到 10 日在国立台湾科技大学举办的�
 - 用 Tor 网络匿名浏览
 - 以 Tails 与 USB 闪存盘建立**第二工作环境**，不在使用的电脑上留下记录
 - 基础的威胁模型评估，包含认识对手、评估风险与对应的行动
-- 在网络受到审查的国家或环境，用网桥（bridge）与 [Snowflake](docs:tools/tor-snowflake/) 连上 Tor
+- 在网络受到审查的国家或环境，用网桥（bridge）与 [Snowflake](docs:tools/tor-browser-advanced/#连线Connection-Assist-与桥接) 连上 Tor
 
 ### 实操与工具
 

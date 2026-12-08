@@ -11,7 +11,7 @@ This guide follows the Tor Project's Docker deployment, and adds two nginx harde
 
     There are three ways to contribute to the Tor network, each with a different barrier to entry and level of censorship resistance:
 
-    - [Tor Snowflake](docs:tools/tor-snowflake/): a temporary bridge that runs in a browser tab, with the lowest barrier. Snowflake runs over WebRTC, whose handshake can be fingerprinted, and China has already blocked it.
+    - [Tor Snowflake](/join/tor-snowflake/): a temporary bridge that runs in a browser tab, with the lowest barrier. Snowflake runs over WebRTC, whose handshake can be fingerprinted, and China has already blocked it.
     - WebTunnel (this guide): needs a VPS, a domain, and a TLS certificate, disguises itself as HTTPS, and is the hardest to block on heavily censored networks.
     - [Tor relays](/join/setup-tor-relay/): carry the Tor network's bandwidth and add to its diversity; a relay is not a bridge.
 
@@ -243,9 +243,9 @@ The compose file keeps the bridge itself updated. System-level Docker, nginx, an
 
 ## Related Reading
 
-- [Why networked freedom matters](docs:basics/internet-freedom/)
+- [Networked freedom in the Asia-Pacific](/about/internet-freedom/)
 - [What Is Tor?](docs:tools/what-is-tor/)
-- [Tor Snowflake](docs:tools/tor-snowflake/): a temporary bridge that runs in a browser tab
+- [Tor Snowflake](/join/tor-snowflake/): a temporary bridge that runs in a browser tab
 
 ## Other Ways to Get Involved
 

@@ -18,7 +18,7 @@
 
 ## 概念
 
-- [網路自由為什麼重要](https://anoni.net/docs/basics/internet-freedom/): 社群關注的核心議題入口，說明網路自由與大眾的關係。
+- [網路自由的三個面向](https://anoni.net/about/internet-freedom/): 社群關注的核心議題入口，說明網路自由與大眾的關係。
 - [匿名、隱私、假名、機密性的區別](https://anoni.net/docs/basics/anonymity-vs-privacy/): 釐清四個常被混用的概念，是選工具前的思考基礎。
 - [威脅模型](https://anoni.net/docs/basics/threat-model/): 先想清楚要防誰、保護什麼，再決定用哪些工具。
 - [Metadata 為什麼難隱藏](https://anoni.net/docs/basics/metadata/): 誰在何時跟誰連線這類 metadata，往往比內容更容易洩漏身分。
@@ -26,16 +26,16 @@
 
 ## 工具
 
-- [什麼是匿名網路](https://anoni.net/docs/tools/what-is-anonymity-network/): 匿名網路的整體概念與運作方式。
+- [匿名網路](https://anoni.net/about/anonymity-network/): 匿名網路的整體概念與運作方式。
 - [什麼是 Tor](https://anoni.net/docs/tools/what-is-tor/): Tor 的運作原理、用途與常見誤解。
 - [什麼是 Tails](https://anoni.net/docs/tools/what-is-tails/): 從 USB 開機、預設走 Tor、關機後不留痕跡的可攜式作業系統。
-- [什麼是 OONI](https://anoni.net/docs/tools/what-is-ooni/): 量測網路審查與封鎖的開源工具。
-- [Tor Snowflake 橋接](https://anoni.net/docs/tools/tor-snowflake/): 開一個瀏覽器分頁就能幫受審查地區的人連上 Tor，台灣門檻最低的貢獻方式。
+- [什麼是 OONI](https://anoni.net/projects/asn-coverage/what-is-ooni/): 量測網路審查與封鎖的開源工具。
+- [Tor Snowflake 橋接](https://anoni.net/join/tor-snowflake/): 開一個瀏覽器分頁就能幫受審查地區的人連上 Tor，台灣門檻最低的貢獻方式。
 - [OnionShare](https://anoni.net/docs/tools/onionshare/): 透過 Tor 起臨時 onion service，匿名傳檔、收檔、架站、聊天。
 - [Tor Browser 進階設定](https://anoni.net/docs/tools/tor-browser-advanced/): 安全層級、橋接、隔離分頁等進階設定。
-- [匿名作業系統比較](https://anoni.net/docs/tools/tails-vs-whonix-vs-qubes/): Tails、Whonix、Qubes 的取捨與適用情境。
+- [匿名作業系統比較](https://anoni.net/articles/tails-vs-whonix-vs-qubes/): Tails、Whonix、Qubes 的取捨與適用情境。
 - [匿名通訊工具比較](https://anoni.net/docs/tools/messaging-comparison/): 常見即時通訊工具在匿名與隱私上的差異。
-- [OONI Run v2 操作說明](https://anoni.net/docs/tools/ooni-run-v2/): 用 OONI Run v2 設計與分享網路檢測任務。
+- [OONI Run v2 操作說明](https://anoni.net/projects/asn-coverage/ooni-run-v2/): 用 OONI Run v2 設計與分享網路檢測任務。
 - [什麼是 CryptPad](https://anoni.net/docs/tools/what-is-cryptpad/): 端對端加密的線上協作工具。
 - [密碼管理器入門](https://anoni.net/docs/tools/password-manager/): 為什麼要用密碼管理器，怎麼開始。
 - [加密貨幣隱私光譜](https://anoni.net/docs/tools/crypto-privacy-spectrum/): 不同加密貨幣在隱私保護上的光譜與落差。

@@ -66,7 +66,7 @@ Unredacted 引用的那段用户留言格外少见，身处审查环境的人多
 
 anoni.net 社区通过 [Tor 中继节点观测](/projects/pulse/)追踪台湾 Tor 中继节点的数量与分布。截至 2026-05-31，Onionoo（Tor 官方的中继数据查询服务）的数据里，位于台湾、正在运行的中继节点有 12 个，其中带 Exit 标记的只有 3 个。Unredacted 一个组织就运行 123 个出口节点，30 天承载近 300 TiB 流量，台湾全境的出口节点数量还不到他们的 3%。最新的数字见 [Tor 中继节点观测](/projects/pulse/)，页面上的数据持续更新。台湾各 ASN 的 OONI 观测覆盖率另见 [ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)。
 
-中文的抗审查资源相对稀缺，anoni.net 的工作之一就是补齐中文资源，包括[什么是 Tor](docs:tools/what-is-tor/)、[Tor Snowflake](docs:tools/tor-snowflake/)、[什么是 OONI](docs:tools/what-is-ooni/) 等基础文档，方向与 Unredacted Education 相同。
+中文的抗审查资源相对稀缺，anoni.net 的工作之一就是补齐中文资源，包括[什么是 Tor](docs:tools/what-is-tor/)、[Tor Snowflake](/join/tor-snowflake/)、[什么是 OONI](/projects/asn-coverage/what-is-ooni/) 等基础文档，方向与 Unredacted Education 相同。
 
 ## GreenWare 在台湾的可行性
 
@@ -76,14 +76,14 @@ Unredacted 用 400W 运行 123 个出口节点。以台湾一般工商业电价�
 
 Tor Relay 校园建立是 anoni.net 2026 年的三大主题之一，社区正把校园架设的经验整理成 SOP（见 [Tor Relay 校园建立研究专题](/join/relay-on-campus/)与[台师大架设 Tor Relay 的经验](/updates/2025/12/ntnu-nz/)）。之后评估架设方案的学校，可以参考 Unredacted 在 GreenWare 上的工程做法，先用 PoE 供电的 Raspberry Pi 5 试做一台 middle relay，运行稳定之后再考虑出口节点与机箱密度。
 
-个人或小团体可以从 Snowflake proxy 开始（浏览器扩展或 Docker），几乎没有电费负担，是参与抗审查基础设施门槛最低的方式（见 [Tor Snowflake](docs:tools/tor-snowflake/)）。
+个人或小团体可以从 Snowflake proxy 开始（浏览器扩展或 Docker），几乎没有电费负担，是参与抗审查基础设施门槛最低的方式（见 [Tor Snowflake](/join/tor-snowflake/)）。
 
 ## 参与方式
 
 想为审查地区的人多维持一条对外的路，可以从下面几项开始：
 
 - **了解 Unredacted**：到 [unredacted.org](https://unredacted.org/) 查看服务与透明度信息，再决定是否通过官方渠道支持服务器、带宽与人力成本。
-- **运行 Snowflake**：门槛最低的参与方式，用浏览器扩展或 Docker 即可运行（见 [Tor Snowflake](docs:tools/tor-snowflake/)）。
+- **运行 Snowflake**：门槛最低的参与方式，用浏览器扩展或 Docker 即可运行（见 [Tor Snowflake](/join/tor-snowflake/)）。
 - **架设 Tor relay 或 bridge**：需要稳定的网络与一些运维时间，步骤见 [Tor Relay 架设指南](/join/setup-tor-relay/)与 [Tor WebTunnel 网桥架设指南](/join/setup-tor-webtunnel/)。
 - **校园 Tor Relay**：在大专院校工作或就读的人，可以从 [Tor Relay 校园建立研究专题](/join/relay-on-campus/)开始评估。
 - **加入社区讨论**：在 Matrix 与其他社区成员交流经验，入口见[参与](/join/)，其他联系渠道见[持续关注](/contact/)。
@@ -91,7 +91,7 @@ Tor Relay 校园建立是 anoni.net 2026 年的三大主题之一，社区正把
 ## 相关阅读
 
 - [什么是 Tor](docs:tools/what-is-tor/)
-- [什么是 OONI](docs:tools/what-is-ooni/)
+- [什么是 OONI](/projects/asn-coverage/what-is-ooni/)
 - [伊朗断网后涌进社区 Tor WebTunnel 网桥的流量](/updates/2026/05/iran-blackout-webtunnel/)
 - [台师大架设 Tor Relay 的经验](/updates/2025/12/ntnu-nz/)
 - [Tor 中继节点观测](/projects/pulse/)

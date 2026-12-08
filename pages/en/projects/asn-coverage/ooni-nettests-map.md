@@ -122,12 +122,12 @@ Directory names on S3 are written differently from the test name field (`test_na
 
 Taiwan's observations concentrate on `web_connectivity`, with small sample sizes for everything else. For widening local coverage, `tor` and `dnscheck` sit closest to our existing themes.
 
-If OONI itself is new to you, start with [What is OONI?](docs:tools/what-is-ooni/). To run a specific nettest, choose which nettests to enable in the settings of [OONI Probe](https://ooni.org/install/) on desktop or mobile. To invite others to measure a fixed list of URLs, create a shareable link with [OONI Run v2](docs:tools/ooni-run-v2/). The link ID we currently maintain is `10328`.
+If OONI itself is new to you, start with [What is OONI?](/projects/asn-coverage/what-is-ooni/). To run a specific nettest, choose which nettests to enable in the settings of [OONI Probe](https://ooni.org/install/) on desktop or mobile. To invite others to measure a fixed list of URLs, create a shareable link with [OONI Run v2](/projects/asn-coverage/ooni-run-v2/). The link ID we currently maintain is `10328`.
 
 ## Related reading
 
 - [The Structure of an OONI Measurement](/projects/asn-coverage/ooni-data-format/): the fields that make up an OONI measurement, and how to read them
 - [OONI Blocking Verdicts](/projects/asn-coverage/ooni-blocking-determination/): how OONI determines that a website is blocked
 - [ASN Observation Data Retrieval and Analysis](/projects/asn-coverage/howto/): the retrieval path for observation data, and how to analyse it
-- [OONI Run v2 for regional measurement](docs:tools/ooni-run-v2/): creating and sharing a test link
+- [OONI Run v2 for regional measurement](/projects/asn-coverage/ooni-run-v2/): creating and sharing a test link
 - [Maintaining the OONI Test List](/join/ooni-test-list/): the list of websites that OONI Probe measures against

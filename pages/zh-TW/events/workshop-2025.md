@@ -15,7 +15,7 @@ description: 2025 年 8 月 9 日到 10 日在國立臺灣科技大學舉辦的�
 
     工作坊已經結束，頁面保留當時公布的議程。各場次的共筆可以從議程表的「共筆」連結閱讀，活動之後的整理見[2025/08 專案進度更新](/updates/2025/09/updates-202508/)。
 
-匿名網路社群 anoni.net 負責技術支援與實作引導，介紹 [Tor](docs:tools/what-is-tor/)、[Tails](docs:tools/what-is-tails/)、[OONI](docs:tools/what-is-ooni/) 等開源匿名網路工具，帶參與者準備第二台安全裝置、以匿名方式連線，並實際測量網路審查。
+匿名網路社群 anoni.net 負責技術支援與實作引導，介紹 [Tor](docs:tools/what-is-tor/)、[Tails](docs:tools/what-is-tails/)、[OONI](/projects/asn-coverage/what-is-ooni/) 等開源匿名網路工具，帶參與者準備第二台安全裝置、以匿名方式連線，並實際測量網路審查。
 
 ## 工作坊的學習內容
 
@@ -24,7 +24,7 @@ description: 2025 年 8 月 9 日到 10 日在國立臺灣科技大學舉辦的�
 - 用 Tor 網路匿名瀏覽
 - 以 Tails 與 USB 隨身碟建立**第二工作環境**，不在使用的電腦上留下紀錄
 - 基礎的威脅模型評估，包含認識對手、評估風險與對應的行動
-- 在網路受到審查的國家或環境，用橋接（bridge）與 [Snowflake](docs:tools/tor-snowflake/) 連上 Tor
+- 在網路受到審查的國家或環境，用橋接（bridge）與 [Snowflake](docs:tools/tor-browser-advanced/#連線Connection-Assist-與橋接) 連上 Tor
 
 ### 實作與工具
 

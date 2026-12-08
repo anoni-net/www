@@ -62,7 +62,7 @@ Messages like the one Unredacted quotes are rare, because people living under ce
 
 The anoni.net community tracks the number and distribution of Tor relays in Taiwan through [Tor Relay Watch](/projects/pulse/). As of 2026-05-31, Onionoo (the Tor Project's relay data service) listed 12 running relays in Taiwan, only 3 of them with the Exit flag. A single organization, Unredacted, runs 123 exit relays and carried nearly 300 TiB in 30 days; Taiwan's nationwide exit count is under 3% of theirs. For the latest numbers, see [Tor Relay Watch](/projects/pulse/), which is updated continuously. How well OONI measurements cover Taiwan's networks is tracked on the [OONI Coverage](/projects/asn-coverage/) page.
 
-Circumvention resources written in Chinese are comparatively scarce. Part of anoni.net's work is filling that gap with Chinese-language documentation such as [What Is Tor?](docs:tools/what-is-tor/), [Tor Snowflake](docs:tools/tor-snowflake/) and [What Is OONI?](docs:tools/what-is-ooni/), the same direction Unredacted Education takes.
+Circumvention resources written in Chinese are comparatively scarce. Part of anoni.net's work is filling that gap with Chinese-language documentation such as [What Is Tor?](docs:tools/what-is-tor/), [Tor Snowflake](/join/tor-snowflake/) and [What Is OONI?](/projects/asn-coverage/what-is-ooni/), the same direction Unredacted Education takes.
 
 ## GreenWare's Feasibility in Taiwan
 
@@ -72,14 +72,14 @@ Scaling up depends on hardware design. Maker communities in Taiwan know the Rasp
 
 Campus Tor relays are one of anoni.net's three focus areas for 2026, and the community is turning campus deployment experience into a standard operating procedure (see the [Tor Relays on Campus Track](/join/relay-on-campus/) and the [account of setting up a Tor relay at NTNU](/updates/2025/12/ntnu-nz/)). Schools assessing a deployment can use Unredacted's GreenWare engineering as a reference point: start with a single PoE-powered Raspberry Pi 5 as a middle relay, and consider exits and chassis density once it runs stably.
 
-Individuals and small groups can start with a Snowflake proxy (a browser extension or Docker), which costs almost nothing in electricity and is the lowest-barrier way into circumvention infrastructure (see [Tor Snowflake](docs:tools/tor-snowflake/)).
+Individuals and small groups can start with a Snowflake proxy (a browser extension or Docker), which costs almost nothing in electricity and is the lowest-barrier way into circumvention infrastructure (see [Tor Snowflake](/join/tor-snowflake/)).
 
 ## Ways to Take Part
 
 To help keep another route open for people in censored regions, start with any of these:
 
 - **Learn about Unredacted**: visit [unredacted.org](https://unredacted.org/) for their services and transparency information, then decide whether to support their servers, bandwidth and staffing through their official channels.
-- **Run Snowflake**: the lowest-barrier contribution, run from a browser extension or Docker (see [Tor Snowflake](docs:tools/tor-snowflake/)).
+- **Run Snowflake**: the lowest-barrier contribution, run from a browser extension or Docker (see [Tor Snowflake](/join/tor-snowflake/)).
 - **Run a Tor relay or bridge**: this needs a steady network and some operating time. The steps are in the [Tor Relay Setup Guide](/join/setup-tor-relay/) and the [Tor WebTunnel Bridge Setup Guide](/join/setup-tor-webtunnel/).
 - **Campus Tor relays**: if you work or study at a college or university, start your assessment from the [Tor Relays on Campus Track](/join/relay-on-campus/).
 - **Join the community discussion**: trade notes with other members over Matrix. The entry point is on [Take part](/join/), and other channels are on [Stay informed](/contact/).
@@ -87,7 +87,7 @@ To help keep another route open for people in censored regions, start with any o
 ## Related Reading
 
 - [What Is Tor?](docs:tools/what-is-tor/)
-- [What Is OONI?](docs:tools/what-is-ooni/)
+- [What Is OONI?](/projects/asn-coverage/what-is-ooni/)
 - [Traffic through our community's Tor WebTunnel bridge after Iran's 80-day blackout](/updates/2026/05/iran-blackout-webtunnel/)
 - [Setting up a Tor relay at NTNU](/updates/2025/12/ntnu-nz/)
 - [Tor Relay Watch](/projects/pulse/)

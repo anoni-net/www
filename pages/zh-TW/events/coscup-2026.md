@@ -7,7 +7,7 @@ description: 匿名網路社群 anoni.net 2026 年 8 月 8、9 日在 COSCUP 202
 
 記者需要保護消息來源，公民團體需要保護成員與捐款人，開發者想確認手上的工具能抵擋監控。也有一般人被詐騙簡訊與廣告追蹤困擾，想多掌握自己的資料。四種需求牽涉同一組風險，包括通訊遭攔截、身分被追蹤，以及從一筆轉帳的時間與金額反推出整張關係網。組織的成員名單與金流，也可能在當事人不知情時曝光。
 
-匿名網路社群 anoni.net 在 COSCUP 2026 開設兩天的社群議程軌，內容來自社群這一年在 [Tor](docs:tools/what-is-tor/)、[Tails](docs:tools/what-is-tails/)、[OONI](docs:tools/what-is-ooni/)、個人隱私與匿名支付的實作經驗。議程從網路與審查的運作原理開始，涵蓋開源隱私工具的實際運用、校園 Tor 節點、瀏覽器追蹤、健保資料庫的個資權利，以及與 ETHTaipei 合辦的匿名支付場。前三場導論由社群成員主講，其餘為邀請、合辦與錄取議程。
+匿名網路社群 anoni.net 在 COSCUP 2026 開設兩天的社群議程軌，內容來自社群這一年在 [Tor](docs:tools/what-is-tor/)、[Tails](docs:tools/what-is-tails/)、[OONI](/projects/asn-coverage/what-is-ooni/)、個人隱私與匿名支付的實作經驗。議程從網路與審查的運作原理開始，涵蓋開源隱私工具的實際運用、校園 Tor 節點、瀏覽器追蹤、健保資料庫的個資權利，以及與 ETHTaipei 合辦的匿名支付場。前三場導論由社群成員主講，其餘為邀請、合辦與錄取議程。
 
 !!! info "活動資訊"
 

@@ -1,86 +1,52 @@
 ---
-title: 网络自由为什么重要
-description: 从亚洲语境理解网络审查、监控与平台压力，以及 OONI 观测与 Tor 匿名连线能扮演的角色。
+title: 亚洲的网络自由
+description: 从亚洲的语境理解网络审查、监控与平台压力，以及 OONI 观测与 Tor 匿名连接能起到的作用。
 ---
 
-在这里，**网络自由**关注人们能否在免于不当干预的情况下取得信息、表达意见，以及选择自己信任的工具与连线方式。它与「匿名、隐私、规避审查」常一起出现，但侧重点不同，可先对照阅读[什么是匿名网络？](/about/anonymity-network/)。
+**网络自由**关注人们能否免于不当干预地获取信息、表达意见，以及选择自己信任的工具与连接方式。它常与匿名、隐私、规避审查一起出现，侧重点不同，可以对照阅读[匿名网络](/about/anonymity-network/)。
 
 !!! info "关于 anoni.net"
 
-    本站由 anoni.net 编写，社区基地在台湾。本页讨论网络自由的普遍性问题，台湾会作为其中一个例子出现。其他地区（中国大陆、香港、星马、海外华人）的具体环境差异需要读者结合自身脉络判断。
+    匿名网络社区 anoni.net 的基地在台湾。本页讨论网络自由的普遍问题，台湾是其中一个例子。其他地区（中国大陆、香港、新马、海外华人）的具体环境差异，需要读者结合自身的处境判断。
 
-除了政府封锁与大规模监控，跨境平台规则、账号处置、算法可见度与数据留存，也会塑造谁能说话、谁能被看见。多地的诽谤、国安或信息治理相关法规争议，会带来制度性的寒蝉效应。对想要参与公共讨论的人而言，这些因素会直接影响「网络自由是否稳固」。
+除了政府封锁与大规模监控，跨境平台的规则、账号处置、算法决定的可见度与数据留存，也会影响谁能说话、谁能被看见。多地的诽谤、国安或信息治理法规争议，会带来制度性的寒蝉效应。对想参与公共讨论的人而言，这些因素直接影响网络自由是否稳固。
 
-以下先以东亚、东南亚为例，说明几种常见的压力模式。细节与新闻案例会随时间改变，建议搭配 [Freedom on the Net](https://freedomhouse.org/explore-the-map) 国别页与本地报导交叉阅读。
+下面以东亚、东南亚为例，说明几种常见的压力模式。细节与新闻案例会随时间改变，建议搭配 Freedom House 的 [Freedom on the Net](https://freedomhouse.org/explore-the-map) 国别页与本地报道交叉阅读。
 
 ## 东亚
 
-中国的「长城防火墙[^1]」长期过滤大量国际网站与服务，并对境内平台内容进行政治、宗教与社会议题上的审查。朝鲜则将一般民众与全球互联网几乎隔绝，仅能使用国家管控下的内部网络「光明网[^2]」。香港则在 2020 年《国安法》生效后出现具体的网站封锁，警方依《国安法》第 43 条要求 ISP 以 DNS 篡改封锁 HKChronicles（香港编年史）、Hong Kong Watch 等网站，2024 年《维护国家安全条例》（基本法 23 条立法）进一步扩大调查与下架权限[^hk]。
+中国的「长城防火墙[^1]」长期过滤大量国际网站与服务，并审查境内平台上政治、宗教与社会议题的内容。朝鲜将一般民众与全球互联网几乎隔绝，只能使用国家管控的内部网络「光明网[^2]」。香港在 2020 年《国安法》生效后出现具体的网站封锁，警方依《国安法》第 43 条要求 ISP 以篡改 DNS 的方式封锁 HKChronicles（香港编年史）、Hong Kong Watch 等网站，2024 年的《维护国家安全条例》（基本法 23 条立法）进一步扩大调查与下架的权限[^hk]。
 
-2025 年 9 月，大量长城防火墙内部数据外流（约 500GB 到 600GB，来自承包商 Geedge Networks 与中国科学院信息工程研究所旗下的 MESA Lab），文件显示这套审查与监控技术已向外输出，至少涵盖哈萨克斯坦、埃塞俄比亚、缅甸、巴基斯坦等国，并提及另一个未具名国家[^11]。这让「把审查系统当产品输出」从外界推测，变成有内部文件层级的佐证。
+2025 年 9 月，大量长城防火墙的内部数据外流，规模约 500GB 到 600GB，来自承包商 Geedge Networks 与中国科学院信息工程研究所旗下的 MESA Lab。文件显示这套审查与监控技术已向外输出，至少包括哈萨克斯坦、埃塞俄比亚、缅甸、巴基斯坦，并提到另一个未具名的国家[^11]，外界长期推测的「把审查系统当产品输出」第一次有了内部文件层级的佐证。
 
-区域内各地的开放程度差异很大。即使是相对开放的地区（如台湾[^10]），也面对跨境平台治理、信息安全与政治性操纵的讨论，以及对新闻与倡议工作者的法律与舆论压力。各国分数与叙事会随调查年度更新，建议用 Freedom House 互动地图逐国查阅。
+区域内各地的开放程度差异很大。即使是相对开放的地区（例如台湾[^10]），也面对跨境平台治理、信息安全与政治操纵的讨论，新闻与倡议工作者也承受法律与舆论的压力。各国的分数与叙述会随调查年度更新，建议用 Freedom House 的互动地图逐国查阅。
 
 !!! note "香港读者请注意"
 
-    上面「相对开放的地区」这个框架不适用于香港。香港在 2020 年《国安法》生效后已从「相对开放」进入有具体法律后果与个案的阶段，阅读本站其他文章、评估自身威胁模型时，不要把「目前还相对宽松」的假设套用到香港的处境。
-
-<figure markdown="span">
-    <a href="https://freedomhouse.org/explore-the-map" target="_blank">
-        <img src="../../assets/images/freedom_house_explore_the_map.png"
-            alt="Freedom House Freedom on the Net 互动地图"
-            title="Freedom House Freedom on the Net 互动地图"
-            style="border-radius: 10px;border:1px solid hsl(0, 0%, 100%);">
-    </a>
-    <figcaption>Freedom House「Freedom on the Net」互动地图（各国分数随年度报告更新，画面为站内示意截图）</figcaption>
-</figure>
+    上面「相对开放的地区」这个框架不适用于香港。香港在 2020 年《国安法》生效后已经进入有具体法律后果与个案的阶段，阅读社区首页与文档站的其他文章、评估自身的威胁模型时，不要把「目前还相对宽松」的假设套用到香港的处境。
 
 ## 东南亚
 
-越南政府曾要求国际平台配合下架政治性批评内容[^3]。印尼对特定类别网站采取封锁或限制[^4]。马来西亚曾出现针对调查报导媒体与博客的封锁[^5]。菲律宾对独立新闻媒体的撤照与施压，长期压缩新闻自由空间[^6]。泰国对皇室相关言论的刑事追诉，长期影响线上表意空间[^7]。
+越南政府曾要求国际平台配合下架政治批评内容[^3]。印尼对特定类别的网站采取封锁或限制[^4]。马来西亚曾封锁调查报道媒体与博客[^5]。菲律宾对独立新闻媒体撤照与施压，长期压缩新闻自由的空间[^6]。泰国对皇室相关言论的刑事追诉，长期影响网上的表达空间[^7]。
 
-缅甸在 2021 年政变后反复断网、封锁社区与镇压独立媒体[^8][^9]，是「冲突与戒严情境下网络成为战场」的极端例子。
+缅甸在 2021 年政变后反复断网、封锁社交媒体、镇压独立媒体[^8][^9]，是冲突与戒严情境下网络成为战场的极端例子。
 
-除了封锁网站，管制也延伸到工具与用户本身。印尼自 2026 年 3 月起，率先在东南亚禁止未满 16 岁者使用社交媒体[^12]。缅甸则在 2025 年通过网络安全法（Cybersecurity Law），把未经许可提供 VPN 服务入罪[^13]。
+管制也从网站延伸到工具与用户本身。印尼自 2026 年 3 月起，在东南亚率先禁止未满 16 岁者使用社交媒体[^12]。缅甸在 2025 年通过网络安全法（Cybersecurity Law），未经许可提供 VPN 服务即属犯罪[^13]。
 
-## 观测与匿名连线
+## 观测与匿名连接
 
-亚太地区的封锁与干预，需要可被验证的公开纪录。[OONI](https://ooni.org/) 透过志工与探测数据，让特定网络与规避工具的可及性以图表与开放数据呈现。下方截图为历史区间范例，实际曲线与国家筛选请以 [OONI Explorer](https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW) 为准。
+亚太地区的封锁与干预，需要可以验证的公开记录。[OONI](https://ooni.org/) 通过志愿者的探测，把特定网络与规避工具的可及性整理成图表与开放数据，例如 OONI Explorer 上[中国、香港、台湾的规避工具观测](https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW)。
 
-<figure markdown="span">
-    <a href="https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW" target="_blank">
-        <img src="../../assets/images/ooni_chart_circumvention.png"
-            alt="OONI Explorer：规避工具观测（CN, HK, TW 范例）"
-            title="OONI Explorer：规避工具观测（CN, HK, TW 范例）"
-            style="border-radius: 10px;border:1px solid hsl(0, 0%, 100%);">
-    </a>
-    <figcaption>OONI Explorer：规避工具观测（画面为站内保留之示意截图，区间与数据以网站为准）</figcaption>
-</figure>
+[Tor](https://www.torproject.org/) 通过多层路由与中继网络，协助使用者在高风险环境下维持匿名与连接。Tor 中继是去中心化、由志愿者维护的基础设施，可以在 Tor Metrics 逐国查询分布，例如社区所在的[台湾的节点列表](https://metrics.torproject.org/rs.html#search/country:tw)，其他国家或地区可以在同一个界面切换。
 
-[Tor](https://www.torproject.org/) 则透过多层路由与中继网络，协助使用者在高风险环境下维持匿名与连线。Tor 中继是去中心化的志愿基础建设，可从 Tor Metrics 逐国查询分布状况。下图是台湾节点分布范例（anoni.net 社区所在地），其他国家或地区可在同一界面切换查看。
+执行 OONI 测试、架设 Tor 中继，或协助翻译与教学，都在具体支撑网络自由。在香港这类国安监控升高的地区，公开架设或宣传 Tor 中继的政治风险与台湾不同，参与前应依当地处境另外评估。遇到封锁时的确认与绕过方式，见文档站的[网络封锁的手法与绕过方式](docs:basics/network-censorship/)。
 
-<figure markdown="span">
-    <a href="https://metrics.torproject.org/rs.html#search/country:tw" target="_blank">
-        <img src="../../assets/images/tor_relay_tw.png"
-            alt="Tor Metrics：台湾地区 Tor 中继与守护节点"
-            title="Tor Metrics：台湾地区 Tor 中继与守护节点"
-            style="border-radius: 10px;border:1px solid hsl(0, 0%, 0%);">
-    </a>
-    <figcaption>Tor Metrics：台湾地区中继与守护节点（画面随网络状态变动）</figcaption>
-</figure>
+## 相关阅读
 
-无论是执行 OONI 测试、架设 Tor 中继，或协助翻译与教学，都是在具体支撑网络自由。在香港这类国安监控升高的地区，公开架设或宣传 Tor 中继的政治风险与台湾不同，参与前应按在地处境分开评估。遇到封锁时的确认与绕过方式，见 [网络封锁的手法与绕过方式](docs:basics/network-censorship/)。你可以从下方项目列表挑一项开始。
-
-## <i data-icon="fontawesome-solid-diagram-project"></i> 下一步可参与的项目
-
-<div class="grid cards" markdown>
-
-- [<i data-icon="chat-question"></i> 什么是匿名网络？](/about/anonymity-network/)
-- [<i data-icon="access-point-network"></i> ASNs 自治网络观测数据分析](/projects/asn-coverage/asn-diversity/)
-- [<i data-icon="list-status"></i> OONI 网站检测列表](/join/ooni-test-list/)
-- [<i data-icon="translate-variant"></i> 中文化与文件翻译](docs:community/i18n/)
-
-</div>
+- [匿名网络](/about/anonymity-network/)：匿名、隐私、规避审查的关系，以及工具的四个层次
+- [ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)：台湾各 ASN 的 OONI 观测覆盖率分析
+- [OONI 网站检测清单的维护](/join/ooni-test-list/)：OONI Probe 检测网站时依据的清单与维护方式
+- [中文化与文档翻译](docs:community/i18n/)：参与文档站的翻译
 
 [^1]: [4所大学团队每日测试4亿个网域研究「防火长城」，发现有31万个网域被挡下、部分的封锁只是「意外」](https://www.thenewslens.com/article/153597) - TNL The News Lens 关键评论网
 [^2]: [光明网 (朝鲜)：朝鲜国家管控的内部网络](https://zh.wikipedia.org/zh-cn/%E5%85%89%E6%98%8E%E7%BD%91_%28%E6%9C%9D%E9%B2%9C%29) - 维基百科，自由的百科全书

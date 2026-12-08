@@ -141,7 +141,7 @@ OONI 在 2025 年 2 月發表 [Probe Security Without Identification](https://oo
 
 - [OONI 錯誤量測的辨識方法與匿名憑證](/articles/ooni-faulty-measurements/)
 - [零知識身分驗證與支付](/articles/zk-identity-payments/)
-- [什麼是 OONI](docs:tools/what-is-ooni/)
+- [什麼是 OONI](/projects/asn-coverage/what-is-ooni/)
 - [Requirements for OONI's anonymous credentials](https://ooni.org/post/2025-requirements-for-oonis-anonymous-credentials/)
 
 [^1]: 伺服器需要分辨量測是否來自符合某些條件的 OONI Probe，同時又不能讓量測帶有可長期追蹤的固定身分。跨網路追蹤的風險在於同一個使用者在不同網路（例如家用 Wi‑Fi、公司網路、行動網路）都被認出是同一人，就可能被用來推回真實身分或行為軌跡。

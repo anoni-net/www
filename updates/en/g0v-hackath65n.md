@@ -49,8 +49,8 @@ Our annual terminology alignment is due. The existing Traditional Chinese transl
 
 <div class="grid cards" markdown>
 
-- [<i data-icon="fontawesome-regular-circle-question"></i> What is OONI?](docs:tools/what-is-ooni/)
-- [<i data-icon="fontawesome-regular-circle-question"></i> Why networked freedom matters](docs:basics/internet-freedom/)
+- [<i data-icon="fontawesome-regular-circle-question"></i> What is OONI?](/projects/asn-coverage/what-is-ooni/)
+- [<i data-icon="fontawesome-regular-circle-question"></i> Why networked freedom matters](/about/internet-freedom/)
 - [<i data-icon="octicons-mark-github-24"></i> Development environment setup](/join/dev-setup/)
 
 </div>

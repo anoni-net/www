@@ -8,7 +8,7 @@ date: 2026-06-02
 
 全世界的 OONI Run v2 累積產出 1,417 萬筆檢測，其中 72% 來自 3 條清單。佔比最高的幾條清單做法相同，每條只針對一個特定的審查或封鎖現象，由持續運行的測量後端定期執行、長期累積資料。我們普查了全部的 Run v2 檢測連結，量出集中的程度，也整理出這套做法對想做在地連線觀測的社群有哪些參考價值。
 
-OONI Run v2 讓任何人自行編一份網站清單、產生一條連結，其他人用 OONI Probe 開啟連結就會照清單測一輪，結果一律進入 OONI 的公開資料集（操作方式見文件站的 [OONI Run v2 操作說明](docs:tools/ooni-run-v2/)）。不必寫程式就能定義自己的觀測目標，但知道、用過的人不多，我們因此想盤點它實際的使用方式。
+OONI Run v2 讓任何人自行編一份網站清單、產生一條連結，其他人用 OONI Probe 開啟連結就會照清單測一輪，結果一律進入 OONI 的公開資料集（操作方式見文件站的 [OONI Run v2 操作說明](/projects/asn-coverage/ooni-run-v2/)）。不必寫程式就能定義自己的觀測目標，但知道、用過的人不多，我們因此想盤點它實際的使用方式。
 
 ## 普查方法
 
@@ -127,7 +127,7 @@ OONI 團隊與做資料分析的夥伴可以利用 aggregation API 的 `ooni_run
 
 ## 相關閱讀
 
-- [OONI Run v2 操作說明](docs:tools/ooni-run-v2/)
+- [OONI Run v2 操作說明](/projects/asn-coverage/ooni-run-v2/)
 - [OONI 觀測涵蓋率](/projects/asn-coverage/)
 - [ASN 多樣性與台灣的觀測缺口](/projects/asn-coverage/asn-diversity/)
 - [8/13 北部行動網路降速 30 分鐘的 OONI 量測紀錄](/articles/ooni-mobile-throttle-results/)

@@ -15,7 +15,7 @@ Journalists, civil society groups and human rights advocates work under the risk
 
     The workshop has ended, and this page keeps the agenda as it was published. Notes from each session are linked from the "note" tag in the agenda tables, and our follow-up after the event is in the [2025/08 Project Update](/updates/2025/09/updates-202508/).
 
-We, a community based in Taiwan, provided the technical support and hands-on guidance. The sessions introduced [Tor](docs:tools/what-is-tor/) (the onion routing network), [Tails](docs:tools/what-is-tails/) (an amnesic live operating system) and [OONI](docs:tools/what-is-ooni/) (the Open Observatory of Network Interference), and walked participants through preparing a second, secure device, connecting anonymously and measuring censorship themselves.
+We, a community based in Taiwan, provided the technical support and hands-on guidance. The sessions introduced [Tor](docs:tools/what-is-tor/) (the onion routing network), [Tails](docs:tools/what-is-tails/) (an amnesic live operating system) and [OONI](/projects/asn-coverage/what-is-ooni/) (the Open Observatory of Network Interference), and walked participants through preparing a second, secure device, connecting anonymously and measuring censorship themselves.
 
 ## Workshop topics
 
@@ -24,7 +24,7 @@ We, a community based in Taiwan, provided the technical support and hands-on gui
 - Anonymous browsing over the Tor network
 - A **second work environment** built with Tails on a USB drive, leaving no record on the computer it runs on
 - Basic threat modelling: your adversaries, the risks and the matching responses
-- Reaching Tor from censored countries or networks with bridges and [Snowflake](docs:tools/tor-snowflake/)
+- Reaching Tor from censored countries or networks with bridges and [Snowflake](docs:tools/tor-browser-advanced/#Bridges-for-where-Tor-is-blocked)
 
 ### Hands-on skills and tools
 

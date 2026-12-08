@@ -11,7 +11,7 @@ WebTunnel 把 Tor 流量包進一般的 HTTPS 連線，流量形態與瀏覽網�
 
     貢獻 Tor 網路的方式有三種，門檻與抗審查強度各不相同：
 
-    - [Tor Snowflake](docs:tools/tor-snowflake/)：開一個瀏覽器分頁就能執行的臨時橋接，門檻最低。Snowflake 走 WebRTC，握手特徵可能被指紋辨識，中國已有封鎖紀錄。
+    - [Tor Snowflake](/join/tor-snowflake/)：開一個瀏覽器分頁就能執行的臨時橋接，門檻最低。Snowflake 走 WebRTC，握手特徵可能被指紋辨識，中國已有封鎖紀錄。
     - WebTunnel（本頁）：需要 VPS、網域與 TLS 憑證，偽裝成 HTTPS，在重度審查的網路裡最難被封鎖。
     - [Tor 中繼節點](/join/setup-tor-relay/)：提供 Tor 網路的頻寬與節點多元性，不屬於橋接。
 
@@ -243,9 +243,9 @@ ufw status
 
 ## 相關閱讀
 
-- [網路自由為什麼重要](docs:basics/internet-freedom/)
+- [網路自由的三個面向](/about/internet-freedom/)
 - [什麼是 Tor](docs:tools/what-is-tor/)
-- [Tor Snowflake](docs:tools/tor-snowflake/)：開瀏覽器分頁就能執行的臨時橋接
+- [Tor Snowflake](/join/tor-snowflake/)：開瀏覽器分頁就能執行的臨時橋接
 
 ## 其他參與方式
 

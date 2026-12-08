@@ -11,7 +11,7 @@ WebTunnel 把 Tor 流量包进普通的 HTTPS 连接，流量形态与浏览网�
 
     为 Tor 网络出力的方式有三种，门槛与抗审查强度各不相同：
 
-    - [Tor Snowflake](docs:tools/tor-snowflake/)：开一个浏览器标签页就能运行的临时网桥，门槛最低。Snowflake 走 WebRTC，握手特征可能被指纹识别，中国已有封锁记录。
+    - [Tor Snowflake](/join/tor-snowflake/)：开一个浏览器标签页就能运行的临时网桥，门槛最低。Snowflake 走 WebRTC，握手特征可能被指纹识别，中国已有封锁记录。
     - WebTunnel（本页）：需要 VPS、域名与 TLS 证书，伪装成 HTTPS，在重度审查的网络里最难被封锁。
     - [Tor 中继节点](/join/setup-tor-relay/)：为 Tor 网络提供带宽与节点多样性，不属于网桥。
 
@@ -243,9 +243,9 @@ ufw status
 
 ## 相关阅读
 
-- [网络自由为什么重要](docs:basics/internet-freedom/)
+- [亚洲的网络自由](/about/internet-freedom/)
 - [什么是 Tor](docs:tools/what-is-tor/)
-- [Tor Snowflake](docs:tools/tor-snowflake/)：打开浏览器标签页就能运行的临时网桥
+- [Tor Snowflake](/join/tor-snowflake/)：打开浏览器标签页就能运行的临时网桥
 
 ## 其他参与方式
 

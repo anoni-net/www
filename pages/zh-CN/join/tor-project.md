@@ -29,7 +29,7 @@ Tor 的 GitLab 上有两百多个项目，活跃程度差异很大。2026 年 6 
 
 ### 技术主线
 
-- 抗审查的三种连接方式。WebTunnel 把网桥流量伪装成普通的 HTTPS，2025 年在俄罗斯是重要的规避工具。Snowflake 用志愿者浏览器的 WebRTC（浏览器之间建立实时连接的技术）当临时代理，目前稳定运作，介绍见 [Tor Snowflake 网桥](docs:tools/tor-snowflake/)。Conjure 利用 ISP 没有使用的地址空间，对抗审查者逐一列出已知代理 IP 再封锁的手法，官方规划从 2026 年起逐步推出[^9]。
+- 抗审查的三种连接方式。WebTunnel 把网桥流量伪装成普通的 HTTPS，2025 年在俄罗斯是重要的规避工具。Snowflake 用志愿者浏览器的 WebRTC（浏览器之间建立实时连接的技术）当临时代理，目前稳定运作，介绍见 [Tor Snowflake 网桥](/join/tor-snowflake/)。Conjure 利用 ISP 没有使用的地址空间，对抗审查者逐一列出已知代理 IP 再封锁的手法，官方规划从 2026 年起逐步推出[^9]。
 - Arti，用 Rust 重写的 Tor。客户端核心、circuit 与 Onion Service 已经稳定，relay 与 directory authority（维护中继名册的核心服务器）还在开发，官方没有承诺与旧版 C 实现功能一致的时程。
 - Counter Galois Onion（CGO），新的对称加密方式，修补旧加密可以被篡改、被用来追踪连接的弱点。目前在 Arti 里标为实验功能，测试完成后才会默认启用。
 - Android 版的 Tor VPN，底层使用 Arti，2025 年 9 月推出 beta 版，官方标明仍属实验、不适合高风险的情境。iOS 上仍然使用 Orbot。

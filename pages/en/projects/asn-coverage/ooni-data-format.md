@@ -9,7 +9,7 @@ We take apart a Web Connectivity (`web_connectivity`) measurement using two real
 
 !!! info "Source of the examples"
 
-    Both are public measurements produced by OONI Probe, OONI's measurement app, in Taiwan on 2026-08-04. For what OONI is and why it measures, see [What is OONI?](docs:tools/what-is-ooni/). You can look up the raw content on [OONI Explorer](https://explorer.ooni.org/).
+    Both are public measurements produced by OONI Probe, OONI's measurement app, in Taiwan on 2026-08-04. For what OONI is and why it measures, see [What is OONI?](/projects/asn-coverage/what-is-ooni/). You can look up the raw content on [OONI Explorer](https://explorer.ooni.org/).
 
     | | Passed | Flagged as anomalous |
     |---|---|---|
@@ -66,7 +66,7 @@ Envelope fields are identical across every nettest. These are the ones you reach
 
 !!! note "`probe_ip` fixed at `127.0.0.1`"
 
-    OONI deliberately does not collect the measurer's real IP, so `probe_ip` is hardcoded to the loopback address. Tracing a measurement back to its source can only rely on `probe_asn` plus timing. The same privacy boundary comes up in [OONI Run v2 for regional measurement](docs:tools/ooni-run-v2/), in the reminder to think about what you are asking helpers to run.
+    OONI deliberately does not collect the measurer's real IP, so `probe_ip` is hardcoded to the loopback address. Tracing a measurement back to its source can only rely on `probe_asn` plus timing. The same privacy boundary comes up in [OONI Run v2 for regional measurement](/projects/asn-coverage/ooni-run-v2/), in the reminder to think about what you are asking helpers to run.
 
 ## Verdict fields
 
