@@ -65,7 +65,7 @@ The fix that day landed in two layers. The nginx server sends `no-cache` for pag
 
 ## A Passkey with No Account and No Server
 
-A passkey is a key held on a device or in a password manager, unlocked with a fingerprint, a face or a PIN, and normally used for logging in. [The way the docs site uses it](docs:tools/what-is-passkey/) involves no login, no account and no server. It serves as the key to the reader's data, and the site has no way to learn whether a reader ever created one. A completed preparation checklist, a set of threat model answers and a handful of frequently used contacts are all encrypted and stored on the reader's own device.
+A passkey is a key held on a device or in a password manager, unlocked with a fingerprint, a face or a PIN, and normally used for logging in. [The way the docs site uses it](docs:utils/passkey/) involves no login, no account and no server. It serves as the key to the reader's data, and the site has no way to learn whether a reader ever created one. A completed preparation checklist, a set of threat model answers and a handful of frequently used contacts are all encrypted and stored on the reader's own device.
 
 The same passkey supports two mechanisms, which differ in how they work and in where they work.
 
