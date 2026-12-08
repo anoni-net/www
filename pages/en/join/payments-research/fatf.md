@@ -106,7 +106,7 @@ The FATF launched a project on unintended consequences in 2021, and the October 
 
 !!! tip ""
 
-    If your organization has had an account closed or a donation returned, see [Anonymous donation channels for advocacy organizations](docs:scenarios/nonprofit-anonymous-donation/) on our docs site, a legal and auditable way to receive donations that protects donors while keeping the organization accountable.
+    If your organization has had an account closed or a donation returned, see [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/) in this research track, a legal and auditable way to receive donations that protects donors while keeping the organization accountable.
 
 ### Privacy implications
 
@@ -168,7 +168,7 @@ For how Taiwan's anti-money laundering regime changed after the 2016 case agains
 ## Further reading
 
 - [Anonymous payments research track](/join/payments-research/)
-- [Taiwan's 2026 Virtual Asset Service Act](docs:regional/taiwan-vasp-2026/)
+- [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/)
 - [Why anonymous payments matter](docs:basics/payments-anonymity/)
 - [Translated reports and guidance](/library/)
 

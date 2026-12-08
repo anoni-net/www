@@ -51,7 +51,7 @@ SecureDrop、Signal、Tor 上的收件箱、PGP 公钥与邮件别名等收件�
 
 ### 在地脉络的审阅
 
-组织发表涉及台湾的报告、指南或倡议文章之前，社区可以从台湾的法规与平台环境审阅一次，例如适用哪些法条、用户实际在用哪些平台、用词读起来是否自然。社区整理的法规说明有[台湾个资法 2025 修法](docs:taiwan/pdpa-2025/)、[台湾 VASP 法 2026](docs:taiwan/vasp-2026/)、[揭弊者保护法的技术观察](docs:taiwan/whistleblower-law/)与[实名要求与数据市场](docs:taiwan/realname-data-market/)，都收在文档站的[在地脉络](docs:taiwan/)。
+组织发表涉及台湾的报告、指南或倡议文章之前，社区可以从台湾的法规与平台环境审阅一次，例如适用哪些法条、用户实际在用哪些平台、用词读起来是否自然。社区整理的法规说明有[台湾个资法 2025 修法](docs:taiwan/pdpa-2025/)、[台湾 VASP 法 2026](/join/payments-research/vasp/)、[揭弊者保护法的技术观察](docs:taiwan/whistleblower-law/)与[实名要求与数据市场](docs:taiwan/realname-data-market/)，都收在文档站的[在地脉络](docs:taiwan/)。
 
 涉及其他地区的稿件，社区能指出内容与我们追踪的公开资料有哪些出入，并标明那是二手信息。
 

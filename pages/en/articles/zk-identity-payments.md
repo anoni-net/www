@@ -110,15 +110,15 @@ The design is clean in theory, and the practical bottleneck is that the verifier
 
 ## Regulation in Taiwan and Hong Kong
 
-Taiwan's Virtual Asset Service Act passed its third reading in the Legislative Yuan on 30 June 2026. It pushes KYC and the Travel Rule down to the exchange level, and its commencement date will be set by the Executive Yuan after presidential promulgation. Local exchanges offering privacy features such as Monero or Zcash shielded transactions face clear regulatory pressure, and organizations accepting cryptocurrency donations have to weigh donor anonymity against accounting disclosure (the provisions and their effects are covered in [Taiwan's 2026 Virtual Asset Service Act](docs:regional/taiwan-vasp-2026/) on the docs site).
+Taiwan's Virtual Asset Service Act passed its third reading in the Legislative Yuan on 30 June 2026. It pushes KYC and the Travel Rule down to the exchange level, and its commencement date will be set by the Executive Yuan after presidential promulgation. Local exchanges offering privacy features such as Monero or Zcash shielded transactions face clear regulatory pressure, and organizations accepting cryptocurrency donations have to weigh donor anonymity against accounting disclosure (the provisions and their effects are covered in [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/) on the docs site).
 
-Hong Kong has licensed virtual asset trading platforms since June 2023, and privacy coins are in practice unlistable on licensed platforms. The larger risk for donation-funded advocacy there is that the purpose of the funds may itself be characterized as endangering national security, as the 612 Humanitarian Relief Fund case showed (see [Anonymous donation channels for advocacy organizations](docs:scenarios/nonprofit-anonymous-donation/)). Zero-knowledge identity can keep a donor's identity out of records that a national security investigation could later reach. It does nothing about how the purpose of the funds is characterized, and no amount of clean technology substitutes for a legal risk assessment.
+Hong Kong has licensed virtual asset trading platforms since June 2023, and privacy coins are in practice unlistable on licensed platforms. The larger risk for donation-funded advocacy there is that the purpose of the funds may itself be characterized as endangering national security, as the 612 Humanitarian Relief Fund case showed (see [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/)). Zero-knowledge identity can keep a donor's identity out of records that a national security investigation could later reach. It does nothing about how the purpose of the funds is characterized, and no amount of clean technology substitutes for a legal risk assessment.
 
 ## Related Reading
 
 - [Anonymous Payments Track](/join/payments-research/): the community's research on anonymous payment technology and regulation
 - [The cryptocurrency privacy spectrum](docs:tools/crypto-privacy-spectrum/): how much privacy different cryptocurrencies offer
-- [Anonymous donation channels for advocacy organizations](docs:scenarios/nonprofit-anonymous-donation/): practical arrangements for organizations and donors
+- [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/): practical arrangements for organizations and donors
 - [Post-Quantum Cryptography](/articles/post-quantum/): the migration timeline for elliptic-curve cryptography in the face of quantum computers
 
 [^1]: [Monero, Zcash and other privacy coins face delisting wave](https://www.coinspeaker.com/monero-xmr-zcash-zec-privacy-coins-delisting/), Coinspeaker

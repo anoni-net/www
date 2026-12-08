@@ -110,15 +110,15 @@ zk-SNARKs 的应用不限于支付，套到身份验证上，可以证明自己�
 
 ## 台湾与香港的法规环境
 
-台湾的《虚拟资产服务法》在 2026 年 6 月 30 日经立法院三读通过，把 KYC 与 Travel Rule 落实到交易所层级，施行日要等总统公布后由行政院另行指定。本地交易所提供 Monero、Zcash 屏蔽交易等隐私功能会面临明确的监管压力，收受加密货币捐款的组织也要在捐款人匿名与会计披露之间取舍（条文与影响见文档站的[台湾 VASP 法 2026](docs:taiwan/vasp-2026/)）。
+台湾的《虚拟资产服务法》在 2026 年 6 月 30 日经立法院三读通过，把 KYC 与 Travel Rule 落实到交易所层级，施行日要等总统公布后由行政院另行指定。本地交易所提供 Monero、Zcash 屏蔽交易等隐私功能会面临明确的监管压力，收受加密货币捐款的组织也要在捐款人匿名与会计披露之间取舍（条文与影响见文档站的[台湾 VASP 法 2026](/join/payments-research/vasp/)）。
 
-香港自 2023 年 6 月起实施虚拟资产交易平台（VATP）发牌制度，隐私币实务上无法在持牌平台上架。倡议捐款在香港更大的风险是资金用途本身可能被定性为危害国家安全，「612 人道支援基金」案就是一例（案情见[倡议组织的匿名捐款管道](docs:scenarios/nonprofit-anonymous-donation/)）。零知识身份验证可以让捐款人的身份不留在日后可能被调阅的记录里，但对资金用途本身的定性无能为力，技术再干净也无法取代法律风险评估。
+香港自 2023 年 6 月起实施虚拟资产交易平台（VATP）发牌制度，隐私币实务上无法在持牌平台上架。倡议捐款在香港更大的风险是资金用途本身可能被定性为危害国家安全，「612 人道支援基金」案就是一例（案情见[倡议组织的匿名捐款管道](/join/payments-research/nonprofit-donation/)）。零知识身份验证可以让捐款人的身份不留在日后可能被调阅的记录里，但对资金用途本身的定性无能为力，技术再干净也无法取代法律风险评估。
 
 ## 相关阅读
 
 - [匿名支付研究专题](/join/payments-research/)：社区追踪匿名支付技术与法规的研究方向
 - [加密货币的隐私光谱](docs:tools/crypto-privacy-spectrum/)：各种加密货币的隐私程度比较
-- [倡议组织的匿名捐款管道](docs:scenarios/nonprofit-anonymous-donation/)：组织与捐款人两端的实务做法
+- [倡议组织的匿名捐款管道](/join/payments-research/nonprofit-donation/)：组织与捐款人两端的实务做法
 - [后量子密码概观](/articles/post-quantum/)：椭圆曲线密码面对量子计算机的迁移时程
 
 [^1]: [Monero, Zcash and other privacy coins face delisting wave](https://www.coinspeaker.com/monero-xmr-zcash-zec-privacy-coins-delisting/) - Coinspeaker

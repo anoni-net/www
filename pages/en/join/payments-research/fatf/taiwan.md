@@ -110,7 +110,7 @@ Accounts are flagged when courts, prosecutors or police notify the bank for a cr
 
 Banks cut back on customers they see as high-risk to reduce their own risk (see ["The cost and who bears it" in our FATF overview](/join/payments-research/fatf/#The-cost-and-who-bears-it)), and Taiwan has no public statistics on how often civil society groups are affected. The 2024 national risk assessment rated civic associations, national religious foundations and social welfare foundations as higher risk, and medical, educational and cultural foundations as lower risk; it did not treat non-profits as a whole as high-risk. The 2019 evaluation report gives insufficient information on anonymous donations as the reason these three were singled out. When a bank asks for more documents or refuses service on the grounds that non-profits are higher risk, the assessment shows which category your group actually falls into. The authorities also encourage non-profits to handle funds through banks.
 
-Article 13 of the regulations governing deposit accounts and suspicious transactions lists the cases in which banks must refuse to open an account, including "other irregularities at account opening for which the customer cannot give a reasonable explanation", a clause that gives banks wide discretion. The Financial Supervisory Commission's simplified measures for low-risk customers state that before asking customers for information, banks "should not simply cite regulatory requirements or contract terms allowing them to terminate business or restrict transactions". Civil society groups whose account applications are refused or whose accounts are restricted can ask the bank to explain the basis, and can also see [Anonymous donation channels for advocacy organizations](docs:scenarios/nonprofit-anonymous-donation/) on our docs site.
+Article 13 of the regulations governing deposit accounts and suspicious transactions lists the cases in which banks must refuse to open an account, including "other irregularities at account opening for which the customer cannot give a reasonable explanation", a clause that gives banks wide discretion. The Financial Supervisory Commission's simplified measures for low-risk customers state that before asking customers for information, banks "should not simply cite regulatory requirements or contract terms allowing them to terminate business or restrict transactions". Civil society groups whose account applications are refused or whose accounts are restricted can ask the bank to explain the basis, and can also see [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/) on our docs site.
 
 In one case, fraudsters offered prize draws for small donations and had victims pay into a foundation's public donation account, and the foundation's head was referred to prosecutors. The Taipei District Prosecutors Office declined to prosecute, reasoning that the money had not been quickly withdrawn or moved on, unlike the accounts fraud rings use. The foundation had long warned against scams on its website and stated that it ran no prize draws. Groups with public donation accounts can reconcile them regularly and state on their websites how they accept donations, which makes misuse easier to explain.
 
@@ -190,8 +190,8 @@ The full text is in the [FATF Recommendations](https://www.fatf-gafi.org/en/publ
 
 - [FATF, the body that sets anti-money laundering standards](/join/payments-research/fatf/)
 - [Anonymous payments research track](/join/payments-research/)
-- [Taiwan's 2026 Virtual Asset Service Act](docs:regional/taiwan-vasp-2026/)
-- [Anonymous donation channels for advocacy organizations](docs:scenarios/nonprofit-anonymous-donation/)
+- [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/)
+- [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/)
 
 ## Sources
 

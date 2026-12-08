@@ -51,7 +51,7 @@ SecureDrop、Signal、Tor 上的收件箱、PGP 公鑰與郵件別名等收件�
 
 ### 在地脈絡的審閱
 
-組織發表涉及台灣的報告、指南或倡議文章之前，社群可以從台灣的法規與平台環境審閱一次，例如適用哪些法條、使用者實際在用哪些平台、用詞讀起來是否自然。社群整理的法規說明有[台灣個資法 2025 修法](docs:taiwan/pdpa-2025/)、[台灣 VASP 法 2026](docs:taiwan/vasp-2026/)、[揭弊者保護法的技術觀察](docs:taiwan/whistleblower-law/)與[實名要求與資料市場](docs:taiwan/realname-data-market/)，都收在文件站的[在地脈絡](docs:taiwan/)。
+組織發表涉及台灣的報告、指南或倡議文章之前，社群可以從台灣的法規與平台環境審閱一次，例如適用哪些法條、使用者實際在用哪些平台、用詞讀起來是否自然。社群整理的法規說明有[台灣個資法 2025 修法](docs:taiwan/pdpa-2025/)、[台灣 VASP 法 2026](/join/payments-research/vasp/)、[揭弊者保護法的技術觀察](docs:taiwan/whistleblower-law/)與[實名要求與資料市場](docs:taiwan/realname-data-market/)，都收在文件站的[在地脈絡](docs:taiwan/)。
 
 涉及其他地區的稿件，社群能指出內容與我們追蹤的公開資料有哪些出入，並標明那是二手資訊。
 
