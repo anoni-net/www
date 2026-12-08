@@ -17,6 +17,8 @@ OONI 的工作可以分成四塊。核心是 [OONI Probe](https://ooni.org/insta
 
 ## 運作方式
 
+![OONI 如何運作，透過比對網頁呈現來推測是否內容被干預](https://assets.anoni.net/www/docs-moved/how-ooni-works.svg){ .shot }
+
 一次檢測牽涉四個角色。Probe 在使用者的網路上連線，結果再跟外部網路的連線結果比對，從網頁呈現的差異推測內容是否遭到干預。
 
 - **Probe**：OONI 的檢測程式，檢測對象包含網站、通訊軟體連線、VPN 連線、連線效能等。
@@ -54,6 +56,8 @@ OONI 的定位跟 [Tor](docs:tools/what-is-tor/)、[Tails](docs:tools/what-is-ta
 
 OONI Probe 有[行動裝置版本](https://ooni.org/install/)（Android、iOS）、[桌面版本](https://ooni.org/install/)（Windows 64bit、macOS），以及沒有圖形介面的[命令列版本](https://ooni.org/install/cli)。
 
+![OONI 桌面程式操作頁面](https://assets.anoni.net/www/docs-moved/ooni_screen_desktop.png){ .shot }
+
 命令列版本用 `ooniprobe run` 執行所有檢測項目，也可以設定 cronjob（Linux 上的排程工具，讓指令定時自動執行），在空閒時間執行檢測：
 
 ``` bash
@@ -67,11 +71,15 @@ OONI Probe 有[行動裝置版本](https://ooni.org/install/)（Android、iOS）
 
 ## OONI Explorer 觀測資料
 
+![OONI Explorer 觀測資料網站（延遲一小時）](https://assets.anoni.net/www/docs-moved/ooni_explorer.png){ .shot }
+
 檢測結果會即時回傳到 OONI 的資料庫，可以在 [OONI Explorer](https://explorer.ooni.org/zh-Hant/chart/mat?probe_cc=TW&since=2024-10-01&until=2025-01-01&time_grain=day&axis_x=measurement_start_day&test_name=web_connectivity) 線上分析各地區的狀況與不同檢測項目的結果。要做更深入的交叉分析時，可以直接存取 [S3 儲存空間（Registry of Open Data on AWS）](https://registry.opendata.aws/ooni/)，下載延遲一小時的原始觀測資料。
 
 !!! info "依 ASN 分開檢視"
 
     在 OONI Explorer 的圖表把「縱軸」選成 ASN，就能分開檢視各 ASN 的觀測資料。
+
+    ![OONI Explorer 可將「縱軸」項目選成 ASN 篩選分離各 ASN 觀測資料狀況。](https://assets.anoni.net/www/docs-moved/ooni_explorer_asn.png){ .shot }
 
 ## 常見問題
 

@@ -17,6 +17,8 @@ OONI 的工作可以分成四块。核心是 [OONI Probe](https://ooni.org/insta
 
 ## 运作方式
 
+![OONI 如何运作，透过比对网页呈现来推测是否内容被干预](https://assets.anoni.net/www/docs-moved/how-ooni-works.svg){ .shot }
+
 一次检测涉及四个角色。Probe 在使用者的网络上连线，结果再跟外部网络的连线结果比对，从网页呈现的差异推测内容是否遭到干预。
 
 - **Probe**：OONI 的检测程序，检测对象包含网站、通讯软件连线、VPN 连线、连线效能等。
@@ -58,6 +60,8 @@ OONI 的定位跟 [Tor](docs:tools/what-is-tor/)、[Tails](docs:tools/what-is-ta
 
 OONI Probe 有[移动设备版本](https://ooni.org/install/)（Android、iOS）、[桌面版本](https://ooni.org/install/)（Windows 64bit、macOS），以及没有图形界面的[命令行版本](https://ooni.org/install/cli)。
 
+![OONI 桌面程序操作页面](https://assets.anoni.net/www/docs-moved/ooni_screen_desktop.png){ .shot }
+
 命令行版本用 `ooniprobe run` 执行所有检测项目，也可以设置 cronjob，在空闲时间执行检测：
 
 ``` bash
@@ -71,11 +75,15 @@ OONI Probe 有[移动设备版本](https://ooni.org/install/)（Android、iOS）
 
 ## OONI Explorer 观测数据
 
+![OONI Explorer 观测数据网站（延迟一小时）](https://assets.anoni.net/www/docs-moved/ooni_explorer.png){ .shot }
+
 检测结果会即时回传到 OONI 的数据库，可以在 [OONI Explorer](https://explorer.ooni.org/) 在线分析各地区的状况与不同检测项目的结果。要做更深入的交叉分析时，可以直接访问 [S3 存储空间（Registry of Open Data on AWS）](https://registry.opendata.aws/ooni/)，下载延迟一小时的原始观测数据。
 
 !!! info "按 ASN 分开查看"
 
     在 OONI Explorer 的图表把「纵轴」选成 ASN，就能分开查看各 ASN 的观测数据。
+
+    ![OONI Explorer 可将「纵轴」项目选成 ASN 筛选分离各 ASN 观测数据状况。](https://assets.anoni.net/www/docs-moved/ooni_explorer_asn.png){ .shot }
 
 ## 常见问题
 

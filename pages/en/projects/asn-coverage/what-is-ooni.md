@@ -17,6 +17,8 @@ Running measurements adds your own network's observations to the public dataset.
 
 ## How it works
 
+![How OONI works, comparing page responses to infer whether content was interfered with](https://assets.anoni.net/www/docs-moved/how-ooni-works.svg){ .shot }
+
 Each measurement involves four roles. A probe connects from the user's network, and the result is compared with a connection made from outside, so differences in the response point to interference.
 
 
@@ -61,6 +63,8 @@ OONI sits differently from [Tor](docs:tools/what-is-tor/) and [Tails](docs:tools
 
 OONI Probe is available for [mobile](https://ooni.org/install/) (Android, iOS), [desktop](https://ooni.org/install/) (Windows 64-bit, macOS), and as a [command-line tool](https://ooni.org/install/cli).
 
+![The OONI Probe desktop application](https://assets.anoni.net/www/docs-moved/ooni_screen_desktop.png){ .shot }
+
 
 On the command line, `ooniprobe run` executes all test suites. A cron job runs it automatically at quiet hours:
 
@@ -75,12 +79,16 @@ On the command line, `ooniprobe run` executes all test suites. A cron job runs i
 
 ## OONI Explorer
 
+![The OONI Explorer data site](https://assets.anoni.net/www/docs-moved/ooni_explorer.png){ .shot }
+
 
 Measurements go back to OONI's database and can be analyzed by region and by test through [OONI Explorer](https://explorer.ooni.org/). The raw data is also on [S3 through the Registry of Open Data on AWS](https://registry.opendata.aws/ooni/), about an hour behind, for deeper cross-analysis. Which one you want depends on whether the question calls for a quick look or a full dataset.
 
 !!! info "Breaking results out by ASN"
 
     Setting the vertical axis to ASN separates the observations by network.
+
+    ![OONI Explorer with the vertical axis set to ASN, separating observations by network](https://assets.anoni.net/www/docs-moved/ooni_explorer_asn.png){ .shot }
 
 
 ## Common questions

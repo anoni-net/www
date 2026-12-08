@@ -52,9 +52,15 @@ description: 匿名網路社群 anoni.net 理解的網路自由，包含連線�
 
     香港的起點跟台灣不一樣。香港在 2020 年後已經進入有具體法律後果與個案的階段，閱讀社群首頁與文件站的其他文章時，不要把「目前還相對寬鬆」的假設套到自己身上，威脅模型要依所在地區重新評估。
 
+[![Freedom House Freedom on the Net 互動地圖](https://assets.anoni.net/www/docs-moved/freedom_house_explore_the_map.png){ .shot }](https://freedomhouse.org/explore-the-map)
+
 近年的變化愈來愈具體。2025 年 InterSecLab 公布一份中國防火長城技術輸出的研究報告，社群完成中譯後在[網路自由小聚](/updates/2025/10/internetfreedom-oct2025/)分享，監控技術以容器化、產品化的方式對外輸出之後，過去給個人的資安建議需要重新檢視（中譯全文見[網路政變：InterSecLab 報告](/library/interseclab-network-coup/)）。2025 年 9 月又有大量防火長城的內部資料外流，規模約 500GB 到 600GB，來自承包商 Geedge Networks 與中國科學院信息工程研究所旗下的 MESA Lab。文件顯示這套技術已輸出到哈薩克、衣索比亞、緬甸、巴基斯坦，並提到另一個未具名的國家，外界長期推測的「把審查系統當產品輸出」第一次有了內部文件層級的佐證[^11]。
 
 亞太地區的封鎖與干預需要可以驗證的公開紀錄。OONI 透過志工的探測，把特定網路與規避工具的可及性整理成圖表與開放資料，例如 OONI Explorer 上[中國、香港、台灣的規避工具觀測](https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW)。台灣也已經有公開可見的 Tor 中繼與守護節點（見 [Tor Metrics 的台灣節點列表](https://metrics.torproject.org/rs.html#search/country:tw)），社群的 Tor Relay 校園建立就是要讓台灣有更多節點。
+
+[![OONI Explorer：規避工具觀測（CN, HK, TW 範例）](https://assets.anoni.net/www/docs-moved/ooni_chart_circumvention.png){ .shot }](https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW)
+
+[![Tor Metrics：臺灣地區 Tor 中繼與守護節點](https://assets.anoni.net/www/docs-moved/tor_relay_tw.png){ .shot }](https://metrics.torproject.org/rs.html#search/country:tw)
 
 ## 參與的起點
 

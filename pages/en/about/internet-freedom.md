@@ -31,6 +31,8 @@ Hong Kong's environment changed substantially after the 2020 National Security L
 
 Conditions across the region vary widely. Even in jurisdictions counted as relatively open (Taiwan being one Sinophone example[^10]), practitioners still face cross-border platform governance, information-security and political-influence operations, and legal and reputational pressure on journalism and advocacy. The Freedom House [Freedom on the Net](https://freedomhouse.org/explore-the-map) interactive map and country chapters are useful for year-on-year comparison.
 
+[![Freedom House — Freedom on the Net interactive map](https://assets.anoni.net/www/docs-moved/freedom_house_explore_the_map.png){ .shot }](https://freedomhouse.org/explore-the-map)
+
 ## Southeast Asia
 
 Vietnam has, over the past decade, escalated demands on international platforms to remove politically critical content, with parallel domestic enforcement against bloggers and journalists[^5]. Indonesia uses Permenkominfo 5/2020 and related rules to compel platform registration and content takedown, with periodic blocking of categories such as gaming, payment, and adult-content services[^6]. Malaysia has both blocked investigative reporting outlets and brought charges against bloggers; the regulatory regime around online content is in active flux[^7]. The Philippines, particularly during election periods, has seen sustained pressure on independent media and online speech, including the prolonged legal pursuit of Rappler[^8]. Thailand continues to enforce Section 112 of the criminal code (lèse-majesté), with very long sentences for online speech about the monarchy[^9].
@@ -43,7 +45,11 @@ These are not equivalent regimes. They sit on a spectrum, and movement on the sp
 
 Open, verifiable measurement makes regional framing concrete. [OONI](https://ooni.org/) runs volunteer-driven probes that expose website and circumvention-tool reachability as charts and open data. For one example, see the [circumvention-tool reachability chart for China, Hong Kong, and Taiwan](https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW) on OONI Explorer.
 
+[![OONI Explorer — circumvention tools (CN, HK, TW illustrative)](https://assets.anoni.net/www/docs-moved/ooni_chart_circumvention.png){ .shot }](https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW)
+
 [Tor](https://www.torproject.org/) provides anonymous, multi-hop routing and a relay-and-bridge network that helps users maintain connection in high-pressure environments. The relay network is a decentralized volunteer infrastructure, and Tor Metrics lists relays and guards by country, for example [the relays in Taiwan](https://metrics.torproject.org/rs.html#search/country:tw), where the community is based.
+
+[![Tor Metrics — Taiwan-region relays and guard nodes](https://assets.anoni.net/www/docs-moved/tor_relay_tw.png){ .shot }](https://metrics.torproject.org/rs.html#search/country:tw)
 
 Beyond consuming this data, anoni.net runs [Tor Relay Watch](/projects/pulse/) (Pulse) to track Tor relays in Taiwan and fourteen other regions, and [OONI Coverage](/projects/asn-coverage/) (ASN Coverage) to map how completely OONI measurements cover each network in the region. Both feed the cross-region comparisons being drafted for the [Regional Observatory](docs:regional/).
 

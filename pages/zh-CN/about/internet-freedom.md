@@ -25,6 +25,8 @@ description: 从亚洲的语境理解网络审查、监控与平台压力，以�
 
     上面「相对开放的地区」这个框架不适用于香港。香港在 2020 年《国安法》生效后已经进入有具体法律后果与个案的阶段，阅读社区首页与文档站的其他文章、评估自身的威胁模型时，不要把「目前还相对宽松」的假设套用到香港的处境。
 
+[![Freedom House Freedom on the Net 互动地图](https://assets.anoni.net/www/docs-moved/freedom_house_explore_the_map.png){ .shot }](https://freedomhouse.org/explore-the-map)
+
 ## 东南亚
 
 越南政府曾要求国际平台配合下架政治批评内容[^3]。印尼对特定类别的网站采取封锁或限制[^4]。马来西亚曾封锁调查报道媒体与博客[^5]。菲律宾对独立新闻媒体撤照与施压，长期压缩新闻自由的空间[^6]。泰国对皇室相关言论的刑事追诉，长期影响网上的表达空间[^7]。
@@ -37,7 +39,11 @@ description: 从亚洲的语境理解网络审查、监控与平台压力，以�
 
 亚太地区的封锁与干预，需要可以验证的公开记录。[OONI](https://ooni.org/) 通过志愿者的探测，把特定网络与规避工具的可及性整理成图表与开放数据，例如 OONI Explorer 上[中国、香港、台湾的规避工具观测](https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW)。
 
+[![OONI Explorer：规避工具观测（CN, HK, TW 范例）](https://assets.anoni.net/www/docs-moved/ooni_chart_circumvention.png){ .shot }](https://explorer.ooni.org/chart/circumvention?since=2025-07-01&until=2026-03-31&probe_cc=CN%2CHK%2CTW)
+
 [Tor](https://www.torproject.org/) 通过多层路由与中继网络，协助使用者在高风险环境下维持匿名与连接。Tor 中继是去中心化、由志愿者维护的基础设施，可以在 Tor Metrics 逐国查询分布，例如社区所在的[台湾的节点列表](https://metrics.torproject.org/rs.html#search/country:tw)，其他国家或地区可以在同一个界面切换。
+
+[![Tor Metrics：台湾地区 Tor 中继与守护节点](https://assets.anoni.net/www/docs-moved/tor_relay_tw.png){ .shot }](https://metrics.torproject.org/rs.html#search/country:tw)
 
 执行 OONI 测试、架设 Tor 中继，或协助翻译与教学，都在具体支撑网络自由。在香港这类国安监控升高的地区，公开架设或宣传 Tor 中继的政治风险与台湾不同，参与前应依当地处境另外评估。遇到封锁时的确认与绕过方式，见文档站的[网络封锁的手法与绕过方式](docs:basics/network-censorship/)。
 
