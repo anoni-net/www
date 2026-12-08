@@ -3,7 +3,7 @@ title: Skill self-assessment
 description: A self-assessment checklist across Tor, Tails, and OONI, split into three levels — awareness, hands-on use, and contribution. Work out where you currently stand with each tool and what to do next, with no need to be at the same level in all three.
 ---
 
-Here is a self-evaluation scale to help you quickly assess your understanding of Tor, Tails, and OONI. If you are unsure where to start, use this form as a learning guide.
+This form helps you work out how well you know Tor, Tails, and OONI. Tor is the foundation of anonymous browsing, Tails is an operating system for situations with higher security needs, and OONI measures internet censorship. You do not need to assess all three; pick the ones related to what you want to work on. Each level has a "Start here" list of introductory reading that gets you to the next level.
 
 !!! info "How to use this form"
 
@@ -36,8 +36,8 @@ The three sections below each expand one tool across its three levels. Read acro
         1. Read "[What is Tor?](docs:tools/what-is-tor/)" (about 5–10 minutes)
         2. Read "[What is an anonymity network?](docs:tools/what-is-anonymity-network/)"
         3. Read "[Anonymity, privacy, pseudonymity, and confidentiality](docs:basics/anonymity-vs-privacy/)"
-        3. Read "[Why networked freedom matters](docs:basics/internet-freedom/)"
-        4. Come back and check the items above to confirm your understanding.
+        4. Read "[Why networked freedom matters](docs:basics/internet-freedom/)"
+        5. Come back and check the items above to confirm your understanding.
 
     !!! abstract "Reference"
 
@@ -45,15 +45,15 @@ The three sections below each expand one tool across its three levels. Read acro
 
             Start with "[What is Tor?](docs:tools/what-is-tor/)".
 
-            Tor refers to "The Onion Router," which relays network connections randomly through three nodes. The "Tor Browser" is built by the Tor team on top of Firefox ESR and is designed for connecting to `.onion` websites.
+            Tor stands for "The Onion Router". Your connection passes through three randomly chosen relays before it reaches its destination. Tor Browser is built by the Tor Project on top of Firefox ESR, and it can also open `.onion` websites.
 
             <i data-icon="octicons-question-24"></i> **More details**
 
             1. **Background**: Tor was originally developed by the U.S. Naval Research Laboratory to protect government communications. It was later made available to the public to support freedom of speech and privacy.
-            2. **How it works**: Tor encrypts your traffic and routes it through multiple relays, making it very difficult to trace.
-            3. **Privacy and security**: Tor prevents network monitoring and traffic analysis, and can bypass geo-blocking and censorship.
-            4. **Limitations**: Speeds are typically slower than regular connections. If a user voluntarily reveals identifying information (e.g., logs into an account), they may still be identifiable.
-            5. **Legal considerations**: In some countries, using Tor may be subject to legal restrictions. Check local regulations before use.
+            2. **How it works**: Tor encrypts your traffic and routes it through several relays, so others find it hard to trace where it came from.
+            3. **Privacy and security**: Your ISP and anyone watching the network can see that you are using Tor, but not which sites you visit. Tor can also get around geo-blocking and censorship.
+            4. **Limitations**: Speeds are typically slower than regular connections. If you reveal identifying information yourself (for example by logging into an account), you can still be recognised.
+            5. **Legal considerations**: Some countries restrict the use of Tor. Check local rules before you use it.
 
         ??? question "Why internet freedom matters, and what anonymous networks are"
 
@@ -61,9 +61,9 @@ The three sections below each expand one tool across its three levels. Read acro
 
             <i data-icon="octicons-question-24"></i> **More details**
 
-            1. **Importance of internet freedom**: Internet freedom involves freedom of speech, the flow of information, and the right to privacy. A free internet allows people to exchange ideas and access information without restriction — crucial for democracy and innovation. In some countries, governments block websites, restrict social media, or monitor personal traffic.
-            2. **What is an anonymous network**: An anonymous network lets users browse the internet without revealing their identity, protecting their privacy and security. These networks rely on multi-layer encryption and routing techniques such as Tor's onion routing, making user traffic difficult to trace.
-            3. **Benefits and risks**: Anonymous networks protect privacy and help users bypass censorship. However, they are also used for illegal activity. Users must understand the risks that come with anonymity.
+            1. **Importance of internet freedom**: Internet freedom involves freedom of speech, the flow of information, and the right to privacy. Where the internet is free, people can exchange ideas and find information without worrying about being blocked or watched. In some countries, governments block websites, restrict social media, or monitor personal traffic.
+            2. **What is an anonymous network**: An anonymous network lets you browse without revealing who you are. It relies on layered encryption and routing, such as Tor's onion routing, so others find it hard to trace your traffic.
+            3. **Benefits and risks**: Anonymous networks protect privacy and help people get around censorship, and some people also use them for illegal activity. Before relying on one, understand what anonymity does and does not protect.
 
         ??? question "What is the current state of internet freedom in your region?"
 
@@ -71,13 +71,13 @@ The three sections below each expand one tool across its three levels. Read acro
 
             <i data-icon="octicons-question-24"></i> **More details**
 
-            1. **International rankings**: Freedom House publishes an annual *Freedom on the Net* report, assessing countries on internet access, freedom of expression, and user rights. It is a useful starting point.
-            2. **Taiwan**: According to multiple international assessments, Taiwan ranks highly for internet freedom. People can freely access most international websites and openly express political views. Disinformation and online harassment remain ongoing challenges.
-            3. **Hong Kong and Malaysia as reference points**: After the National Security Law took effect, internet freedom in Hong Kong declined. Malaysia has also seen content blocks during politically sensitive periods. These examples show that internet freedom can change significantly in a short time.
+            1. **International rankings**: Freedom House publishes an annual *Freedom on the Net* report, assessing countries on obstacles to access, limits on content, and violations of user rights. It is a good place to start.
+            2. **Taiwan**: Taiwan ranks near the top for internet freedom in several international assessments. People can freely access most international websites and openly express political views. Disinformation and online harassment remain ongoing challenges.
+            3. **Hong Kong and Malaysia as reference points**: After the National Security Law took effect, internet freedom in Hong Kong declined. Malaysia has also seen content blocks during politically sensitive periods. Both cases show how quickly internet freedom can change.
 
         ??? question "Internet freedom differences across regions"
 
-            This is an open topic. We encourage you to search and explore the internet freedom landscape in different regions. Here are some starting points:
+            Conditions vary a lot between regions, so it is worth searching on your own. Here are some starting points:
 
             **Keywords**
 
@@ -107,8 +107,8 @@ The three sections below each expand one tool across its three levels. Read acro
 
     ??? tip "Not there yet? Start here."
         1. Go to the [Tor Project website](https://www.torproject.org/download/) and download the Tor Browser.
-        2. After installing, use the Tor Browser for everyday browsing for at least one week to get familiar with its interface.
-        3. Try accessing the project's `.onion` website to verify that bridge connections also work.
+        2. After installing, use Tor Browser for everyday browsing for at least a week to get used to it.
+        3. Try opening the community's `.onion` site, and try connecting through a bridge as well.
 
     !!! abstract "Reference"
 
@@ -116,58 +116,58 @@ The three sections below each expand one tool across its three levels. Read acro
 
             The [Tor Browser](https://www.torproject.org/download/) is built on [Firefox ESR](https://www.mozilla.org/en-US/firefox/enterprise/) and routes all browsing through the Tor network, including `.onion` sites. [Brave](https://brave.com/) can also reach `.onion` sites through its private window with Tor. [Mullvad Browser](https://mullvad.net/en/browser) shares Tor Browser's anti-fingerprinting work but has no Tor network layer, so it cannot reach `.onion` sites on its own.
 
-            Tor Browser is similar to a regular browser but focuses on privacy and blocks ad tracking. Traffic to regular websites passes through three random Tor relays. Traffic to `.onion` sites enters the onion network after the third relay.
+            Tor Browser works like a regular browser, with defaults that favour privacy and block ad tracking. Traffic to regular websites passes through three random Tor relays. Traffic to `.onion` sites never leaves the Tor network: you and the site each build a three-relay circuit, and the two meet at a rendezvous point.
 
             <i data-icon="octicons-question-24"></i> **More details**
 
             1. **Anonymous browsing**: Traffic is routed through randomly selected relay servers with multiple layers of encryption, making the source very hard to trace.
-            2. **Bypassing censorship**: Traffic is routed through relays in different countries, making it difficult for monitoring or filtering systems to identify and block connections.
+            2. **Bypassing censorship**: Your ISP only sees a connection to a Tor entry relay, not the site you are visiting, so it cannot filter by destination.
             3. **Temporary-use design**: When you close Tor Browser, all browsing history, cookies, and login data are automatically cleared.
             4. **Open source**: Tor's source code is publicly available, allowing developers and security experts to audit and fix potential issues.
 
         ??? question "Tor bridge types: Bridge, Snowflake, WebTunnel"
 
-            Bridge servers exist to help users in censored or blocked environments connect to Tor. Here are the main bridge types:
+            Bridges are entry points for people whose network blocks Tor. There are three common types:
 
-            1. **Bridge**: The most basic type. A bridge is a secret entry point not listed in the public Tor network, making it harder to block. Users can manually obtain bridges to connect. (See how to get a [Tor Bridge](https://bridges.torproject.org/))
-            2. **Snowflake**: Uses the WebRTC protocol to let volunteers use their browsers as temporary Tor entry points. Because it is dynamic and decentralized, it is harder to block. (See how to install [Snowflake](https://snowflake.torproject.org/))
+            1. **Bridge**: The most basic type, usually obfs4. Bridges are not listed in the public relay directory, so censors have a hard time finding all of them. You can request bridge addresses and enter them manually. (See how to get a [Tor Bridge](https://bridges.torproject.org/))
+            2. **Snowflake**: Volunteers' browsers or programs act as temporary proxies that relay your traffic to Tor over WebRTC. There are many proxies and their addresses keep changing, which makes it harder to block. (See how to install [Snowflake](https://snowflake.torproject.org/))
             3. **WebTunnel**: Uses an HTTPS server as the entry point. Its traffic is nearly indistinguishable from regular HTTPS traffic, making it effective against sophisticated blocking. (See how to set up [WebTunnel](https://community.torproject.org/relay/setup/webtunnel/))
 
         ??? question "When to use each bridge type"
 
             1. **Bridge**: Use when your network has basic Tor blocks (e.g., schools, workplaces). Sufficient for most IP-based blocks.
-            2. **Snowflake**: Use in environments with strong censorship that employs Deep Packet Inspection (DPI), such as China or Iran.
-            3. **WebTunnel**: Use when all other bridge types have failed and you face extreme blocking. Its HTTPS disguise hides Tor traffic among normal web traffic.
+            2. **Snowflake**: Use where censorship relies on deep packet inspection (DPI), such as in China or Iran.
+            3. **WebTunnel**: Try it when the other types fail. Its traffic looks like an ordinary HTTPS website, which makes it harder to identify.
 
         ??? question "Can I use Tor with a VPN?"
 
-            Using a VPN with Tor is common. There are two main approaches:
+            You can combine a VPN with Tor in two orders:
 
-            1. **Tor-over-VPN**: Connect to a VPN first, then connect to Tor. This is the more commonly used approach. Your real IP is hidden behind the VPN server, so your ISP cannot see you are using Tor. The VPN can also help bypass blocks on Tor entry nodes.
-            2. **VPN-over-Tor**: Connect to Tor first, then use a VPN through Tor. This is rare and requires VPN provider support. It may not provide additional IP protection.
+            1. **Tor-over-VPN**: Connect to a VPN first, then connect to Tor. This is the more common approach. Your ISP only sees the VPN, not that you are using Tor, and the VPN can get around blocks on Tor entry relays. The trade-off is that the VPN provider knows you are using Tor.
+            2. **VPN-over-Tor**: Connect to Tor first, then use a VPN through Tor. This is rare, needs a VPN provider that accepts connections from Tor, and does not necessarily do more to hide your IP address.
 
         ??? question "Install Tor Browser and use it for at least one week"
 
             1. Go to the [Tor Project website](https://www.torproject.org/) and download the Tor Browser for your operating system.
             2. Install and launch Tor Browser.
-            3. Use Tor Browser for daily browsing for at least one week to get comfortable with its interface. Note the privacy and security features, and any inconveniences you encounter.
+            3. For the next week, use Tor Browser for all your everyday browsing. Note which sites fail to load, slow down, or ask for extra verification.
 
         ??? question "Connect via direct connection and bridge"
 
-            1. When you launch Tor Browser, it will start establishing a connection.
-            2. Entering a URL connects you directly through Tor. This works best in regions that do not block Tor.
+            1. When you launch Tor Browser, it shows a connection screen. Click Connect to connect directly to Tor.
+            2. Once connected, enter a URL to browse. A direct connection works in places that do not block Tor.
             3. Click the first icon on the left side of the address bar (Tor Circuit, similar to <i data-icon="map-marker-path"></i>) to view your current relay path.
             4. If Tor is blocked in your network, go to Settings, Connection, Bridges. Choose a built-in bridge type, or enter bridge information you obtained elsewhere.
 
         ??? question "Switch the current Tor circuit"
 
             1. Click the Tor Circuit icon in the address bar to view your current connection path.
-            2. Click "New Tor circuit for this site" to rebuild the connection path. This is useful when the exit node is blocked by a website and you want to try a different country.
+            2. Click "New Tor circuit for this site" to build a new circuit for that site. This helps when a website blocks your current exit relay; the new exit is usually in a different country.
 
         ??? question "Connect to `.onion` websites"
 
-            1. Visit the [project website](https://anoni.net/docs/en/) and look for the purple "`.onion` available" button in the address bar. Clicking it redirects you to the `.onion` domain.
-            2. DuckDuckGo also provides a `.onion` service: <https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/>
+            1. Open the [docs site](https://anoni.net/docs/en/) in Tor Browser and look for the purple "`.onion` available" button in the address bar. Clicking it takes you to the `.onion` address. The button means the site publishes its own `.onion` address.
+            2. DuckDuckGo also has a `.onion` address: <https://duckduckgogg42xjoc72x3sjasowoarfbgcmvfimaftt6twagswzczad.onion/>
 
 === "Contribute"
 
@@ -217,8 +217,8 @@ The three sections below each expand one tool across its three levels. Read acro
             [Tor Metrics](https://metrics.torproject.org) provides statistics on the Tor network, including relay counts, bandwidth usage, and geographic distribution.
 
             1. Go to [Relay Search](https://metrics.torproject.org/rs.html) to search relays by country, nickname, or fingerprint.
-            2. For Taiwan (TW), select Country: TW in Advanced options to see a list of active relays.
-            3. The "[Tor Relay Watch](/projects/pulse/)" page also provides visualized monitoring data.
+            2. For Taiwan, enter `country:tw` in the search box to list the relays currently running there.
+            3. "[Tor Relay Watch](/projects/pulse/)" has the community's charts of relay data.
 
         ??? question "Set up and maintain a Tor relay"
 
@@ -234,7 +234,7 @@ The three sections below each expand one tool across its three levels. Read acro
 
         ??? question "Host a `.onion` website"
 
-            A `.onion` website is a onion service accessible only through Tor. To set one up, configure the Tor service on your server and specify the local listening port for the onion service.
+            A `.onion` website is an onion service reachable only through Tor. To set one up, configure Tor on your server and tell it which local port the onion service should forward to.
 
             See the official guide: [Tor Project | Set up Your Onion Service](https://community.torproject.org/onion-services/setup/).
 
@@ -258,7 +258,7 @@ The three sections below each expand one tool across its three levels. Read acro
 
         ??? question "What is Tails and how does it work?"
 
-            Tails is a portable operating system built with security at its core. It boots from a USB drive, runs entirely in RAM, and leaves no trace on the computer you use it on. All outgoing network connections are routed through Tor by default.
+            Tails is a portable operating system built with security at its core. It boots from a USB drive, runs in RAM, and leaves no record of your session on the computer after shutdown. All outgoing network connections go through Tor.
 
             See [tails.net](https://tails.net/) for the full introduction.
 
@@ -284,7 +284,7 @@ The three sections below each expand one tool across its three levels. Read acro
     ??? tip "Not there yet? Start here."
         1. Go to [tails.net](https://tails.net/) and download the Tails image.
         2. Prepare a USB drive with at least 8 GB and use [Balena Etcher](https://etcher.balena.io/) to create the bootable drive.
-        3. Follow the [official Tails installation guide](https://tails.net/install/index.en.html) to complete the setup and boot from USB.
+        3. Follow the [official Tails installation guide](https://tails.net/install/index.en.html) to create the drive and boot from it.
         4. Use Tails for daily tasks for at least one week to get familiar with its features.
 
     !!! abstract "Reference"
@@ -309,27 +309,27 @@ The three sections below each expand one tool across its three levels. Read acro
 
             - **Use cases**: Tails is designed for people who need strong privacy protection, such as journalists, human rights workers, or anyone who wants to browse anonymously. It runs in RAM and leaves no data on the computer after shutdown.
             - **Limitations**:
-                1. **Hardware compatibility**: Driver support for some newer Wi-Fi cards may be limited.
+                1. **Hardware compatibility**: Some newer Wi-Fi cards have no working driver.
                 2. **Learning curve**: Tails is based on Linux (Debian) with the GNOME desktop, which may take some getting used to if you are not familiar with Linux.
-                3. **Persistent storage**: While you can create an encrypted Persistent Storage for some data, Tails is designed by default to leave no trace.
-                4. **Frequent updates**: Tails updates frequently for security. Keeping it up to date is essential.
+                3. **Persistent storage**: Tails keeps nothing by default. Files outside the encrypted Persistent Storage disappear when you shut down.
+                4. **Frequent updates**: Tails releases often to fix security issues, so keep it up to date.
 
         ??? question "Create Persistent Storage"
 
             - After booting into Tails, open **Apps ▸ Tails ▸ Persistent Storage**.
-            - Follow the instructions to set up the encrypted Persistent Storage. This area lets you save configuration files, email, and personal data securely.
-            - Once set up, you can choose whether to unlock Persistent Storage each time you start Tails.
+            - Follow the instructions to set up the encrypted Persistent Storage, where you can keep configuration files, email, and other personal data.
+            - Next time you start Tails, enter its passphrase on the Welcome Screen to unlock it.
 
         ??? question "Configure a Bridge for Tails's Tor connection"
 
-            - After logging into Tails, you will see a screen for configuring the Tor connection.
-            - If Tor is blocked in your region, choose the Bridge option.
+            - After Tails starts, you will see a screen for configuring the Tor connection.
+            - If your network blocks Tor, choose to connect with a bridge.
             - Select a built-in bridge type, or manually enter bridge information you have obtained elsewhere.
 
         ??? question "Share files with OnionShare"
 
             - OnionShare is a tool for securely sharing files over the Tor network, covered in full in [OnionShare](docs:tools/onionshare/). It comes pre-installed in Tails.
-            - Open OnionShare from the Applications menu.
+            - Open OnionShare from the Apps menu.
             - Drag and drop files into OnionShare, or select them manually.
             - After starting the share, OnionShare generates a `.onion` URL. Share it with trusted people so they can download the files using Tor Browser.
 
@@ -361,20 +361,20 @@ The three sections below each expand one tool across its three levels. Read acro
 
         ??? question "Update Tails to the latest version"
 
-            - Tails has a built-in update detection feature. If a new version is available, the system will notify you on the desktop after startup.
-            - Follow the prompts to update. A manual upgrade needs a second USB drive, since it clones the old version onto the new one. Automatic upgrades do not.
+            - Tails checks for updates automatically and shows a notification on the desktop when a new version is available.
+            - Most releases can be installed as an automatic upgrade by following the prompts. When an automatic upgrade is not possible, a manual upgrade needs another Tails USB drive or another computer.
             - See the [official Tails upgrade guide](https://tails.net/doc/upgrade/index.en.html) for detailed steps.
 
         ??? question "MAC Address Anonymization"
 
-            - A MAC address is a unique identifier for a network card, visible to other devices on the same local network.
-            - Tails enables MAC Address Anonymization by default — it generates a random MAC address at startup so your device cannot be identified in the same Wi-Fi environment.
-            - If your network requires a fixed MAC address to connect (e.g., corporate networks), you can temporarily disable this feature from the Tails startup menu.
+            - A MAC address is the hardware identifier of a network card, visible to other devices on the same local network.
+            - Tails enables MAC Address Anonymization by default — it uses a random MAC address each time it starts, so your device is harder to recognise on the same Wi-Fi network.
+            - If your network requires a fixed MAC address to connect (e.g., corporate networks), you can turn this off temporarily on the Welcome Screen.
 
         ??? question "Back up Persistent Storage"
 
             - You can clone your Persistent Storage to another Tails USB drive as a backup.
-            - Go to Applications, Tails, Clone Tails and follow the steps. You can choose whether to include the Persistent Storage in the clone.
+            - Open Apps ▸ Tails ▸ Tails Cloner, follow the steps, and tick the option to clone the Persistent Storage as well.
             - Regular backups are recommended in case your USB drive is damaged or lost.
 
         ??? question "Manage passwords with GNOME Secrets"
@@ -387,7 +387,7 @@ The three sections below each expand one tool across its three levels. Read acro
 
         ??? question "Create an OpenPGP key pair and encrypt files"
 
-            1. Open Kleopatra in Tails (Applications, Accessories).
+            1. Open Kleopatra in Tails (Apps ▸ Accessories).
             2. Create a new OpenPGP key pair (a public key and a private key).
             3. Share your public key with others so they can encrypt files or emails they send to you.
             4. Store your private key in Persistent Storage.
@@ -395,8 +395,8 @@ The three sections below each expand one tool across its three levels. Read acro
 
         ??? question "Send an encrypted email with Thunderbird"
 
-            - After creating a GnuPG key pair and setting up Thunderbird, you can try sending an encrypted email to `whisper@anoni.net`.
-            - To get the public key for `whisper@anoni.net`, see the "[Stay Informed](/contact/)" page.
+            - Once you have an OpenPGP key pair and Thunderbird is set up, try sending an encrypted email to the community at `whisper@anoni.net`.
+            - The public key for `whisper@anoni.net` is on the "[Stay informed](/contact/)" page.
             - Compose the email in Thunderbird, choose to encrypt it, and send. The recipient will decrypt it using their private key.
 
 ## OONI skills
@@ -429,14 +429,14 @@ The three sections below each expand one tool across its three levels. Read acro
         ??? question "How OONI testing works"
 
             - OONI provides the free, open-source tool OONI Probe. Users can run tests on their own network to detect censorship.
-            - OONI Probe periodically sends requests to multiple websites and services, checking whether the sites on [the OONI test list](/join/ooni-test-list/) are accessible.
+            - OONI Probe connects to many websites and services to check whether the sites on [the OONI test list](/join/ooni-test-list/) load normally.
             - Test results are uploaded anonymously to OONI's servers and published on [OONI Explorer](https://explorer.ooni.org/) for researchers and the public.
 
         ??? question "Differences in surveillance and censorship across regions"
 
-            - **Taiwan**: The internet environment is relatively open. The government has not implemented large-scale censorship or surveillance, and privacy rights are generally protected.
+            - **Taiwan**: The internet environment is relatively open. The government does not carry out large-scale censorship or surveillance.
             - **China**: Enforces strict internet blocks and censorship under the "Great Firewall," restricting access to many foreign websites and services.
-            - **North Korea**: Imposes extreme restrictions on internet access, allowing only a small selection of content.
+            - **North Korea**: Ordinary people have almost no access to the global internet.
             - **Russia and Iran**: Carry out varying degrees of network surveillance and website blocking.
             - See "[Why networked freedom matters](docs:basics/internet-freedom/)" for more context.
 
@@ -470,7 +470,7 @@ The three sections below each expand one tool across its three levels. Read acro
         ??? question "Why not use OONI Probe over a VPN?"
 
             - A VPN changes your traffic path and IP address, which may cause OONI Probe to measure the VPN's network environment rather than your actual local network.
-            - OONI Probe is meant to test your local network for censorship. Run it without a VPN to get accurate results.
+            - To measure censorship on your local network, turn the VPN off while testing.
 
         ??? question "Risks of using OONI Probe"
 
@@ -480,7 +480,7 @@ The three sections below each expand one tool across its three levels. Read acro
         ??? question "How ASNs work"
 
             - An ASN (Autonomous System Number) is the unique identifier for an Autonomous System (AS).
-            - An AS is a group of IP address blocks managed by one or more ISPs or large organizations. Each AS uses its ASN to exchange routing information with other ASes on the internet.
+            - An AS is a group of IP address blocks run by a single ISP or organisation. ASes exchange routing information over BGP, and the ASN is how each one is identified there.
             - See "[ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/)" for an introduction.
 
         ??? question "Review recent measurement data on OONI Explorer"
@@ -535,7 +535,7 @@ The three sections below each expand one tool across its three levels. Read acro
 
             1. Go to the [OONI Probe CLI page](https://ooni.org/install/cli) and download the version for your system.
             2. After installing, use `ooniprobe run` to run all tests, or `ooniprobe run websites` to test websites only.
-            3. The CLI is suitable for running on servers or in scheduled environments to continuously monitor network conditions in specific regions.
+            3. The CLI suits servers and scheduled runs, for ongoing monitoring of network conditions in a particular region.
 
         ??? question "Test lists, and how to help maintain them"
 
