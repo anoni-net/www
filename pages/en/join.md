@@ -44,7 +44,7 @@ The four routes are independent, so pick one and start. To see how far along you
 
 ### A machine that stays on and steady bandwidth
 
-Start with a [Tor relay](/join/setup-tor-relay/). If your bandwidth is limited or your IP address changes, run a [WebTunnel bridge](/join/setup-tor-webtunnel/) instead. The guides are listed under "Running Infrastructure" below. The lowest bar is [Snowflake](docs:tools/tor-snowflake/), which helps people under censorship reach Tor for as long as the page stays open in your browser. Before setting anything up, [Tor Relay Watch](/projects/pulse/) shows how many relays Taiwan has today and which ASNs they sit in.
+Start with a [Tor relay](/join/setup-tor-relay/). If your bandwidth is limited or your IP address changes, run a [WebTunnel bridge](/join/setup-tor-webtunnel/) instead. The guides are listed under "Running Infrastructure" below. The lowest bar is [Snowflake](/join/tor-snowflake/), which helps people under censorship reach Tor for as long as the page stays open in your browser. Before setting anything up, [Tor Relay Watch](/projects/pulse/) shows how many relays Taiwan has today and which ASNs they sit in.
 
 ### Code and data
 

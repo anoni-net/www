@@ -40,7 +40,7 @@ lead: 随时都可以参与，不需要先具备技术背景。
 
 ### 长期开机的机器与稳定带宽
 
-从 [Tor 中继节点](/join/setup-tor-relay/)开始，带宽不足或 IP 会变动的话改架 [WebTunnel 网桥](/join/setup-tor-webtunnel/)，各篇的步骤在下方「架设与运营」。门槛最低的是 [Snowflake](docs:tools/tor-snowflake/)，浏览器开着那一页就在协助受审查地区的用户连上 Tor。架设之前可以先看 [Tor 中继节点观测](/projects/pulse/)，了解台湾现在有多少节点、分布在哪些 ASN。
+从 [Tor 中继节点](/join/setup-tor-relay/)开始，带宽不足或 IP 会变动的话改架 [WebTunnel 网桥](/join/setup-tor-webtunnel/)，各篇的步骤在下方「架设与运营」。门槛最低的是 [Snowflake](/join/tor-snowflake/)，浏览器开着那一页就在协助受审查地区的用户连上 Tor。架设之前可以先看 [Tor 中继节点观测](/projects/pulse/)，了解台湾现在有多少节点、分布在哪些 ASN。
 
 ### 程序与数据
 

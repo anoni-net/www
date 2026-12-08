@@ -40,7 +40,7 @@ lead: 隨時都可以參與，不需要先具備技術背景。
 
 ### 長期開機的機器與穩定頻寬
 
-從 [Tor 中繼節點](/join/setup-tor-relay/)開始，頻寬不足或 IP 會變動的話改架 [WebTunnel 橋接](/join/setup-tor-webtunnel/)，各篇的步驟在下方「架設與營運」。門檻最低的是 [Snowflake](docs:tools/tor-snowflake/)，瀏覽器開著那一頁就在協助受審查地區的使用者連上 Tor。架設之前可以先看 [Tor 中繼節點觀測](/projects/pulse/)，了解台灣現在有多少節點、分布在哪些 ASN。
+從 [Tor 中繼節點](/join/setup-tor-relay/)開始，頻寬不足或 IP 會變動的話改架 [WebTunnel 橋接](/join/setup-tor-webtunnel/)，各篇的步驟在下方「架設與營運」。門檻最低的是 [Snowflake](/join/tor-snowflake/)，瀏覽器開著那一頁就在協助受審查地區的使用者連上 Tor。架設之前可以先看 [Tor 中繼節點觀測](/projects/pulse/)，了解台灣現在有多少節點、分布在哪些 ASN。
 
 ### 程式與資料
 

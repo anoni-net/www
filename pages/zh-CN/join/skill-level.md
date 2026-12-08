@@ -34,8 +34,8 @@ description: 评估自己对 Tor、Tails、OONI 的理解程度，搭配学习�
 
     ??? tip "还没到这个程度？从这里开始"
         1. 阅读「[什么是 Tor？](docs:tools/what-is-tor/)」（约 5–10 分钟）
-        2. 阅读「[什么是匿名网络？](docs:tools/what-is-anonymity-network/)」
-        3. 阅读「[网络自由为什么重要？](docs:basics/internet-freedom/)」
+        2. 阅读「[匿名网络](/about/anonymity-network/)」
+        3. 阅读「[亚洲的网络自由](/about/internet-freedom/)」
         4. 完成后回来勾选清单，确认自己的理解。
 
     !!! abstract "参考说明"
@@ -56,7 +56,7 @@ description: 评估自己对 Tor、Tails、OONI 的理解程度，搭配学习�
 
         ??? question "网络自由为何重要？匿名网络是什么？"
 
-            可以先从「[网络自由为什么重要？](docs:basics/internet-freedom/)」章节开始了解。
+            可以先从「[亚洲的网络自由](/about/internet-freedom/)」章节开始了解。
 
             <i data-icon="octicons-question-24"></i> **补充说明**
 
@@ -184,7 +184,7 @@ description: 评估自己对 Tor、Tails、OONI 的理解程度，搭配学习�
         1. 先完成「实践」层的所有项目。
         2. 阅读「[Tor Relay 架设指南](/join/setup-tor-relay/)」，了解中继站的安装与设置流程。
         3. 参考「[Tor 中继节点观测](/projects/pulse/)」，了解如何观察中继站的运作状况。
-        4. 参考「[Tor Snowflake](docs:tools/tor-snowflake/)」，了解如何通过浏览器或独立程序提供 Snowflake 网桥。
+        4. 参考「[Tor Snowflake](/join/tor-snowflake/)」，了解如何通过浏览器或独立程序提供 Snowflake 网桥。
 
     !!! abstract "参考说明"
 
@@ -200,7 +200,7 @@ description: 评估自己对 Tor、Tails、OONI 的理解程度，搭配学习�
 
             1. 在 Chrome 或 Firefox 安装 [Snowflake 扩展套件](https://snowflake.torproject.org/)。
             2. 安装后会自动运作，扩展图标上会显示目前转送的连接数量。
-            3. 详细说明见「[Tor Snowflake](docs:tools/tor-snowflake/)」。
+            3. 详细说明见「[Tor Snowflake](/join/tor-snowflake/)」。
 
         ??? question "启动 Tor 服务并通过 SOCKS v5 方式连接"
 
@@ -262,7 +262,7 @@ description: 评估自己对 Tor、Tails、OONI 的理解程度，搭配学习�
 
         ??? question "网络自由为何重要？匿名网络是什么？"
 
-            背景知识与 Tor 了解层相同，请参考「[Tor 了解](#Tor-技能分级)」中的对应说明，以及「[网络自由为什么重要？](docs:basics/internet-freedom/)」章节。
+            背景知识与 Tor 了解层相同，请参考「[Tor 了解](#Tor-技能分级)」中的对应说明，以及「[亚洲的网络自由](/about/internet-freedom/)」章节。
 
         ??? question "你所在地区的网络自由现况如何？"
 
@@ -409,15 +409,15 @@ description: 评估自己对 Tor、Tails、OONI 的理解程度，搭配学习�
     - [ ] 我能够描述不同地区在网络监视与审查上的差异。
 
     ??? tip "还没到这个程度？从这里开始"
-        1. 阅读「[什么是 OONI？](docs:tools/what-is-ooni/)」（约 5–10 分钟）
-        2. 阅读「[网络自由为什么重要？](docs:basics/internet-freedom/)」
+        1. 阅读「[什么是 OONI](/projects/asn-coverage/what-is-ooni/)」（约 5–10 分钟）
+        2. 阅读「[亚洲的网络自由](/about/internet-freedom/)」
         3. 完成后回来勾选清单，确认自己的理解。
 
     !!! abstract "参考说明"
 
         ??? question "OONI 是什么"
 
-            可以先从「[什么是 OONI？](docs:tools/what-is-ooni/)」章节开始了解。
+            可以先从「[什么是 OONI](/projects/asn-coverage/what-is-ooni/)」章节开始了解。
 
         ??? question "网络监视（surveillance）与网络审查（censorship）的差异"
 
@@ -436,7 +436,7 @@ description: 评估自己对 Tor、Tails、OONI 的理解程度，搭配学习�
             - **中国大陆**：实施严格的网络封锁与审查，通称「防火长城（Great Firewall）」，许多外国网站与服务都连不上。
             - **北韩**：一般民众几乎无法连上国际网络。
             - **俄罗斯、伊朗**：都有不同程度的网络监控与网站封锁。
-            - 延伸阅读见「[网络自由为什么重要？](docs:basics/internet-freedom/)」。
+            - 延伸阅读见「[亚洲的网络自由](/about/internet-freedom/)」。
 
 === "实践"
 

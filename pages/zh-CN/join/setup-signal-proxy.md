@@ -5,7 +5,7 @@ description: 用 Signal 官方的 Signal-TLS-Proxy 在 VPS 上架一台 Signal P
 
 Signal Proxy 是一台架在没有封锁地区的转接服务器。伊朗、中国、俄罗斯这些地区封锁了 Signal 的服务器地址。当地用户把 proxy 填进 Signal App 之后，App 的连接先送到这台服务器，再由它转给 Signal 的正式服务器，在当地网络上看起来只是连上一个普通的 HTTPS 网站。用户如何套用、运营者看得到什么，写在文档站的 [Signal Proxy](docs:tools/signal-proxy/)。
 
-Signal 官方维护 [Signal-TLS-Proxy](https://github.com/signalapp/Signal-TLS-Proxy)，用 Docker Compose 包好，架设门槛在抗审查基础建设里属于偏低的一类。这一页给人在网络不受限地区的读者看，架起来的 proxy 提供给被封锁地区的人使用，跟 [Tor Snowflake](docs:tools/tor-snowflake/)、[WebTunnel 网桥](/join/setup-tor-webtunnel/)是同一类的贡献。
+Signal 官方维护 [Signal-TLS-Proxy](https://github.com/signalapp/Signal-TLS-Proxy)，用 Docker Compose 包好，架设门槛在抗审查基础建设里属于偏低的一类。这一页给人在网络不受限地区的读者看，架起来的 proxy 提供给被封锁地区的人使用，跟 [Tor Snowflake](/join/tor-snowflake/)、[WebTunnel 网桥](/join/setup-tor-webtunnel/)是同一类的贡献。
 
 ## 架设前的准备
 
