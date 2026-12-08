@@ -14,7 +14,7 @@ date: 2026-12-08
 - **研究暂停**：路透社报道 Google、OpenAI 与 Anthropic 应 NSA 要求暂停使用 AI 做密码学研究，当事方还没有回应
 - **迁移时间表**：NSA 与 Cloudflare 加快改用后量子密码，Chrome 与 Edge 计划在 2027 年 3 月 15 日前停止信任 P-256 密钥的证书颁发机构。台湾的金管会指引与资通安全署的规划（资通安全署的部分依媒体报道）都以 2035 年为迁移目标
 - **一般用户**：保持 Signal 与浏览器更新即可，不必换工具
-- **Tor 与 VPN**：Tor Project 还没有发布正式说明，核心开发者表示时间表已经加快。WireGuard 建议使用预先共享密钥，并开始规划 v2，见[Tor、Tails 与 VPN 的应对](#tor-vpn)
+- **Tor 与 VPN**：Tor Project 还没有发布正式说明，核心开发者表示时间表已经加快。WireGuard 建议使用预先共享密钥，并开始规划 v2，见 [Tor、Tails 与 VPN 的应对](#tor-vpn)
 - **加密货币**：以太坊基金会另外发布 BN254 曲线的安全警告，Tornado Cash 用户需在几周内提取，见[加密货币与匿名支付](#crypto)
 
 ## 各方的说明
@@ -94,7 +94,7 @@ Monero 研究实验室的讨论写明，即使是即将采用的新地址格式�
 | SSH 连接的密钥交换 | curve25519-sha256、ecdh-sha2-nistp256 | 混合的 mlkem768x25519-sha256 | OpenSSH 10.0 起默认，两端都要支持[^31] |
 | SSH 的主机与登录密钥 | ssh-ed25519、ecdsa-sha2-nistp256 | 混合签名 ssh-mldsa44-ed25519 | OpenSSH 10.5 起可用，两端都要升级[^31]。NSA 的盘点清单要求标出 EdDSA 与 P-384、P-521 以外的曲线（依 Valsorda 引述）[^7] |
 | 内部自建的证书系统（VPN、内网、设备） | ECDSA P-256、RSA 2048 | ML-DSA，暂时做不到时根证书用 RSA 3072 或 P-384 | NSA 的建议（依 Valsorda 引述）[^7] |
-| VPN | WireGuard 与 IPsec 的椭圆曲线密钥交换 | WireGuard 加上以后量子算法产生的预先共享密钥，IPsec 加上 ML-KEM | 防范现在收集、未来解密，各家的做法见[Tor、Tails 与 VPN 的应对](#tor-vpn) |
+| VPN | WireGuard 与 IPsec 的椭圆曲线密钥交换 | WireGuard 加上以后量子算法产生的预先共享密钥，IPsec 加上 ML-KEM | 防范现在收集、未来解密，各家的做法见 [Tor、Tails 与 VPN 的应对](#tor-vpn) |
 | 文件与邮件加密 | age 的 X25519 密钥、PGP 的 RSA 或 Curve25519 密钥 | age 1.4.0 的后量子密钥，PGP 的后量子支持各软件还不一致 | 需要长期保密的先换[^22] |
 | 软件与固件签名 | RSA、ECDSA、EdDSA | ML-DSA 或 SLH-DSA | NIST 的时间表，所有会被量子计算机破解的公钥算法 2030 年后不建议使用，2035 年后禁止使用[^32] |
 | 对称加密与哈希 | AES、SHA-256 | 不必更换 | NIST 评估 AES-128 与 SHA-256 以上仍符合后量子的安全等级，SHA-1 在 2030 年后禁用[^32] |
