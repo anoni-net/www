@@ -296,7 +296,7 @@ This page did not put these findings to moda for comment; every official positio
 ## Related
 
 - [Taiwan's 2025 data protection overhaul](/join/privacy-guide/pdpa/) tracks the legal framework whose absence is the substance of the local criticism here.
-- [What is a passkey](docs:tools/what-is-passkey/) covers the same cryptographic building blocks in a consumer authentication setting.
+- The [Passkeys section of the password manager guide](docs:tools/password-manager/#Passkeys) covers the same cryptographic building blocks in a consumer authentication setting.
 - [Multiple identities](docs:basics/multiple-identities/) covers the linkability problem in general terms.
 - [Personal Privacy Guide Track](/join/privacy-guide/) collects the other local legal references.
 
