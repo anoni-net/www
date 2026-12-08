@@ -52,7 +52,7 @@ description: 从亚洲的语境理解网络审查、监控与平台压力，以�
 - [匿名网络](/about/anonymity-network/)：匿名、隐私、规避审查的关系，以及工具的四个层次
 - [ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)：台湾各 ASN 的 OONI 观测覆盖率分析
 - [OONI 网站检测清单的维护](/join/ooni-test-list/)：OONI Probe 检测网站时依据的清单与维护方式
-- [中文化与文档翻译](docs:community/i18n/)：参与文档站的翻译
+- [中文化与文档翻译](/join/i18n/)：参与文档站的翻译
 
 [^1]: [4所大学团队每日测试4亿个网域研究「防火长城」，发现有31万个网域被挡下、部分的封锁只是「意外」](https://www.thenewslens.com/article/153597) - TNL The News Lens 关键评论网
 [^2]: [光明网 (朝鲜)：朝鲜国家管控的内部网络](https://zh.wikipedia.org/zh-cn/%E5%85%89%E6%98%8E%E7%BD%91_%28%E6%9C%9D%E9%B2%9C%29) - 维基百科，自由的百科全书

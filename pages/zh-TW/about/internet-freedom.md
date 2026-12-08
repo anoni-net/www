@@ -28,13 +28,13 @@ description: 匿名網路社群 anoni.net 理解的網路自由，包含連線�
 
 個資與身分的自由在於你能不能掌握關於你的資料流向哪裡、由誰持有、能否要求刪除。
 
-這個面向對應到社群常用的兩個概念，[威脅模型如何建立](docs:basics/threat-model/)（評估要保護什麼、防誰、付出多少成本）與 [Metadata 是什麼](docs:basics/metadata/)（通訊內容加密之後仍不夠的原因）。在地的制度上，[2025 個資法修法](docs:taiwan/pdpa-2025/)設立了個人資料保護委員會，集中過去分散的監督權責，法規框架也向 GDPR 靠攏（通報義務、資料保護長等設計），是台灣個資制度近年最大的一次調整。
+這個面向對應到社群常用的兩個概念，[威脅模型如何建立](docs:basics/threat-model/)（評估要保護什麼、防誰、付出多少成本）與 [Metadata 是什麼](docs:basics/metadata/)（通訊內容加密之後仍不夠的原因）。在地的制度上，[2025 個資法修法](/join/privacy-guide/pdpa/)設立了個人資料保護委員會，集中過去分散的監督權責，法規框架也向 GDPR 靠攏（通報義務、資料保護長等設計），是台灣個資制度近年最大的一次調整。
 
 ## 金流的自由
 
 金流是社群比較新的關注點。一筆轉帳的時間、金額、收款人，配上信用卡號或銀行戶名，幾乎能還原一個人的社交網路與行動軌跡。金流的 metadata 強制連結到實名、長期保留、跨機構交叉比對，比通訊的 metadata 更難擺脫。
 
-社群把這個議題寫成文件站的[為什麼匿名支付重要](docs:basics/payments-anonymity/)，並在[匿名支付研究專題](/join/payments-research/)持續累積素材。在地的制度上，[2026 台灣 VASP 法](docs:taiwan/vasp-2026/)已在 2026 年 6 月 30 日三讀通過，施行日待行政院指定，加密資產的監理從登記制改為許可制。
+社群把這個議題寫成文件站的[為什麼匿名支付重要](docs:basics/payments-anonymity/)，並在[匿名支付研究專題](/join/payments-research/)持續累積素材。在地的制度上，[2026 台灣 VASP 法](/join/payments-research/vasp/)已在 2026 年 6 月 30 日三讀通過，施行日待行政院指定，加密資產的監理從登記制改為許可制。
 
 !!! tip "想直接參與"
 
@@ -67,7 +67,7 @@ description: 匿名網路社群 anoni.net 理解的網路自由，包含連線�
 社群的工作持續累積，需要更多人加入，沒有單一的完成時刻。依想切入的方向，有三條路徑：
 
 - **先理解概念**：文件站的基本概念有幾篇可以接著讀。[匿名、隱私、假名、機密性的差別](docs:basics/anonymity-vs-privacy/)釐清詞彙，[威脅模型如何建立](docs:basics/threat-model/)提供判斷框架，[Metadata 是什麼](docs:basics/metadata/)說明機密不等於匿名，[為什麼匿名支付重要](docs:basics/payments-anonymity/)把金流納入匿名的考量。
-- **了解在地脈絡**：[個資法 2025 修法](docs:taiwan/pdpa-2025/)與 [VASP 法 2026](docs:taiwan/vasp-2026/)是兩個進行中的關鍵法規，[ASN 多樣性與台灣的觀測缺口](/projects/asn-coverage/asn-diversity/)、[OONI 網站檢測清單的維護](/join/ooni-test-list/)、[Tor 中繼節點觀測](/projects/pulse/)是社群長期維運的在地資料。
+- **了解在地脈絡**：[個資法 2025 修法](/join/privacy-guide/pdpa/)與 [VASP 法 2026](/join/payments-research/vasp/)是兩個進行中的關鍵法規，[ASN 多樣性與台灣的觀測缺口](/projects/asn-coverage/asn-diversity/)、[OONI 網站檢測清單的維護](/join/ooni-test-list/)、[Tor 中繼節點觀測](/projects/pulse/)是社群長期維運的在地資料。
 - **參與實作**：先看 [2026 工作藍圖](/join/roadmap-2026/)與[匿名支付研究專題](/join/payments-research/)，再到[參與](/join/)頁挑一個方向，加入 Matrix 討論。
 
 執行 OONI 測試、架設 Tor 中繼、協助翻譯、寫一篇文章，或把這頁分享給用得上的人，都是參與。

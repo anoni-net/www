@@ -43,7 +43,6 @@ To run a list on a server, in a research script or on a schedule, see [miniooni 
 - [OONI Nettest Quick Reference](/projects/asn-coverage/ooni-nettests-map/): what each test measures and which still produce data
 - [The Structure of an OONI Measurement](/projects/asn-coverage/ooni-data-format/): the fields that make up a single measurement
 - [OONI Run v2 Usage Patterns, a Census of 336 Links](/articles/ooni-run-v2-usage-patterns/): how many measurements each Run v2 list actually produces
-- [Regional observatory](docs:regional/): the docs site's regional section
 - [Tor Snowflake](/join/tor-snowflake/): helping people in censored regions reach Tor from a browser tab
 - [Tor Relay Setup Guide](/join/setup-tor-relay/): running a relay in Taiwan
 - [What is Tor?](docs:tools/what-is-tor/): how Tor protects a connection

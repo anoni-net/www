@@ -7,7 +7,7 @@ Snowflake turns your browser or phone into a temporary bridge that helps people 
 
 ## Why censored regions need bridges
 
-In heavily censored places like Iran, China, or Belarus, Tor's entry nodes are detected and blocked over the long term. To reach Tor, local users have to route around the blocks through bridges that outside volunteers provide. Snowflake turns your browser into a temporary bridge, and a Tor user in a censored region connects to the Tor network through it. For the wider censorship picture, see the [regional observatory](docs:regional/).
+In heavily censored places like Iran, China, or Belarus, Tor's entry nodes are detected and blocked over the long term. To reach Tor, local users have to route around the blocks through bridges that outside volunteers provide. Snowflake turns your browser into a temporary bridge, and a Tor user in a censored region connects to the Tor network through it. How blocking works and how to check whether you are blocked is covered in [How network blocking works and how to get around it](docs:basics/network-censorship/).
 
 If your own connectivity is open and unfiltered, Snowflake is the lowest-barrier way to contribute to internet freedom:
 
@@ -107,4 +107,4 @@ The app needs unrestricted outbound connectivity, the same requirement as the br
 - [Anonymity networks](/about/anonymity-network/): how anonymity, privacy and censorship circumvention relate
 - [What is Tor?](docs:tools/what-is-tor/): how Tor works and when to use it
 - [Tor Project relay guide](https://community.torproject.org/relay/): the upstream documentation for relay operators
-- [Localization and doc translation](docs:community/i18n/): translating Tor and the docs site
+- [Localization and doc translation](/join/i18n/): translating Tor and the docs site

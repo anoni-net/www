@@ -108,4 +108,4 @@ Tor Project 在 2026 年 8 月 3 日的[官方部落格文章](https://blog.torp
 - [網路自由的三個面向](/about/internet-freedom/)：社群對網路自由的看法與關注的區域脈絡
 - [匿名網路](/about/anonymity-network/)：匿名、隱私與規避審查的關係
 - [什麼是 Tor](docs:tools/what-is-tor/)：Tor 的運作方式與適用情境
-- [中文化與文件翻譯](docs:community/i18n/)：參與 Tor 與文件站的翻譯
+- [中文化與文件翻譯](/join/i18n/)：參與 Tor 與文件站的翻譯
