@@ -134,13 +134,13 @@ For SSH, look at `kex: algorithm` in the output of `ssh -v`. Other checks are in
 
 ## Checking the community's own services { #services }
 
-We have taken stock of our own services too. Cloudflare receives connections to our sites on our behalf, and the leg from your browser to Cloudflare already supports post-quantum key exchange. The leg from Cloudflare back to our servers supports it as well.
+Cloudflare receives connections to our sites on our behalf, and both legs, from your browser to Cloudflare and from Cloudflare back to our servers, already support post-quantum key exchange.
 
 Management connections between our servers now use post-quantum key exchange. This week Vessel device inspection reports and research data also moved to post-quantum age keys.
 
-On our own servers, two things are still to do. The web servers are done, and TLS on our other servers will move to post-quantum key exchange as their operating systems are upgraded. The certificates on our sites are currently issued by a certificate authority with a P-256 key, and we will replace them before 15 March 2027.
+TLS on our web servers already uses post-quantum key exchange, and TLS on our other servers will move to post-quantum key exchange as their operating systems are upgraded. The certificates on our sites are currently issued by a certificate authority with a P-256 key, and we will replace them before 15 March 2027.
 
-Some of our collaboration and messaging tools depend on their own development teams. CryptPad uses X25519 and Ed25519 for sharing documents and verifying who edited them, and the post-quantum version waits on CryptPad. Matrix encryption has no post-quantum mechanism yet, so for anything that needs to stay confidential for years, we suggest Signal instead. The PGP signatures on our newsletter (which let recipients confirm a message came from the community) use an Ed25519 key, and GnuPG does not support post-quantum signatures yet, so we are leaving it as it is for now.
+CryptPad uses X25519 and Ed25519 for sharing documents and verifying who edited them, and the post-quantum version waits on CryptPad. Matrix encryption has no post-quantum mechanism yet, so for anything that needs to stay confidential for years, we suggest Signal instead. The PGP signatures on our newsletter (which let recipients confirm a message came from the community) use an Ed25519 key, and GnuPG does not support post-quantum signatures yet, so we are leaving it as it is for now.
 
 Vessel sets up an additional preshared key for every device, protecting against someone recording a connection now and decrypting it later.
 
