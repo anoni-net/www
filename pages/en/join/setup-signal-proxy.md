@@ -5,7 +5,7 @@ description: Running a Signal Proxy on a VPS with Signal-TLS-Proxy for users in 
 
 A Signal Proxy is a relay host that sits in a place without blocking. Iran, China, and Russia block the addresses of Signal's servers; a user there enters the proxy into the Signal app, the app's connection goes to that host first, and the host passes it on to Signal's real servers. On the local network, it looks like the user is visiting an ordinary HTTPS website. How users apply a proxy and what the operator can see are covered on [Signal Proxy](docs:tools/signal-proxy/) on the docs site.
 
-Signal maintains [Signal-TLS-Proxy](https://github.com/signalapp/Signal-TLS-Proxy), packaged with Docker Compose. As anti-censorship infrastructure goes, the setup barrier is on the low end. This page is for readers whose own connectivity is open and unfiltered, running a proxy for people whose connectivity is not, the same kind of contribution as [Tor Snowflake](docs:tools/tor-snowflake/) or a [WebTunnel bridge](/join/setup-tor-webtunnel/).
+Signal maintains [Signal-TLS-Proxy](https://github.com/signalapp/Signal-TLS-Proxy), packaged with Docker Compose. As anti-censorship infrastructure goes, the setup barrier is on the low end. This page is for readers whose own connectivity is open and unfiltered, running a proxy for people whose connectivity is not, the same kind of contribution as [Tor Snowflake](/join/tor-snowflake/) or a [WebTunnel bridge](/join/setup-tor-webtunnel/).
 
 ## What You Need
 

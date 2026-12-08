@@ -32,7 +32,7 @@ The guide to asking an AI assistant about Tor relays has also moved from the doc
 
 ## How to help next quarter
 
-- Mobile measurements: install [OONI Probe](https://ooni.org/install/mobile) on a phone that uses mobile data and open the community's [OONI Run link](https://run.ooni.org/v2/10328). The [OONI Run v2 guide](docs:tools/ooni-run-v2/) covers the risks to weigh first
+- Mobile measurements: install [OONI Probe](https://ooni.org/install/mobile) on a phone that uses mobile data and open the community's [OONI Run link](https://run.ooni.org/v2/10328). The [OONI Run v2 guide](/projects/asn-coverage/ooni-run-v2/) covers the risks to weigh first
 - Cable broadband: the report lists the [networks with no measurements all quarter](/projects/reports/2026-q3/#Networks-with-no-measurements-this-quarter), mostly cable TV broadband. If your home connection is on the list, you can add a network
 - Tor relays outside HiNet: university networks and other providers both help; see the [Tor Relay Setup Guide](/join/setup-tor-relay/) and [Tor relays on campus](/join/relay-on-campus/)
 - Upgrades: if you run a relay, move to 0.4.9.13 or later

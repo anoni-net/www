@@ -62,7 +62,7 @@ WebTunnel 是 Tor 橋接類型其中一項，協助 Tor 的使用者無法直接
 
 也因此，我們無法統計目前有多少台 Tor WebTunnel 的橋接點建立在臺灣，如果您有興趣，可以參考「[WebTunnel Docker setup](https://community.torproject.org/relay/setup/webtunnel/docker/)」來建立，或是您本身就有一個 nginx 架起來的服務，提供一個路徑給予 WebTunnel 橋接連線來[貢獻一個節點](https://community.torproject.org/relay/setup/webtunnel/)也非常感謝！
 
-當然，還有更簡單的方式協助貢獻一個橋接點，透過瀏覽器的方式建立 [Tor Snowflake 橋接點](docs:tools/tor-snowflake/)！
+當然，還有更簡單的方式協助貢獻一個橋接點，透過瀏覽器的方式建立 [Tor Snowflake 橋接點](/join/tor-snowflake/)！
 
 ## 最後
 

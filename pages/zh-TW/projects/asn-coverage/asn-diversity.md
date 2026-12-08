@@ -27,7 +27,7 @@ OONI Probe 在台灣的測量數量不少，但如果絕大多數來自同一兩
 
 ### 補足覆蓋的參與方式
 
-要補上覆蓋，最直接的做法是讓一台裝置在還沒有人測過的 ASN 上持續執行檢測。社群維運的 OONI Run 連結 `10328` 是現成的入口，行動裝置安裝 [OONI Probe](https://ooni.org/install/mobile) 之後點一次連結即可完成設定，接著讓 OONI Probe 留在背景執行。安裝前需衡量的風險與清單內容見 [OONI Run v2 操作說明](docs:tools/ooni-run-v2/)。
+要補上覆蓋，最直接的做法是讓一台裝置在還沒有人測過的 ASN 上持續執行檢測。社群維運的 OONI Run 連結 `10328` 是現成的入口，行動裝置安裝 [OONI Probe](https://ooni.org/install/mobile) 之後點一次連結即可完成設定，接著讓 OONI Probe 留在背景執行。安裝前需衡量的風險與清單內容見 [OONI Run v2 操作說明](/projects/asn-coverage/ooni-run-v2/)。
 
 現有測量幾乎都落在少數固網 ASN 上，行動業者與第二類電信的資料最缺乏，使用行動網路的協助者特別有幫助。目前還沒有測量的網路列在 OONI 觀測涵蓋率頁的「還沒有測量的網路」。
 
@@ -72,4 +72,4 @@ OONI Probe 在台灣的測量數量不少，但如果絕大多數來自同一兩
 - [ASN 觀測資料的擷取與分析](/projects/asn-coverage/howto/)：擷取 OONI 公開資料、計算覆蓋率的命令列工具
 - [8/13 北部行動網路降速演練的 OONI 量測號召](/updates/2026/08/ooni-mobile-throttle-drill/)：2026-07 到 08 的測量分布，HiNet 一個網路占 39.3%
 - [Tor 中繼節點觀測](/projects/pulse/)：社群的另一個觀測專案
-- [網路自由為什麼重要](docs:basics/internet-freedom/)：文件站的入門說明
+- [網路自由的三個面向](/about/internet-freedom/)：社群對網路自由的看法，以及亞洲各地的審查與監控

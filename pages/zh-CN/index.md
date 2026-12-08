@@ -7,7 +7,7 @@ hero_sub: anoni.net
 tagline: 把全球网络隐私议题，带回华语地区的脉络。
 ---
 
-一群关注[匿名网络](docs:tools/what-is-anonymity-network/)与[网络自由](docs:basics/internet-freedom/)的社区，以台湾为据点。长期推广 Tor、Tails、OONI，并与 EFF、Tor Project、OONI 合作，把全球议题带回华语地区的脉络。
+一群关注[匿名网络](/about/anonymity-network/)与[网络自由](/about/internet-freedom/)的社区，以台湾为据点。长期推广 Tor、Tails、OONI，并与 EFF、Tor Project、OONI 合作，把全球议题带回华语地区的脉络。
 
 ## 2026 正在做的事
 

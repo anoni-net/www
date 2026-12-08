@@ -48,6 +48,13 @@ lead: 開源技術人組成的社群，關注匿名網路、隱私與網路自�
 
 2026-12-07 之前，社群首頁只載入 Umami 本身，網址的查詢參數原樣送出，也不理會 Do Not Track。文件站與新聞導讀早已有同樣的過濾，首頁到這天才補上（[anoni-net/www#123](https://github.com/anoni-net/www/issues/123)）。
 
+## 社群的觀點
+
+<ul class="rows">
+  <li><a class="row" href="/about/internet-freedom/"><span class="ic cat-community">ICON:web</span><span class="b"><span class="t">網路自由的三個面向</span><span class="d">社群如何理解網路自由，連線、個資與身分、金流三個面向，以及亞洲各地的審查與監控。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/about/anonymity-network/"><span class="ic cat-community">ICON:chat-question</span><span class="b"><span class="t">匿名網路</span><span class="d">匿名、隱私與規避審查的關係，各類參與者的需求，以及工具的四個層次。</span></span><span class="go">ICON:arrow-right</span></a></li>
+</ul>
+
 ## 治理、合作與品牌
 
 <ul class="rows">

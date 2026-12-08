@@ -122,12 +122,12 @@ S3 上的目录名与测项名称字段（`test_name`）的写法不同，目录
 
 台湾目前的观测集中在 `web_connectivity`，其他测项的样本量偏小。扩充在地观测的涵盖面时，`tor` 与 `dnscheck` 是与社区既有主题最接近的两个方向。
 
-要执行特定测项，可以在 [OONI Probe](https://ooni.org/install/) 桌面版或移动版的设置中挑选启用的测项。要邀集他人共同测试固定的网址列表，则用 [OONI Run v2](docs:tools/ooni-run-v2/) 建立链接分享，社区目前运维的链接 ID 是 `10328`。
+要执行特定测项，可以在 [OONI Probe](https://ooni.org/install/) 桌面版或移动版的设置中挑选启用的测项。要邀集他人共同测试固定的网址列表，则用 [OONI Run v2](/projects/asn-coverage/ooni-run-v2/) 建立链接分享，社区目前运维的链接 ID 是 `10328`。
 
 ## 相关阅读
 
 - [OONI 测量数据的结构](/projects/asn-coverage/ooni-data-format/)：一条 OONI 测量的字段组成与阅读方式
 - [OONI 的封锁判定方式](/projects/asn-coverage/ooni-blocking-determination/)：OONI 如何判定一个网站遭到封锁
 - [ASN 观测数据的提取与分析](/projects/asn-coverage/howto/)：观测数据的取用路径与分析方式
-- [OONI Run v2 操作说明](docs:tools/ooni-run-v2/)：建立与分享测试链接的方式
-- [什么是 OONI](docs:tools/what-is-ooni/)：OONI 的入门介绍
+- [OONI Run v2 操作说明](/projects/asn-coverage/ooni-run-v2/)：建立与分享测试链接的方式
+- [什么是 OONI](/projects/asn-coverage/what-is-ooni/)：OONI 的入门介绍

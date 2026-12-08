@@ -27,7 +27,7 @@ For what has changed since 2023, see the project home page, [OONI Coverage](/pro
 
 ### Ways to Help Fill the Gaps
 
-The most direct way to improve coverage is to keep one device measuring from an ASN nobody has covered yet. The community's OONI Run link `10328` is a ready-made entry point: install [OONI Probe](https://ooni.org/install/mobile) on a mobile device, tap the link once to set it up, and leave OONI Probe running in the background. The risks to weigh beforehand and the contents of the list are covered in the [OONI Run v2 guide](docs:tools/ooni-run-v2/).
+The most direct way to improve coverage is to keep one device measuring from an ASN nobody has covered yet. The community's OONI Run link `10328` is a ready-made entry point: install [OONI Probe](https://ooni.org/install/mobile) on a mobile device, tap the link once to set it up, and leave OONI Probe running in the background. The risks to weigh beforehand and the contents of the list are covered in the [OONI Run v2 guide](/projects/asn-coverage/ooni-run-v2/).
 
 Existing measurements cluster on a handful of fixed-line ASNs, and data from mobile carriers and Type II telecom operators is the scarcest, so helpers on mobile networks are especially valuable. Networks with no measurements yet are listed under "Networks without measurements" on the OONI Coverage page.
 
@@ -72,4 +72,4 @@ We plan to break coverage down by network type (mobile, home broadband). The fie
 - [ASN Observation Data Retrieval and Analysis](/projects/asn-coverage/howto/): the command-line tool for retrieving OONI's public data and computing coverage
 - [Call for OONI Measurements During Northern Taiwan's Mobile Throttle Drill on 13 August](/updates/2026/08/ooni-mobile-throttle-drill/): how measurements were spread across networks in July and August 2026, with HiNet alone at 39.3%
 - [Tor Relay Watch](/projects/pulse/): the community's other observation project
-- [Why networked freedom matters](docs:basics/internet-freedom/): the introduction on the docs site
+- [Networked freedom in the Asia-Pacific](/about/internet-freedom/): how anoni.net sees networked freedom, and censorship and surveillance across Asia

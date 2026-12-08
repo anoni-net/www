@@ -123,7 +123,7 @@ Taiwan's 5.0% falls in the range of unobstructed environments, an order of magni
 
 The bridge share alone cannot establish how heavy the blocking is. Vietnam's 1.18% sits below Germany's 1.93%, while Vietnam's network controls are generally considered the stricter of the two. Bridge use also has motives beyond national blocking: a corporate or campus network blocking Tor exit addresses, or someone not wanting the local network administrator to see Tor traffic, both push the share up. A high share almost always means something is in the way. A low share does not guarantee that nothing is.
 
-Measurements from [OONI](docs:tools/what-is-ooni/) (Open Observatory of Network Interference) agree: across 168,197 `tor` tests from Taiwan since 2023, confirmed blocking stands at 0[^6]:
+Measurements from [OONI](/projects/asn-coverage/what-is-ooni/) (Open Observatory of Network Interference) agree: across 168,197 `tor` tests from Taiwan since 2023, confirmed blocking stands at 0[^6]:
 
 | Year | Measurements | Anomaly rate | Confirmed blocking |
 |---|---|---|---|

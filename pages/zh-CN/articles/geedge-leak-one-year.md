@@ -23,7 +23,7 @@ Geedge 的系统大量使用 Linux、Kafka 等开源软件，部分代码的使�
 
 台湾的凌华科技在 2019 到 2020 年初出货一批硬件给 Geedge，Geedge 至今不在我们比对的美国与欧盟制裁名单上。
 
-想先了解背景，可以读文件站的[网络自由为什么重要](https://anoni.net/docs/zh-cn/basics/internet-freedom/)、[监控现在做得到什么](https://anoni.net/docs/zh-cn/basics/surveillance-capability/)、[什么是 Tor](https://anoni.net/docs/zh-cn/tools/what-is-tor/) 与 [VPN 的风险与选择](https://anoni.net/docs/zh-cn/tools/vpn-guide/)。
+想先了解背景，可以读[亚洲的网络自由](/about/internet-freedom/)，以及文件站的[监控现在做得到什么](https://anoni.net/docs/zh-cn/basics/surveillance-capability/)、[什么是 Tor](https://anoni.net/docs/zh-cn/tools/what-is-tor/) 与 [VPN 的风险与选择](https://anoni.net/docs/zh-cn/tools/vpn-guide/)。
 
 </details>
 

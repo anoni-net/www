@@ -48,6 +48,13 @@ lead: 开源技术人员组成的社区，关注匿名网络、隐私与网络�
 
 2026-12-07 之前，社区首页只加载 Umami 本身，网址的查询参数原样发送，也不理会 Do Not Track。文档站与新闻导读早已有同样的过滤，首页到这天才补上（[anoni-net/www#123](https://github.com/anoni-net/www/issues/123)）。
 
+## 社区的观点
+
+<ul class="rows">
+  <li><a class="row" href="/about/internet-freedom/"><span class="ic cat-community">ICON:web</span><span class="b"><span class="t">亚洲的网络自由</span><span class="d">从亚洲的语境理解网络审查、监控与平台压力，以及 OONI 观测与 Tor 能起到的作用。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/about/anonymity-network/"><span class="ic cat-community">ICON:chat-question</span><span class="b"><span class="t">匿名网络</span><span class="d">匿名、隐私与规避审查的关系，各类参与者的需求，以及工具的四个层次。</span></span><span class="go">ICON:arrow-right</span></a></li>
+</ul>
+
 ## 治理、合作与品牌
 
 <ul class="rows">

@@ -66,7 +66,7 @@ curl -s "https://api.ooni.org/api/v1/raw_measurement?measurement_uid=<measuremen
 
 !!! note "固定為 `127.0.0.1` 的 `probe_ip`"
 
-    OONI 刻意不收集測量者的真實 IP，`probe_ip` 欄位一律填入本機位址。回溯測量來源只能仰賴 `probe_asn` 與時間（同一條隱私邊界的提醒另見[OONI Run v2 操作說明](docs:tools/ooni-run-v2/)）。
+    OONI 刻意不收集測量者的真實 IP，`probe_ip` 欄位一律填入本機位址。回溯測量來源只能仰賴 `probe_asn` 與時間（同一條隱私邊界的提醒另見[OONI Run v2 操作說明](/projects/asn-coverage/ooni-run-v2/)）。
 
 ## 判定層的欄位
 
@@ -93,7 +93,7 @@ curl -s "https://api.ooni.org/api/v1/raw_measurement?measurement_uid=<measuremen
 | `http_experiment_failure` | HTTP 階段的失敗原因，例如 `"generic_timeout_error"` |
 | `control_failure` | 對照組本身是否失敗。有值時雙邊比對的前提不成立，判定結果不可信 |
 
-`blocking` 的四種值分別對應不同階段的異常（四種干預手法的概念說明見[什麼是 OONI](docs:tools/what-is-ooni/)）：`dns` 是解析結果與對照組不一致、`tcp_ip` 是封包送不到目標位址、`http-failure` 是連線建立後 HTTP 階段失敗、`http-diff` 是取得的內容與對照組不同（常見於封鎖告示頁）。
+`blocking` 的四種值分別對應不同階段的異常（四種干預手法的概念說明見[什麼是 OONI](/projects/asn-coverage/what-is-ooni/)）：`dns` 是解析結果與對照組不一致、`tcp_ip` 是封包送不到目標位址、`http-failure` 是連線建立後 HTTP 階段失敗、`http-diff` 是取得的內容與對照組不同（常見於封鎖告示頁）。
 
 !!! tip "容易誤判的兩個型別問題"
 
@@ -161,7 +161,7 @@ curl -s "https://api.ooni.org/api/v1/raw_measurement?measurement_uid=<measuremen
 
 - [OONI 的封鎖判定方式](/projects/asn-coverage/ooni-blocking-determination/)：判定欄位的計算方式，以及 `blocking` 有值為何不等於封鎖
 - [OONI 測項速查表](/projects/asn-coverage/ooni-nettests-map/)：ooni/spec 收錄的各個測項與對應的上游規格
-- [什麼是 OONI](docs:tools/what-is-ooni/)：OONI 的工具與資料集，以及四種干預手法的概念說明
+- [什麼是 OONI](/projects/asn-coverage/what-is-ooni/)：OONI 的工具與資料集，以及四種干預手法的概念說明
 - [ASN 觀測資料的擷取與分析](/projects/asn-coverage/howto/)：從公開 API 與 AWS S3 公開資料集批次擷取測量資料的作法
 - [ASN 多樣性與台灣的觀測缺口](/projects/asn-coverage/asn-diversity/)：台灣各 ASN 的 OONI 觀測涵蓋率分析
 - [OONI 網站檢測清單的維護](/join/ooni-test-list/)：OONI Probe 在台灣使用的網站檢測清單與維護方式

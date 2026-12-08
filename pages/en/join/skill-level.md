@@ -34,9 +34,9 @@ The three sections below each expand one tool across its three levels. Read acro
 
     ??? tip "Not there yet? Start here."
         1. Read "[What is Tor?](docs:tools/what-is-tor/)" (about 5–10 minutes)
-        2. Read "[What is an anonymity network?](docs:tools/what-is-anonymity-network/)"
+        2. Read "[Anonymity networks](/about/anonymity-network/)"
         3. Read "[Anonymity, privacy, pseudonymity, and confidentiality](docs:basics/anonymity-vs-privacy/)"
-        4. Read "[Why networked freedom matters](docs:basics/internet-freedom/)"
+        4. Read "[Networked freedom in the Asia-Pacific](/about/internet-freedom/)"
         5. Come back and check the items above to confirm your understanding.
 
     !!! abstract "Reference"
@@ -57,7 +57,7 @@ The three sections below each expand one tool across its three levels. Read acro
 
         ??? question "Why internet freedom matters, and what anonymous networks are"
 
-            Start with "[Why networked freedom matters](docs:basics/internet-freedom/)".
+            Start with "[Networked freedom in the Asia-Pacific](/about/internet-freedom/)".
 
             <i data-icon="octicons-question-24"></i> **More details**
 
@@ -185,7 +185,7 @@ The three sections below each expand one tool across its three levels. Read acro
         1. Complete all items in the Practice level first.
         2. Read "[Tor Relay Setup Guide](/join/setup-tor-relay/)" for the full installation and configuration process.
         3. See "[Tor Relay Watch](/projects/pulse/)" to learn how to observe relay status.
-        4. See "[Tor Snowflake](docs:tools/tor-snowflake/)" to learn how to run a Snowflake bridge via browser extension or standalone program.
+        4. See "[Tor Snowflake](/join/tor-snowflake/)" to learn how to run a Snowflake bridge via browser extension or standalone program.
 
     !!! abstract "Reference"
 
@@ -201,7 +201,7 @@ The three sections below each expand one tool across its three levels. Read acro
 
             1. Install the [Snowflake extension](https://snowflake.torproject.org/) in Chrome or Firefox.
             2. It runs automatically after installation. The extension icon shows the number of connections currently being relayed.
-            3. See the "[Tor Snowflake](docs:tools/tor-snowflake/)" page for detailed instructions.
+            3. See the "[Tor Snowflake](/join/tor-snowflake/)" page for detailed instructions.
 
         ??? question "Run the Tor service and connect via SOCKS v5"
 
@@ -264,7 +264,7 @@ The three sections below each expand one tool across its three levels. Read acro
 
         ??? question "Why internet freedom matters, and what anonymous networks are"
 
-            This background knowledge is the same as the Tor Awareness level. See the [Tor skills](#Tor-skills) section and "[Why networked freedom matters](docs:basics/internet-freedom/)".
+            This background knowledge is the same as the Tor Awareness level. See the [Tor skills](#Tor-skills) section and "[Networked freedom in the Asia-Pacific](/about/internet-freedom/)".
 
         ??? question "What is the current state of internet freedom in your region?"
 
@@ -411,15 +411,15 @@ The three sections below each expand one tool across its three levels. Read acro
     - [ ] I can describe differences in network surveillance and censorship across regions.
 
     ??? tip "Not there yet? Start here."
-        1. Read "[What is OONI?](docs:tools/what-is-ooni/)" (about 5–10 minutes)
-        2. Read "[Why networked freedom matters](docs:basics/internet-freedom/)"
+        1. Read "[What is OONI?](/projects/asn-coverage/what-is-ooni/)" (about 5–10 minutes)
+        2. Read "[Networked freedom in the Asia-Pacific](/about/internet-freedom/)"
         3. Come back and check the items above to confirm your understanding.
 
     !!! abstract "Reference"
 
         ??? question "What is OONI?"
 
-            Start with "[What is OONI?](docs:tools/what-is-ooni/)".
+            Start with "[What is OONI?](/projects/asn-coverage/what-is-ooni/)".
 
         ??? question "Network surveillance vs. network censorship"
 
@@ -438,7 +438,7 @@ The three sections below each expand one tool across its three levels. Read acro
             - **China**: Enforces strict internet blocks and censorship under the "Great Firewall," restricting access to many foreign websites and services.
             - **North Korea**: Ordinary people have almost no access to the global internet.
             - **Russia and Iran**: Carry out varying degrees of network surveillance and website blocking.
-            - See "[Why networked freedom matters](docs:basics/internet-freedom/)" for more context.
+            - See "[Networked freedom in the Asia-Pacific](/about/internet-freedom/)" for more context.
 
 === "Practice"
 

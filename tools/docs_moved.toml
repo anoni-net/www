@@ -598,3 +598,53 @@ docs = "regional/taiwan-digital-wallet-privacy.md"
 page = "articles/digital-wallet-privacy"
 langs = ["en"]
 import = true
+
+# 2026-12 文件站改成個人照著做的操作手冊，寫給組織、志工與社群規劃的七頁搬過來（toomore/anoni-net-ws#544）
+[[moved]]
+docs = "tools/what-is-ooni.md"
+page = "projects/asn-coverage/what-is-ooni"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "tools/ooni-run-v2.md"
+page = "projects/asn-coverage/ooni-run-v2"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "tools/tor-snowflake.md"
+page = "join/tor-snowflake"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+# 部落格的 Snowflake Volunteer 介紹，App 的段落併進 /join/tor-snowflake/，只轉址
+[[moved]]
+docs = "blog/posts/snowflake-volunteer-android-app.md"
+page = "join/tor-snowflake"
+langs = ["zh-TW", "zh-CN", "en"]
+import = false
+
+[[moved]]
+docs = "tools/what-is-anonymity-network.md"
+page = "about/anonymity-network"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "tools/tails-vs-whonix-vs-qubes.md"
+page = "articles/tails-vs-whonix-vs-qubes"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "basics/internet-freedom.md"
+page = "about/internet-freedom"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "scenarios/org-website-vulnerability.md"
+page = "join/org-website-vulnerability"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true

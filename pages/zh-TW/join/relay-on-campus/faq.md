@@ -30,7 +30,7 @@ description: 校方資訊中心、法務與網管對校園 Tor Relay 最常提�
 
     可以，Tor 網路需要各種類型的 Relay 才能維持健康。預設情況下，架設的 Relay 會擔任 Entry 或 Middle Relay，只在 Tor 節點之間轉送加密流量。Entry 與 Middle Relay 是維護成本最低的形式，也不會收到出口流量引起的投訴。
 
-    另外也可以選擇同時營運 Bridge 或 [Tor Snowflake](docs:tools/tor-snowflake/) 代理，協助身處網路審查地區的使用者連上 Tor。
+    另外也可以選擇同時營運 Bridge 或 [Tor Snowflake](/join/tor-snowflake/) 代理，協助身處網路審查地區的使用者連上 Tor。
 
     **台灣脈絡補充**
 

@@ -102,5 +102,5 @@ weight = priority / max(msmt_cnt, 0.1)
 
 - [参与开发的环境准备](/join/dev-setup/)：运行社区的分析工具前需要的开发环境
 - [Tor 中继节点观测](/projects/pulse/)：社区的另一个观测项目，每小时收集台湾与邻近地区的 Tor 中继节点数据
-- [什么是 OONI](docs:tools/what-is-ooni/)：OONI 的运作方式，以及适合与不适合的用途
-- [网络自由为什么重要](docs:basics/internet-freedom/)：网络审查与网络自由的背景
+- [什么是 OONI](/projects/asn-coverage/what-is-ooni/)：OONI 的运作方式，以及适合与不适合的用途
+- [亚洲的网络自由](/about/internet-freedom/)：网络审查与网络自由的背景

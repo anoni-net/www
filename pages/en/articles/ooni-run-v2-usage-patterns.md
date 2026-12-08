@@ -8,7 +8,7 @@ date: 2026-06-02
 
 OONI Run v2 has produced 14.17 million measurements worldwide, and 72% of them come from three lists. The highest-volume lists all work the same way: each one targets a single censorship or blocking phenomenon, and a continuously running measurement backend executes it on a schedule, accumulating data over time. We surveyed every Run v2 link to measure how concentrated the usage is, and to draw out what the pattern offers communities that want to run their own local connectivity observation.
 
-OONI Run v2 lets anyone compose a list of websites, generate a link from it, and have others run that list with one tap in OONI Probe, with every result going into OONI's public dataset (the [OONI Run v2 guide](docs:tools/ooni-run-v2/) on the docs site covers how to use it). It lets you define your own measurement targets without writing code, yet few people know the feature or have used it, so we wanted to see how it is actually used.
+OONI Run v2 lets anyone compose a list of websites, generate a link from it, and have others run that list with one tap in OONI Probe, with every result going into OONI's public dataset (the [OONI Run v2 guide](/projects/asn-coverage/ooni-run-v2/) on the docs site covers how to use it). It lets you define your own measurement targets without writing code, yet few people know the feature or have used it, so we wanted to see how it is actually used.
 
 ## Method
 
@@ -127,7 +127,7 @@ The data in this report is a snapshot taken on 2026-06-01, pulled link by link f
 
 ## Related reading
 
-- [OONI Run v2 for regional measurement](docs:tools/ooni-run-v2/)
+- [OONI Run v2 for regional measurement](/projects/asn-coverage/ooni-run-v2/)
 - [OONI Coverage](/projects/asn-coverage/)
 - [OONI Measurements of Northern Taiwan's 30-Minute Mobile Throttle on 13 August](/articles/ooni-mobile-throttle-results/)
 - [Tor Relay Watch](/projects/pulse/)

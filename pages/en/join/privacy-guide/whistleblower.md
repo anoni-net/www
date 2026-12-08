@@ -98,7 +98,7 @@ Whistleblowers rarely act alone, and journalists and lawyers are the two nodes t
 
 Advocating for Tor, Tails, SecureDrop, encrypted messaging, and threat modelling puts the community on the same chain of problems. PIWPA covers the public sector whistleblower's position after identification, and anonymity tools cover the ability to avoid identification during the act, so the two are used together.
 
-The private sector gap is where policy advocacy has room to work. EU Directive 2019/1937 and the UK's Public Interest Disclosure Act both cover the private sector, and the US Sarbanes-Oxley Act covers employees of listed companies and their contractors. Taiwan's next round of amendments is worth tracking. Whistleblower protection is also personal data and identity in a concrete setting, the second of the three layers in [why networked freedom matters](docs:basics/internet-freedom/), where a technical community's tools and its policy advocacy meet.
+The private sector gap is where policy advocacy has room to work. EU Directive 2019/1937 and the UK's Public Interest Disclosure Act both cover the private sector, and the US Sarbanes-Oxley Act covers employees of listed companies and their contractors. Taiwan's next round of amendments is worth tracking. Whistleblower protection is also personal data and identity in a concrete setting, the second of the three layers in [Networked freedom in the Asia-Pacific](/about/internet-freedom/), where a technical community's tools and its policy advocacy meet.
 
 ## Sources
 

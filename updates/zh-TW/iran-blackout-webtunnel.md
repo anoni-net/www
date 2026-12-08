@@ -8,7 +8,7 @@ date: 2026-05-28
 
 !!! tip "在台灣，你也可以幫上忙"
 
-    手上有一台 VPS（雲端主機）或實體主機，再加一個網域，就能架一個 Tor WebTunnel 橋接，讓被審查切斷的人能連回外面的網路。架不了伺服器也沒關係，打開瀏覽器執行 [Snowflake](docs:tools/tor-snowflake/) 一樣能貢獻匿名流量。
+    手上有一台 VPS（雲端主機）或實體主機，再加一個網域，就能架一個 Tor WebTunnel 橋接，讓被審查切斷的人能連回外面的網路。架不了伺服器也沒關係，打開瀏覽器執行 [Snowflake](/join/tor-snowflake/) 一樣能貢獻匿名流量。
 
     伺服器規格、法律考量與完整架設步驟，都整理在 [**Tor WebTunnel 橋接架設指南**](/join/setup-tor-webtunnel/)。
 
@@ -79,7 +79,7 @@ date: 2026-05-28
 
 Tor 的橋接有好幾種，差別在於「有多難被審查者封鎖」。
 
-[Snowflake](docs:tools/tor-snowflake/) 門檻最低，開個瀏覽器分頁就能幫人連線，不必準備伺服器，誰都能馬上上手，在多數受審查的地方都很有用。它走 WebRTC（瀏覽器做視訊通話用的那種即時連線技術），這種流量跟一般瀏覽網頁長得不太一樣，在過濾特別嚴的環境裡比較容易被認出來。另一種叫 obfs4 的橋接，把流量變成一團看不出規律的雜訊，但審查系統用深度封包檢測（DPI，逐筆分析連線、判斷要不要放行的技術）仍可能認出它不像正常上網而擋掉。
+[Snowflake](/join/tor-snowflake/) 門檻最低，開個瀏覽器分頁就能幫人連線，不必準備伺服器，誰都能馬上上手，在多數受審查的地方都很有用。它走 WebRTC（瀏覽器做視訊通話用的那種即時連線技術），這種流量跟一般瀏覽網頁長得不太一樣，在過濾特別嚴的環境裡比較容易被認出來。另一種叫 obfs4 的橋接，把流量變成一團看不出規律的雜訊，但審查系統用深度封包檢測（DPI，逐筆分析連線、判斷要不要放行的技術）仍可能認出它不像正常上網而擋掉。
 
 WebTunnel 的做法不同，它把 Tor 流量包進一個真正的 HTTPS 連線裡（就是平常瀏覽器網址列上鎖、開頭 https 的那種安全連線）。在審查者眼中，連到 WebTunnel 橋接跟連到一個普通網站沒有兩樣。要封鎖它，就得連帶封掉大量正常的 HTTPS 網站，代價高到審查者通常下不了手。WebTunnel 因此成為最難被封鎖的橋接之一，在中國、俄羅斯都已經實際派上用場。
 
@@ -101,7 +101,7 @@ WebTunnel 的做法不同，它把 Tor 流量包進一個真正的 HTTPS 連線�
 
 - <i data-icon="tunnel-outline"></i> [**Tor WebTunnel 橋接架設指南**](/join/setup-tor-webtunnel/)
 
-如果沒辦法協助架設 WebTunnel，也可以打開瀏覽器執行 [Snowflake](docs:tools/tor-snowflake/)，開著分頁就能貢獻匿名流量，幫連不上 Tor 的人繞過審查。等你準備好投入一台伺服器，再回來架 WebTunnel。
+如果沒辦法協助架設 WebTunnel，也可以打開瀏覽器執行 [Snowflake](/join/tor-snowflake/)，開著分頁就能貢獻匿名流量，幫連不上 Tor 的人繞過審查。等你準備好投入一台伺服器，再回來架 WebTunnel。
 
 ## 不只是伊朗
 
@@ -114,9 +114,9 @@ WebTunnel 的做法不同，它把 Tor 流量包進一個真正的 HTTPS 連線�
 ## 相關閱讀
 
 - [Tor WebTunnel 橋接架設指南](/join/setup-tor-webtunnel/)
-- [Tor Snowflake 橋接點](docs:tools/tor-snowflake/)
+- [Tor Snowflake 橋接點](/join/tor-snowflake/)
 - [Tor Relay 架設指南](/join/setup-tor-relay/)
-- [網路自由為什麼重要](docs:basics/internet-freedom/)
+- [網路自由為什麼重要](/about/internet-freedom/)
 - [2025 年 10 月國際網路自由觀察](/updates/2025/10/internetfreedom-oct2025/)
 
 [^1]: [Cloudflare Radar（Iran）](https://radar.cloudflare.com/ir) - Cloudflare Radar

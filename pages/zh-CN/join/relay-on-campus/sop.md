@@ -304,7 +304,7 @@ UFW 也要放行对应的 IPv6 流量。IPv6 虽然是可选项目，对 Tor 网
 
     - **回报案例**：通过[服务](/services/)页面的渠道联系匿名网络社区 anoni.net，我们会把你的案例加进[Tor Relay 校园建立研究专题](/join/relay-on-campus/)的「已完成的工作」，让之后加入的学校有更多参考
     - **长期运维**：[Tor Relay 架设指南](/join/setup-tor-relay/)有 nyx 监控的配置，常见问题一节补充了软件更新与入口节点的选定方式
-    - **其他贡献方式**：另外运行 [Tor Snowflake](docs:tools/tor-snowflake/) 的代理，协助受审查地区的用户连上 Tor
+    - **其他贡献方式**：另外运行 [Tor Snowflake](/join/tor-snowflake/) 的代理，协助受审查地区的用户连上 Tor
 
 ## 相关阅读
 

@@ -62,7 +62,7 @@ WebTunnel 是 Tor 网桥类型中的一种，帮助 Tor 用户在无法直接连
 
 因此，我们无法统计目前有多少台 Tor WebTunnel 的网桥建立在台湾。如果您有兴趣，可以参考 “[WebTunnel Docker setup](https://community.torproject.org/relay/setup/webtunnel/docker/)” 来建立，或者如果您已经有一个配置了 nginx 的服务，可以提供一个路径给 WebTunnel 网桥连接来[贡献一个节点](https://community.torproject.org/relay/setup/webtunnel/)，我们对此非常感谢！
 
-当然，还有更简单的方法来协助贡献一个网桥，就是通过浏览器的方式建立 [Tor Snowflake 网桥](docs:tools/tor-snowflake/)！
+当然，还有更简单的方法来协助贡献一个网桥，就是通过浏览器的方式建立 [Tor Snowflake 网桥](/join/tor-snowflake/)！
 
 ## 最后
 

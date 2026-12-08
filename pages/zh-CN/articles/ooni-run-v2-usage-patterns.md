@@ -8,7 +8,7 @@ date: 2026-06-02
 
 全世界的 OONI Run v2 累积产出 1,417 万笔检测，其中 72% 来自 3 条清单。占比最高的几条清单做法相同，每条只针对一个特定的审查或封锁现象，由持续运行的测量后端定期执行、长期累积数据。我们普查了全部的 Run v2 检测链接，量出集中的程度，也整理出这套做法对想做本地连接观测的社区有哪些参考价值。
 
-OONI Run v2 让任何人自行编一份网站清单、生成一条链接，其他人用 OONI Probe 打开链接就会照清单测一轮，结果一律进入 OONI 的公开数据集（操作方式见文档站的 [OONI Run v2 操作说明](docs:tools/ooni-run-v2/)）。不必写程序就能定义自己的观测目标，但知道、用过的人不多，我们因此想盘点它实际的使用方式。
+OONI Run v2 让任何人自行编一份网站清单、生成一条链接，其他人用 OONI Probe 打开链接就会照清单测一轮，结果一律进入 OONI 的公开数据集（操作方式见文档站的 [OONI Run v2 操作说明](/projects/asn-coverage/ooni-run-v2/)）。不必写程序就能定义自己的观测目标，但知道、用过的人不多，我们因此想盘点它实际的使用方式。
 
 ## 普查方法
 
@@ -127,7 +127,7 @@ OONI 团队与做数据分析的伙伴可以利用 aggregation API 的 `ooni_run
 
 ## 相关阅读
 
-- [OONI Run v2 操作说明](docs:tools/ooni-run-v2/)
+- [OONI Run v2 操作说明](/projects/asn-coverage/ooni-run-v2/)
 - [OONI 观测覆盖率](/projects/asn-coverage/)
 - [ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)
 - [8/13 台湾北部移动网络降速 30 分钟的 OONI 测量记录](/articles/ooni-mobile-throttle-results/)

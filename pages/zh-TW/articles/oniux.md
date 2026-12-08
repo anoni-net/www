@@ -109,7 +109,7 @@ oniux 裡的 `onion0` 介面由 onionmasq 提供。onionmasq 是 Tor Project 用
 
 ## 社群的看法
 
-oniux 最適合命令列工具與腳本，例如量測腳本、套件下載或臨時的 `curl` 查詢。這類程式常常不支援代理設定，或是靜態連結，逐一設定 SOCKS 容易漏掉。oniux 決定封包的去向，但不會改變應用程式自己透露的資訊。cookie、登入的帳號與瀏覽器指紋經由 Tor 一樣能辨識出使用者，瀏覽網頁仍然要用 Tor Browser。oniux 只支援 Linux，也還在實驗階段。高風險的工作比較適合整台機器隔離的系統，例如 Tails 或 Whonix（文件站的 [Tails、Whonix、Qubes 的差別](docs:tools/tails-vs-whonix-vs-qubes/)有比較）。
+oniux 最適合命令列工具與腳本，例如量測腳本、套件下載或臨時的 `curl` 查詢。這類程式常常不支援代理設定，或是靜態連結，逐一設定 SOCKS 容易漏掉。oniux 決定封包的去向，但不會改變應用程式自己透露的資訊。cookie、登入的帳號與瀏覽器指紋經由 Tor 一樣能辨識出使用者，瀏覽網頁仍然要用 Tor Browser。oniux 只支援 Linux，也還在實驗階段。高風險的工作比較適合整台機器隔離的系統，例如 Tails 或 Whonix（文件站的 [Tails、Whonix、Qubes 的差別](/articles/tails-vs-whonix-vs-qubes/)有比較）。
 
 ## 致謝與來源
 

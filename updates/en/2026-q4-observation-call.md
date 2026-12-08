@@ -90,7 +90,7 @@ The list covers 10 services we run ourselves and checks whether each provider's 
     - If you have time, you can also run the Websites test, which checks a list of addresses one by one and takes a few minutes on a normal connection
     - OONI measurement data is public and includes the ASN (autonomous system number, roughly one provider's slice of the network) and the time, but not your IP address
     - Afterwards you can find the records in [OONI Explorer](https://explorer.ooni.org/search?ooni_run_link_id=10328) under link ID `10328`
-    - On Android, OONI Probe is also available from F-Droid. See [What is OONI](docs:tools/what-is-ooni/) for an introduction
+    - On Android, OONI Probe is also available from F-Droid. See [What is OONI](/projects/asn-coverage/what-is-ooni/) for an introduction
     - In the third-quarter [report](/projects/reports/2026-q3/), Chunghwa Telecom's mobile network had 17% of users but 0.3% of measurements, and nearly 90% of the measurements from link `10328` came from Taiwan Mobile
 
 ## Home cable broadband with no measurements
@@ -105,13 +105,13 @@ Several cable broadband providers in Taiwan had no measurements at all last quar
 
 ## Readers outside Taiwan {#outside-taiwan}
 
-OONI measurement data is public and records your network provider and the time, which can reveal roughly where you are, so weigh the risks where you live before taking part. Running OONI Probe may be illegal in some places, or attract attention from your provider (see the [OONI Run v2 guide](docs:tools/ooni-run-v2/) on the docs site). In Hong Kong, surveillance and the chilling effect have grown since the 2020 National Security Law, so read the Hong Kong section of [VPN risks and choices](docs:tools/vpn-guide/) first. This post cannot make that judgement for you, so decide based on your own situation. If you are in mainland China or anywhere else with strict censorship, please do not run measurements or relay Tor traffic, and look at the [ways to help that need no equipment](#no-equipment) instead.
+OONI measurement data is public and records your network provider and the time, which can reveal roughly where you are, so weigh the risks where you live before taking part. Running OONI Probe may be illegal in some places, or attract attention from your provider (see the [OONI Run v2 guide](/projects/asn-coverage/ooni-run-v2/) on the docs site). In Hong Kong, surveillance and the chilling effect have grown since the 2020 National Security Law, so read the Hong Kong section of [VPN risks and choices](docs:tools/vpn-guide/) first. This post cannot make that judgement for you, so decide based on your own situation. If you are in mainland China or anywhere else with strict censorship, please do not run measurements or relay Tor traffic, and look at the [ways to help that need no equipment](#no-equipment) instead.
 
 Meetup talks can be given online over Jitsi, with no recording and under a pseudonym if you like, and speakers outside Taiwan are welcome to submit (see [talk topics](#talks)). If you have weighed the risks and decided you can take part, there are three more things you can do from outside Taiwan.
 
 ### Snowflake
 
-[Snowflake](docs:tools/tor-snowflake/) lets your browser relay Tor connections for people in censored regions. You only need to install a browser extension, the default bandwidth use is small, and it is the easiest way to help, though it does not show up in the monitoring figures. Your address is not listed publicly, but the people connecting through you can see it. Running it on a company or school network means using that organization's connection to carry other people's traffic, so check the rules first. The Snowflake page on the docs site also covers what readers in Hong Kong should weigh before taking part, so read it before installing.
+[Snowflake](/join/tor-snowflake/) lets your browser relay Tor connections for people in censored regions. You only need to install a browser extension, the default bandwidth use is small, and it is the easiest way to help, though it does not show up in the monitoring figures. Your address is not listed publicly, but the people connecting through you can see it. Running it on a company or school network means using that organization's connection to carry other people's traffic, so check the rules first. The Snowflake page on the docs site also covers what readers in Hong Kong should weigh before taking part, so read it before installing.
 
 ### OONI measurements where you are
 

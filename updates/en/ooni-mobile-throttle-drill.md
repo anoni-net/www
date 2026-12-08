@@ -32,7 +32,7 @@ All times are Taipei time (UTC+8), with UTC in the tables. The drill window is *
 
 ### Before the day
 
-Install [OONI Probe](https://ooni.org/install/): free and open source, on the App Store, Google Play, and F-Droid ([more about OONI](docs:tools/what-is-ooni/)). First launch runs through an onboarding flow, so installing on the day itself is cutting it too fine. Run it once after installing to confirm it completes normally.
+Install [OONI Probe](https://ooni.org/install/): free and open source, on the App Store, Google Play, and F-Droid ([more about OONI](/projects/asn-coverage/what-is-ooni/)). First launch runs through an onboarding flow, so installing on the day itself is cutting it too fine. Run it once after installing to confirm it completes normally.
 
 Then set an alarm for `14:35`, the run that matters most, and add `14:15` and `15:10` if you can. Remembering mid-afternoon is the hard part, and an alarm is more reliable than memory. If you miss it, take the `15:10` run instead; a single measurement is still worth submitting.
 

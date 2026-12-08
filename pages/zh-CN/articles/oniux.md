@@ -109,7 +109,7 @@ oniux 里的 `onion0` 接口由 onionmasq 提供。onionmasq 是 Tor Project 用
 
 ## 社区的看法
 
-oniux 最适合命令行工具与脚本，例如测量脚本、软件包下载或临时的 `curl` 查询。这类程序常常不支持代理配置，或是静态链接，逐一配置 SOCKS 容易漏掉。oniux 决定数据包的去向，但不会改变应用程序自己透露的信息。cookie、登录的账号与浏览器指纹经由 Tor 一样能识别出用户，浏览网页仍然要用 Tor Browser。oniux 只支持 Linux，也还在实验阶段。高风险的工作比较适合整台机器隔离的系统，例如 Tails 或 Whonix（文档站的 [Tails、Whonix、Qubes 的差别](docs:tools/tails-vs-whonix-vs-qubes/)有比较）。
+oniux 最适合命令行工具与脚本，例如测量脚本、软件包下载或临时的 `curl` 查询。这类程序常常不支持代理配置，或是静态链接，逐一配置 SOCKS 容易漏掉。oniux 决定数据包的去向，但不会改变应用程序自己透露的信息。cookie、登录的账号与浏览器指纹经由 Tor 一样能识别出用户，浏览网页仍然要用 Tor Browser。oniux 只支持 Linux，也还在实验阶段。高风险的工作比较适合整台机器隔离的系统，例如 Tails 或 Whonix（文档站的 [Tails、Whonix、Qubes 的差别](/articles/tails-vs-whonix-vs-qubes/)有比较）。
 
 ## 致谢与来源
 

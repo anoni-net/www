@@ -45,8 +45,8 @@ kind: event
 
 <div class="grid cards" markdown>
 
-- [<i data-icon="fontawesome-regular-circle-question"></i> 什麼是 OONI？](docs:tools/what-is-ooni/)
-- [<i data-icon="fontawesome-regular-circle-question"></i> 網路自由為什麼重要？](docs:basics/internet-freedom/)
+- [<i data-icon="fontawesome-regular-circle-question"></i> 什麼是 OONI？](/projects/asn-coverage/what-is-ooni/)
+- [<i data-icon="fontawesome-regular-circle-question"></i> 網路自由為什麼重要？](/about/internet-freedom/)
 - [<i data-icon="octicons-mark-github-24"></i> 專案研究預先準備](/join/dev-setup/)
 
 </div>

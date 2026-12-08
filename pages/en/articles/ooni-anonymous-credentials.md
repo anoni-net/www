@@ -56,5 +56,5 @@ As a community that builds on OONI data for Taiwan and its neighbours, we will b
 
 - [Faulty Measurement Detection and Anonymous Credentials at OONI](/articles/ooni-faulty-measurements/)
 - [Zero-Knowledge Identity and Payments](/articles/zk-identity-payments/)
-- [What is OONI](docs:tools/what-is-ooni/)
+- [What is OONI](/projects/asn-coverage/what-is-ooni/)
 - [Requirements for OONI's anonymous credentials](https://ooni.org/post/2025-requirements-for-oonis-anonymous-credentials/)

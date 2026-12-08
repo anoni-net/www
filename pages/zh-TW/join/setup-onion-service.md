@@ -7,7 +7,7 @@ Onion 服務讓別人透過 Tor 直接連到你的伺服器，過程中不需要
 
 !!! info "與中繼、橋接的差別"
 
-    營運 [Tor 中繼節點](/join/setup-tor-relay/)、[WebTunnel 橋接](/join/setup-tor-webtunnel/)與 [Snowflake](docs:tools/tor-snowflake/)，是**把頻寬貢獻給 Tor 網路**、替別人轉送流量。
+    營運 [Tor 中繼節點](/join/setup-tor-relay/)、[WebTunnel 橋接](/join/setup-tor-webtunnel/)與 [Snowflake](/join/tor-snowflake/)，是**把頻寬貢獻給 Tor 網路**、替別人轉送流量。
 
     Onion 服務則是**用 Tor 架設自己的網站**，只提供自己的內容、不轉送他人的流量，也不增加 Tor 網路的容量。兩者的風險、法律處境與維運負擔都不同。
 

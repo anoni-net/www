@@ -40,7 +40,7 @@ lead: 隨時都可以參與，不需要先具備技術背景。
 
 ### 長期開機的機器與穩定頻寬
 
-從 [Tor 中繼節點](/join/setup-tor-relay/)開始，頻寬不足或 IP 會變動的話改架 [WebTunnel 橋接](/join/setup-tor-webtunnel/)，各篇的步驟在下方「架設與營運」。門檻最低的是 [Snowflake](docs:tools/tor-snowflake/)，瀏覽器開著那一頁就在協助受審查地區的使用者連上 Tor。架設之前可以先看 [Tor 中繼節點觀測](/projects/pulse/)，了解台灣現在有多少節點、分布在哪些 ASN。
+從 [Tor 中繼節點](/join/setup-tor-relay/)開始，頻寬不足或 IP 會變動的話改架 [WebTunnel 橋接](/join/setup-tor-webtunnel/)，各篇的步驟在下方「架設與營運」。門檻最低的是 [Snowflake](/join/tor-snowflake/)，瀏覽器開著那一頁就在協助受審查地區的使用者連上 Tor。架設之前可以先看 [Tor 中繼節點觀測](/projects/pulse/)，了解台灣現在有多少節點、分布在哪些 ASN。
 
 ### 程式與資料
 
@@ -59,6 +59,7 @@ lead: 隨時都可以參與，不需要先具備技術背景。
 架起一個 Tor 中繼節點或橋接，受審查地區的使用者就多一個連上 Tor 的入口。各篇從安裝寫到上線之後的維運，也說明在台灣架設時要留意的法規與網路環境。在學校架設中繼節點的提案與溝通，見 [Tor Relay 校園建立研究專題](/join/relay-on-campus/)。
 
 <ul class="rows">
+  <li><a class="row" href="/join/tor-snowflake/"><span class="ic cat-relay">ICON:snowflake</span><span class="b"><span class="t">Tor Snowflake 橋接點</span><span class="d">開著瀏覽器分頁、擴充套件或手機 App，替受審查地區的 Tor 使用者轉發連線，不需要伺服器。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/setup-tor-relay/"><span class="ic cat-relay">ICON:server-network</span><span class="b"><span class="t">Tor Relay 架設指南</span><span class="d">中繼、橋接與出口節點的差別，安裝、設定與監控，以及架設前要評估的法律與行政事項。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/setup-tor-webtunnel/"><span class="ic cat-relay">ICON:tunnel-outline</span><span class="b"><span class="t">Tor WebTunnel 橋接架設指南</span><span class="d">把 Tor 流量偽裝成一般的 HTTPS 連線，從網域、TLS、nginx 反向代理到 Docker 的步驟。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/setup-signal-proxy/"><span class="ic cat-relay">ICON:chat-processing-outline</span><span class="b"><span class="t">Signal Proxy 架設指南</span><span class="d">用 Signal 官方的 Docker 套件架一台轉接伺服器，讓被封鎖地區的人連回 Signal。</span></span><span class="go">ICON:arrow-right</span></a></li>
@@ -74,6 +75,7 @@ lead: 隨時都可以參與，不需要先具備技術背景。
   <li><a class="row" href="/join/tor-project/"><span class="ic cat-relay">ICON:simple-torproject</span><span class="b"><span class="t">參與 Tor Project</span><span class="d">從翻譯、營運中繼、舉辦 meetup 到回報問題，參與 Tor 上游的方式與官方溝通管道。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/ooni-test-list/"><span class="ic cat-observe">ICON:list-status</span><span class="b"><span class="t">OONI 網站檢測清單的維護</span><span class="d">OONI Probe 檢測網站時依據的清單如何分類、排定頻率，台灣的 tw.csv 如何參與維護。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/dev-setup/"><span class="ic cat-dev">ICON:octicons-mark-github-24</span><span class="b"><span class="t">參與開發的環境準備</span><span class="d">參與文件站、Pulse 與 ASN Coverage 開發前需要的帳號、工具與 Pull Request 流程。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/org-website-vulnerability/"><span class="ic cat-secure">ICON:shield-search</span><span class="b"><span class="t">組織網站遇到重大漏洞時的確認與應對</span><span class="d">給負責協會、NGO 網站的非工程師，網站各層由誰更新、要問主機商的問題與修補後的檢查。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/about/partners/"><span class="ic cat-community">ICON:handshake-outline</span><span class="b"><span class="t">組織合作</span><span class="d">給公民團體、倡議組織與新聞媒體的合作說明。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/writing-style/"><span class="ic cat-content">ICON:format-letter-case</span><span class="b"><span class="t">寫作風格規範</span><span class="d">社群首頁、文件站與新聞導讀共用的句型、標點、用詞與譯名規則。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/contributor-handbook/"><span class="ic cat-content">ICON:folder-open-outline</span><span class="b"><span class="t">貢獻者百科</span><span class="d">文件站的檔案命名、連結與文章格式、PR 流程與 Issue 分類，以及新貢獻者第一週會遇到的疑問。</span></span><span class="go">ICON:arrow-right</span></a></li>

@@ -45,8 +45,8 @@ kind: event
 
 <div class="grid cards" markdown>
 
-- [<i data-icon="chat-question"></i> 什么是 OONI？](docs:tools/what-is-ooni/)
-- [<i data-icon="chat-question"></i> 网络自由为什么重要？](docs:basics/internet-freedom/)
+- [<i data-icon="chat-question"></i> 什么是 OONI？](/projects/asn-coverage/what-is-ooni/)
+- [<i data-icon="chat-question"></i> 网络自由为什么重要？](/about/internet-freedom/)
 - [<i data-icon="chat-question"></i> 什么是 Tor？](docs:tools/what-is-tor/)
 - [<i data-icon="chat-question"></i> 什么是 Tails？](docs:tools/what-is-tails/)
 - [<i data-icon="octicons-mark-github-24"></i> 项目研究预先准备](/join/dev-setup/)
