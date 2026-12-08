@@ -41,7 +41,7 @@ How much this matters depends on how long the content has to stay secret. Everyd
 
 There is no reason to delete accounts or stop using encryption tools. Signal and the major browsers already use post-quantum protection, and for most people keeping software updated is enough.
 
-## Hybrid key exchange
+## Hybrid key exchange { #hybrid }
 
 Most of the responses this time add an algorithm that resists quantum computers alongside the existing one, an approach called hybrid. In X25519MLKEM768, the key exchange browsers use, a connection derives one key with the classical X25519 and another with the post-quantum ML-KEM, then combines them into the key that actually encrypts the traffic.
 
