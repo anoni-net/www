@@ -67,7 +67,30 @@ Monero 研究實驗室的討論寫明，即使是即將採用的新位址格式�
 - **保持更新**：Signal 與主流瀏覽器都已加入後量子的混合金鑰交換，保護隨軟體更新自動啟用，瀏覽器要連到也支援的網站才會用上。Signal 與瀏覽器各自保護到哪裡，見文件站的[端對端加密的保護範圍](docs:basics/e2ee/)
 - **不必換工具**：從已經支援後量子的 Signal 換到還沒支援的工具，保護反而變少。Matrix 的加密到 12 月還沒有後量子機制
 - **長期保存的檔案**：十年後仍需保密的檔案，可以加密給後量子金鑰。age 命令列工具從 12 月 1 日發布的 1.4.0 版起，`age-keygen` 預設產生後量子金鑰。文件站的 [age 檔案加密工具](docs:utils/age/)同樣預設產生後量子金鑰，在瀏覽器裡就能加密
-- **自己管理伺服器**：確認 SSH 與 TLS 實際協商到後量子金鑰交換，也確認網站的憑證鏈裡沒有 P-256 金鑰的憑證機構，在 2027 年 3 月 15 日前換發。檢查方法整理在[後量子密碼概觀](/articles/post-quantum/)
+- **自己管理伺服器**：確認 SSH 與 TLS 實際協商到後量子金鑰交換，也確認網站的憑證鏈裡沒有 P-256 金鑰的憑證機構，在 2027 年 3 月 15 日前換發。要換哪些演算法、換成什麼，整理在下方的[演算法的替換清單](#replace)
+
+## 演算法的替換清單 { #replace }
+
+下表給自己管理網站、伺服器或 VPN 的人，也可以直接轉給負責的 IT 人員。NSA 沒有點名受影響的演算法，表裡每一列都寫出依據，包含有期限的瀏覽器政策、防範「現在收集、未來解密」現在就能做的升級，以及後量子版本剛推出、先用過渡做法的部分。
+
+| 用在哪裡 | 目前常見的演算法 | 換成 | 期限與依據 |
+|---|---|---|---|
+| 網站憑證鏈裡的憑證機構（中繼與根憑證） | ECDSA P-256 | 請憑證機構或託管業者換發，改由不使用 P-256 的憑證機構簽發，Chrome 建議選符合 CNSA 1.0 的（P-384 或 RSA 3072 以上） | 2027 年 3 月 15 日前，之後 Chrome 與 Edge 會顯示整頁警告[^12][^13] |
+| 網站自己的憑證金鑰 | ECDSA P-256 | ECDSA P-384 或 RSA 3072，後量子的 Merkle Tree Certificates（MTC）預計 2027 年初開始提供 | Chrome 與 Edge 建議，沒有期限[^12][^13]。Let's Encrypt 也建議申請時預設 P-384 或 RSA 3072[^25] |
+| 網站連線（TLS）的金鑰交換 | X25519、P-256 | 混合的 X25519MLKEM768 | 現在就能升級，OpenSSL 3.5 起預設提供[^26] |
+| SSH 連線的金鑰交換 | curve25519-sha256、ecdh-sha2-nistp256 | 混合的 mlkem768x25519-sha256 | OpenSSH 10.0 起預設，兩端都要支援[^27] |
+| SSH 的主機與登入金鑰 | ssh-ed25519、ecdsa-sha2-nistp256 | 混合簽章 ssh-mldsa44-ed25519 | OpenSSH 10.5 起可用，兩端都要升級[^27]。NSA 的盤點清單要求標出 EdDSA 與 P-384、P-521 以外的曲線（依 Valsorda 引述）[^7] |
+| 內部自建的憑證系統（VPN、內網、裝置） | ECDSA P-256、RSA 2048 | ML-DSA，暫時做不到時根憑證用 RSA 3072 或 P-384 | NSA 的建議（依 Valsorda 引述）[^7] |
+| VPN | WireGuard 與 IPsec 的橢圓曲線金鑰交換 | WireGuard 加上以後量子演算法產生的預先共享金鑰，IPsec 加上 ML-KEM | 防範現在收集、未來解密，做法見[後量子密碼概觀](/articles/post-quantum/) |
+| 檔案與郵件加密 | age 的 X25519 金鑰、PGP 的 RSA 或 Curve25519 金鑰 | age 1.4.0 的後量子金鑰，PGP 的後量子支援各軟體還不一致 | 需要長期保密的先換[^19] |
+| 軟體與韌體簽章 | RSA、ECDSA、EdDSA | ML-DSA 或 SLH-DSA | NIST 的時程，所有會被量子電腦破解的公鑰演算法 2030 年後不建議使用，2035 年後禁止使用[^28] |
+| 對稱加密與雜湊 | AES、SHA-256 | 不必更換 | NIST 評估 AES-128 以上仍符合後量子的安全等級，SHA-1 在 2030 年後禁用[^28] |
+
+網站的憑證鏈可以用 `openssl s_client -showcerts` 取出每一層，再用 `openssl x509 -noout -text` 檢查，憑證機構那幾層的 `ASN1 OID` 出現 `prime256v1` 就是 P-256。網站放在 Cloudflare 或其他託管服務後面時，憑證機構由業者選擇，請直接詢問業者的換發計畫。
+
+金鑰交換多半升級軟體即可。伺服器的 OpenSSL 升到 3.5 以上之後，nginx 不必改設定就會提供 X25519MLKEM768，自行指定 `ssl_ecdh_curve` 的清單反而會把它拿掉[^29]。SSH 用 `ssh -v` 看輸出的 `kex: algorithm`，其餘檢查方法見[後量子密碼概觀](/articles/post-quantum/)。
+
+表裡 NIST 的 2035 年是 10 月定案的時程，NIST 在 12 月的聲明寫明很快會發布更積極的修訂版[^9]，期限可能再提前。
 
 ## 社群服務的檢查
 
@@ -108,3 +131,8 @@ Vessel 的隧道除了 X25519，每台裝置另有一把預先共享金鑰。金
 [^22]: [BIP-360: Pay-to-Merkle-Root (P2MR)](https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki) - Bitcoin BIPs
 [^23]: [ZIP 2005: Ironwood Quantum Recoverability](https://zips.z.cash/zip-2005) - Zcash
 [^24]: [Post-quantum encryption（monero-project/research-lab#151）](https://github.com/monero-project/research-lab/issues/151) - Monero Research Lab
+[^25]: [Cryptographic Algorithm Plans and Recommendations](https://letsencrypt.org/2026/12/03/crypto-algorithms) - Let's Encrypt
+[^26]: [OpenSSL 3.5 Series Release Notes](https://openssl-library.org/news/openssl-3.5-notes/) - OpenSSL
+[^27]: [OpenSSH Release Notes](https://www.openssh.org/releasenotes.html) - OpenSSH
+[^28]: [IR 8547, Transition to Post-Quantum Cryptography Standards](https://csrc.nist.gov/pubs/ir/8547/final) - NIST
+[^29]: [Post-Quantum Cryptography (PQC) support in NGINX](https://blog.nginx.org/blog/pqc-nginx) - NGINX
