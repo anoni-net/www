@@ -4,7 +4,7 @@ description: Event announcements, project launches, progress reports and stateme
 lead: Event announcements, project launches and progress reports.
 ---
 
-Translations, technical analysis and measurement reports go on the [docs blog](docs:blog/). This page is for news about the community itself. Community posts published on the docs blog before October 2026 have moved here too, and their old addresses redirect automatically.
+This page is for news about the community itself. News from upstream projects is in [anoni.net News](news:), and technical analysis is in [Articles](/articles/). The docs blog stopped taking new posts in December 2026, and community posts published there before October 2026 have moved here, with their old addresses redirecting automatically.
 
 To follow new updates, subscribe to the [RSS feed](/en/updates/feed.xml) or the [newsletter](/contact/).
 

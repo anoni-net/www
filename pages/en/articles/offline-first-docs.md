@@ -4,7 +4,7 @@ description: The six Service Worker caches and the update strategy behind offlin
 date: 2026-09-08
 ---
 
-Readers of the docs site often need it in places where the network is cut, throttled or blocked. When we presented the site at [Global Gathering 2026](/events/gg2026/), most of the responses came back to connectivity lost to war, government interference and uneven distribution of network resources, and offline reading became the main direction for the site. What a reader does with it, storing pages, saving the whole site, clearing it and adding it to a home screen, is covered in the docs site's [blog post](docs:blog/2026/09/2026-offline-first-docs/) and on its [offline reading](docs:offline/) page.
+Readers of the docs site often need it in places where the network is cut, throttled or blocked. When we presented the site at [Global Gathering 2026](/events/gg2026/), most of the responses came back to connectivity lost to war, government interference and uneven distribution of network resources, and offline reading became the main direction for the site. What a reader does with it, storing pages, saving the whole site, clearing it and adding it to a home screen, is covered on the docs site's [offline reading](docs:offline/) page.
 
 We got three things wrong along the way: a CDN setting that kept newly published content off readers' phones for four hours, a clear button that put every page back on the device as soon as it was read, and a passkey that an iPhone could create but not derive a key from.
 
@@ -135,4 +135,4 @@ PGP stays where it fits. [Sending Us Sensitive Material](/join/upload-sensitive/
 
 Whole-site offline reading is a working prototype. The core mechanism runs in production, while the prefetch boundaries, the granularity of clearing and the entry point after installation are all still moving. The tools are still separate basic components that do not chain into each other.
 
-Comments on the implementation are welcome as issues on [anoni-net/docs](https://github.com/anoni-net/docs), and the reader feedback we are looking for is listed at the end of the docs site's [blog post](docs:blog/2026/09/2026-offline-first-docs/).
+Comments on the implementation are welcome as issues on [anoni-net/docs](https://github.com/anoni-net/docs). We would also like to hear from readers about which pages you want to carry offline, what your offline situation looks like (how much warning you get, what becomes risky to leave on a device, what has to happen first once connectivity returns), what a tool lacks in your situation, and where passkeys get stuck. Feedback you would rather not sign can go to the anonymous address on the [contact page](/contact/).
