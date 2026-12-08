@@ -27,7 +27,7 @@ We deliberately do not save the pages for journalists, domestic violence and LGB
 
 At the start of the year the docs site had only 61 pages in Traditional Chinese, and it now has 164. Simplified Chinese and English have grown from a few dozen pages to more than 150, so friends who cannot read Traditional Chinese can still read most of the guides. In May we reorganized the docs into three layers, concepts, tools and scenarios, so readers can find a way in from the situation they are facing.
 
-Offline reading for the whole site is still experimental (the design is in [The docs site and its tools, available offline](docs:blog/2026/09/2026-offline-first-docs/)). If where you live has other kinds of disconnection we should think about, we would love to hear from you.
+Offline reading for the whole site is still experimental (the design is in [Technical Design of Offline Reading and Local Encryption on the Docs Site](/articles/offline-first-docs/)). If where you live has other kinds of disconnection we should think about, we would love to hear from you.
 
 ## The bridge after Iran's eighty-day blackout
 

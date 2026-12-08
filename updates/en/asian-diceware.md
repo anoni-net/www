@@ -117,7 +117,7 @@ The community wants to build something like AnonTicket, still at the planning st
 ## Related reading
 
 - [Asian Diceware, an Asian-flavored passphrase wordlist](docs:tools/asian-diceware/): the full dice method, strength comparison, randomness rules, and the codebook technique
-- [Eight new tools on the docs site, all running in the reader's own browser](docs:blog/2026/08/2026-browser-side-utils/): how the passphrase generator works, including physical dice mode
+- [Passphrase and password generator](docs:utils/passphrase/): a docs site tool that runs in the reader's own browser, including physical dice mode
 - [Getting started with password managers](docs:tools/password-manager/): passphrases suit the few passwords you have to memorize; hand the rest to a manager
 - [Threat modeling](docs:basics/threat-model/): work out how strong your passwords actually need to be
 

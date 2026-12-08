@@ -26,7 +26,7 @@ kind: update
 
 2025/08 我們還是持續更新 Tor/Tails、OONI 官方網站的資訊，不少內容在這個月份發佈，我們會盡可能的在一週內的時間將文章翻譯、校稿後上線，除非您有研究上的需求，也可以直接專注官方網站的訊息發佈。
 
-- [Tails 7.0 發佈第二個最終測試版本（7.0~rc2）](docs:blog/2025/09/tails-7-released/) - 2025/08/29
+- [Tails 7.0 發佈第二個最終測試版本（7.0~rc2）](docs:changelog/tails/) - 2025/08/29
 - [OMG！第三屆 Open Measurement Gathering（OMG）的有問必答（AMA）活動總結](https://ooni.org/post/2025-omg/) - 2025/08/29
 - [貪腐與控管：土庫曼如何將網路審查變成一門生意](docs:blog/2025/08/tor-corruption-control/) - 2025/08/30
 - [Tails 6.18 支援 WebTunnel 橋接協定](docs:changelog/tails/) - 2025/07/31

@@ -7,7 +7,7 @@ kind: update
 
 ![2025/04 项目进度更新](https://assets.anoni.net/updates/post-update-6ce5f133.png){ .shot }
 
-好久不见了，四月份经历了一个非常忙碌的阶段，anoni.net Docs 项目也稍微缓慢推进。我们翻译了一篇来自 OONI 的发布更新：[新 OONI Explorer 主题审查页面](docs:blog/2025/04/2025-ooni-explorer-thematic-censorship-pages/)。
+好久不见了，四月份经历了一个非常忙碌的阶段，anoni.net Docs 项目也稍微缓慢推进。我们翻译了一篇来自 OONI 的发布更新：[新 OONI Explorer 主题审查页面](https://ooni.org/post/2025-ooni-explorer-thematic-censorship-pages/)。
 
 另外，我们协助 eff.org 翻译的「[Tor 大学挑战赛计划](https://toruniversity.eff.org/zh-tw/)」现已翻译完毕并顺利更新到官网上，但目前还没有足够的能量来推广这个计划，或许再找个时间想想如何推动与展开。
 

@@ -7,7 +7,7 @@ kind: update
 
 ![2025/04 Project Status and Updates](https://assets.anoni.net/updates/post-update-6ce5f133.png){ .shot }
 
-Long time no see. April was a very busy period, and the anoni.net Docs project progressed a bit slowly. We translated an update released by OONI: [Launch: New OONI Explorer thematic censorship pages](https://anoni.net/docs/blog/2025/04/2025-ooni-explorer-thematic-censorship-pages/). Additionally, our translation of the "[Tor University Challenge](https://toruniversity.eff.org/zh-tw/)" for eff.org has been completed and successfully updated on their website. However, we currently lack the energy to promote this program, so perhaps we can brainstorm on how to push it forward.
+Long time no see. April was a very busy period, and the anoni.net Docs project progressed a bit slowly. We translated an update released by OONI: [Launch: New OONI Explorer thematic censorship pages](https://ooni.org/post/2025-ooni-explorer-thematic-censorship-pages/). Additionally, our translation of the "[Tor University Challenge](https://toruniversity.eff.org/zh-tw/)" for eff.org has been completed and successfully updated on their website. However, we currently lack the energy to promote this program, so perhaps we can brainstorm on how to push it forward.
 
 ![EFF, Tor University](https://assets.anoni.net/updates/eff-tor-university-zh-tw-d00323d7.png){ .shot }
 

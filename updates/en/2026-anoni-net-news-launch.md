@@ -19,7 +19,7 @@ Since 26 September 2026, one or two pieces have gone up at midnight Taipei time 
 
 ## Why we started anoni.net/news
 
-Most privacy and censorship news is published in English by digital rights groups, security researchers and open-source projects in Europe and North America, and the story is told from where they stand. Readers in Asia are usually left to work out whether it reaches them at all. When Signal opened phone-number-free registration in its Android beta on 16 September, the question we heard most was whether the payment record would lead back to the person (our analysis is in [Signal Login and the payment trail it leaves](docs:blog/2026/09/2026-signal-login-numberless/)). SIM cards are registered to a real name in Taiwan, Hong Kong and Macau, so that question carries more weight here than in many places.
+Most privacy and censorship news is published in English by digital rights groups, security researchers and open-source projects in Europe and North America, and the story is told from where they stand. Readers in Asia are usually left to work out whether it reaches them at all. When Signal opened phone-number-free registration in its Android beta on 16 September, the question we heard most was whether the payment record would lead back to the person (what to do about it is in [registering without a phone number](docs:tools/signal-guide/#Registering-without-a-phone-number) in the docs site's Signal guide). SIM cards are registered to a real name in Taiwan, Hong Kong and Macau, so that question carries more weight here than in many places.
 
 The English edition is written with that gap in mind. Its Perspective section is longer than the Chinese ones and compares laws and service availability across Asia, including when the story is about an American or European product. We know technology and the open-source ecosystem best, so we start from the technology, and we write for readers who do not code: what a tool solves, how much it takes to learn and install, and whether it can be trusted.
 
@@ -71,4 +71,4 @@ Each language version has its own RSS feed, with no account and no email address
 
 - [Following sites with RSS](docs:tools/rss/)
 - [Software Changelog](docs:changelog/)
-- [Signal Login and the payment trail it leaves](docs:blog/2026/09/2026-signal-login-numberless/)
+- [Signal settings and group management](docs:tools/signal-guide/#Registering-without-a-phone-number)
