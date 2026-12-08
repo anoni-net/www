@@ -111,4 +111,4 @@ CryptPad 介面選單最早寫的是「中文(繁體)」。我們在 PR #1329 �
 
 - [從 Discord 年齡驗證談起：我們為什麼自架 Matrix](/updates/2026/02/2026-discord-matrix-statement/)
 - [社群自架服務](/services/)
-- [中文化與文件翻譯](docs:community/i18n/)
+- [中文化與文件翻譯](/join/i18n/)

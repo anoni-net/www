@@ -9,7 +9,7 @@ Tor Project 是公開治理的非營利組織，溝通管道、原始碼與規�
 
 !!! tip "門檻最低的兩項參與方式"
 
-    一項是到 Weblate 校對 Tor 支援文件的正體中文翻譯，`zh_Hant` 已大致譯完，目前的工作是跟上原文的更新（[Tor new-support-portal](https://hosted.weblate.org/projects/tor/new-support-portal/)，流程見[中文化與文件翻譯](docs:community/i18n/)）。另一項是到 Tor 官方論壇與 Matrix 的 `#tor-project:matrix.org` 頻道自我介紹。兩項都不需要等待核准，以個人身分參與即可，之後的正式合作也從這些貢獻紀錄開始。
+    一項是到 Weblate 校對 Tor 支援文件的正體中文翻譯，`zh_Hant` 已大致譯完，目前的工作是跟上原文的更新（[Tor new-support-portal](https://hosted.weblate.org/projects/tor/new-support-portal/)，流程見[中文化與文件翻譯](/join/i18n/)）。另一項是到 Tor 官方論壇與 Matrix 的 `#tor-project:matrix.org` 頻道自我介紹。兩項都不需要等待核准，以個人身分參與即可，之後的正式合作也從這些貢獻紀錄開始。
 
 ## Tor 規劃的公開位置
 
@@ -71,7 +71,7 @@ Tor 的 IRC（OFTC 網路）與 Matrix 雙向橋接，用 Element 加入 Matrix 
 
 依正體中文在地社群的可行性排序，文件站有操作教學的都附上連結。
 
-1. 在地化翻譯。門檻最低，不需要審核帳號，也不需要技術背景。個人就能在 Weblate 開始，同時改善正體中文的品質，也是累積社群貢獻紀錄最快的方式。流程與 Weblate 的連結見[中文化與文件翻譯](docs:community/i18n/)的「Tor 文件翻譯」一節，第一次參與先讀[成為 Tor 翻譯者](https://community.torproject.org/localization/becoming-tor-translator/)。
+1. 在地化翻譯。門檻最低，不需要審核帳號，也不需要技術背景。個人就能在 Weblate 開始，同時改善正體中文的品質，也是累積社群貢獻紀錄最快的方式。流程與 Weblate 的連結見[中文化與文件翻譯](/join/i18n/)的「Tor 文件翻譯」一節，第一次參與先讀[成為 Tor 翻譯者](https://community.torproject.org/localization/becoming-tor-translator/)。
 2. 在 `#tor-project` 與論壇自我介紹。meetup、outreach 與社群事務都在這裡討論，之後的正式合作也從這裡開始。
 3. 舉辦在地 meetup。Tor 的 [Outreach](https://community.torproject.org/outreach/) 提供 Street Team Kit、簡報與舉辦 Tor meetup 的素材，官方鼓勵自主舉辦，不需要審核，需要講者時寫信到 <speaking@torproject.org>。
 4. 營運中繼或橋接。有機器與頻寬的成員可以在台灣架設中繼，增加亞太的節點，步驟見[Tor Relay 架設指南](/join/setup-tor-relay/)。偽裝成 HTTPS 的橋接見[Tor WebTunnel 橋接架設指南](/join/setup-tor-webtunnel/)，遇到問題可以到 `#tor-relays` 與 tor-relays 郵件列表詢問。
@@ -88,7 +88,7 @@ Tor 的 IRC（OFTC 網路）與 Matrix 雙向橋接，用 Element 加入 Matrix 
 
 ## 相關閱讀
 
-- [中文化與文件翻譯](docs:community/i18n/)：Tor 文件的翻譯流程與 Weblate 的使用方式
+- [中文化與文件翻譯](/join/i18n/)：Tor 文件的翻譯流程與 Weblate 的使用方式
 - [Tor Relay 架設指南](/join/setup-tor-relay/)：在台灣架設中繼的步驟
 - [Tor WebTunnel 橋接架設指南](/join/setup-tor-webtunnel/)：把橋接流量偽裝成一般 HTTPS 的架設方式
 - [如何參與與認領主題](/join/)：加入匿名網路社群、認領年度主題的方式

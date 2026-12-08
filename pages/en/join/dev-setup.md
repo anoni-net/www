@@ -85,7 +85,7 @@ Your repository page will then show a **Compare & pull request** button. Click i
 ## Related Reading
 
 - [ASN Observation Data Retrieval and Analysis](/projects/asn-coverage/howto/): setup and usage of the OONI Coverage command-line tool
-- [Contributor handbook](docs:community/contributor-handbook/): file naming, the PR process and translation guidelines for the docs site
+- [Contributor handbook](/join/contributor-handbook/): file naming, the PR process and translation guidelines for the docs site
 - [How to Contribute](docs:community/how-to-contribute/): the practical mechanics of getting a change accepted
-- [Self-skills evaluation form](docs:community/skill-level/): work out where to start based on how well you know Tor, Tails and OONI
+- [Skill self-assessment](/join/skill-level/): work out where to start based on how well you know Tor, Tails and OONI
 - [Take part](/join/): how to join the community, and how to reach us if you get stuck

@@ -9,7 +9,7 @@ Regional measurement data can go to the Tor team that maintains network health, 
 
 !!! tip "The two lowest-barrier ways to contribute"
 
-    The first is proofreading the Traditional Chinese translation of Tor's support documentation on Weblate. `zh_Hant` is largely complete, so the work is keeping up with changes to the source ([Tor new-support-portal](https://hosted.weblate.org/projects/tor/new-support-portal/), process in [localization and translation](docs:community/i18n/)). The second is introducing yourself on the Tor forum and in `#tor-project:matrix.org`. Neither needs anyone's approval and both can be done as an individual. Any formal collaboration later builds on that record of contributions.
+    The first is proofreading the Traditional Chinese translation of Tor's support documentation on Weblate. `zh_Hant` is largely complete, so the work is keeping up with changes to the source ([Tor new-support-portal](https://hosted.weblate.org/projects/tor/new-support-portal/), process in [localization and translation](/join/i18n/)). The second is introducing yourself on the Tor forum and in `#tor-project:matrix.org`. Neither needs anyone's approval and both can be done as an individual. Any formal collaboration later builds on that record of contributions.
 
 ## Tor's public planning documents
 
@@ -71,7 +71,7 @@ Before joining any of these, read Tor's [community policies and code of conduct]
 
 These are ordered by how feasible each is for a regional community, with a link wherever the docs site has a guide.
 
-1. **Localization**: The lowest barrier, needing no account review and no technical background. An individual can start on Weblate right away and improve the Traditional Chinese at the same time, and it is the fastest way to build a record of contributions. The process and the Weblate links are in the Tor translation section of [localization and translation](docs:community/i18n/); first-time contributors should read [becoming a Tor translator](https://community.torproject.org/localization/becoming-tor-translator/).
+1. **Localization**: The lowest barrier, needing no account review and no technical background. An individual can start on Weblate right away and improve the Traditional Chinese at the same time, and it is the fastest way to build a record of contributions. The process and the Weblate links are in the Tor translation section of [localization and translation](/join/i18n/); first-time contributors should read [becoming a Tor translator](https://community.torproject.org/localization/becoming-tor-translator/).
 2. **An introduction in `#tor-project` and on the forum**: Meetups, outreach, and community matters are discussed there, and any formal collaboration starts there too.
 3. **A local meetup**: Tor's [outreach programme](https://community.torproject.org/outreach/) provides a Street Team Kit, slides, and material for hosting a Tor meetup. The project encourages independent meetups and they need no approval. To request a speaker, write to <speaking@torproject.org>.
 4. **A relay or a bridge**: Members with a machine and bandwidth can run a relay and add to Asia-Pacific coverage; the steps are in the [Tor Relay Setup Guide](/join/setup-tor-relay/). For a bridge disguised as HTTPS, see the [Tor WebTunnel Bridge Setup Guide](/join/setup-tor-webtunnel/). Help is available in `#tor-relays` and on the tor-relays mailing list.
@@ -88,7 +88,7 @@ How this work fits the community's annual plan is in the [2026 roadmap](/join/ro
 
 ## Related reading
 
-- [Localization and translation](docs:community/i18n/): how Tor's documentation is translated, and how to use Weblate
+- [Localization and translation](/join/i18n/): how Tor's documentation is translated, and how to use Weblate
 - [Tor Relay Setup Guide](/join/setup-tor-relay/): the steps for running a relay
 - [Tor WebTunnel Bridge Setup Guide](/join/setup-tor-webtunnel/): running a bridge disguised as ordinary HTTPS
 - [Take part](/join/): ways to join anoni.net and take on a yearly theme

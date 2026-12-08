@@ -139,7 +139,7 @@ anoni.net 文件站同時發布標準網站、onion 與 IPFS 三份，內容相�
 - [.onion 服務架設指南](/join/setup-onion-service/)：架設 v3 onion 服務、接上 nginx，以及上線之後的維運
 - [Tor Relay 架設指南](/join/setup-tor-relay/)：中繼、橋接與出口節點的架設與維運
 - [Tor Relay 校園建立研究專題](/join/relay-on-campus/)：在學校架設中繼節點的提案與溝通
-- [中文化與文件翻譯](docs:community/i18n/)：文件站與 Tor 文件的翻譯流程
+- [中文化與文件翻譯](/join/i18n/)：文件站與 Tor 文件的翻譯流程
 
 [^1]: [V3 onion services usage](https://blog.torproject.org/v3-onion-services-usage/) - The Tor Project
 [^2]: [EFF Now Has Tor Onions](https://www.eff.org/deeplinks/2023/04/eff-now-has-tor-onions) - Electronic Frontier Foundation

@@ -43,7 +43,7 @@ OONI Probe 網站檢測來自於各地區提供的名單，而臺灣（`tw.csv`�
 
 目前 OONI 的服務與工具也越來越多，中文化也將持續協助進行，保持在地化的詞彙與用語。另外我們也打算翻譯重要的公告與技術文件，讓理解與參與的門檻再降低，希望能吸引更多人加入研究與貢獻。
 
-[<i data-icon="arrow-right-circle-outline"></i> 瞭解更多此專案的說明](docs:community/i18n/){ .btn }
+[<i data-icon="arrow-right-circle-outline"></i> 瞭解更多此專案的說明](/join/i18n/){ .btn }
 
 ## 參與方式
 

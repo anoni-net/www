@@ -64,6 +64,8 @@ The community works by consensus with little formal structure. The full rules ar
 
 Decision history and significant changes are visible in the commit log of the [docs repository](https://github.com/anoni-net/docs) and in [Updates](/updates/).
 
+In what we write, translate and contribute upstream, we call the traditional script 正體中文 rather than 繁體中文. The reasoning is in [Why we say "Orthodox Chinese"](/about/zh-hant-naming/).
+
 ## Partnerships and collaborations
 
 We list an organization here only when the work went both ways: joint work, beyond citing them or attending their events.

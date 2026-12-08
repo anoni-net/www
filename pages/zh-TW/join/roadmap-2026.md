@@ -36,7 +36,7 @@ description: 匿名網路社群 anoni.net 2026 年的三大主題、文件站的
 - **Q1（已完成）**：優先補齊[概念層](docs:basics/)，加上在地法規（[台灣個資法 2025 修法](docs:taiwan/pdpa-2025/)、[台灣 VASP 法 2026](docs:taiwan/vasp-2026/)）、[緊急求救](docs:help/)頁、社群治理與路線圖
 - **Q2（初稿已上線）**：工具層的 Tor Browser 進階設定、匿名作業系統比較、通訊工具比較、密碼管理器、加密貨幣的隱私光譜，以及進階層的端對端加密，各篇持續校訂
 - **Q3（初稿已上線）**：場景層的記者、社運行動者、家暴受害者、LGBTQ+、選舉觀察員等情境，進階層的後量子密碼與去中心化網站發布，以及揭弊者保護法的技術觀察
-- **Q4（進行中）**：[治理章程](/about/governance/)草案與[貢獻者百科](docs:community/contributor-handbook/)已上線，年度回顧在年底整理
+- **Q4（進行中）**：[治理章程](/about/governance/)草案與[貢獻者百科](/join/contributor-handbook/)已上線，年度回顧在年底整理
 
 實際進度視撰稿志工的人力而定。
 
@@ -75,8 +75,8 @@ description: 匿名網路社群 anoni.net 2026 年的三大主題、文件站的
 參與不需要技術背景，可以依興趣選一個入口：
 
 - 了解議題、關注社群動態：訂閱電子報（見[持續關注](/contact/)）、加入 Matrix
-- 參與翻譯與寫作：見[中文化與文件翻譯](docs:community/i18n/)、[參與](/join/)
-- 評估自己的技術涉入程度：見[自我技能評估表](docs:community/skill-level/)
+- 參與翻譯與寫作：見[中文化與文件翻譯](/join/i18n/)、[參與](/join/)
+- 評估自己的技術涉入程度：見[自我技能評估表](/join/skill-level/)
 - 了解溝通與協作工具：見社群的[服務](/services/)
 
 社群的討論主要在 Matrix（家伺服器 `im.anoni.net`），共筆用 CryptPad，線上會議用 Jitsi，帳號申請與各服務的入口也整理在[服務](/services/)頁。

@@ -86,6 +86,6 @@ git push origin 新分支名稱
 ## 相關閱讀
 
 - [ASN 觀測資料的擷取與分析](/projects/asn-coverage/howto/)：OONI 觀測涵蓋率命令列工具的設定與用法
-- [貢獻者百科](docs:community/contributor-handbook/)：文件站的檔案命名、PR 流程與翻譯規範
-- [自我技能評估表](docs:community/skill-level/)：依自己對 Tor、Tails、OONI 的了解程度，決定從哪裡開始
+- [貢獻者百科](/join/contributor-handbook/)：文件站的檔案命名、PR 流程與翻譯規範
+- [自我技能評估表](/join/skill-level/)：依自己對 Tor、Tails、OONI 的了解程度，決定從哪裡開始
 - [參與](/join/)：加入匿名網路社群的方式，以及遇到問題時的聯絡管道

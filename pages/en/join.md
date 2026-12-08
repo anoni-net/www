@@ -38,6 +38,26 @@ The background is in [Continuing from 2025 into 2026](/updates/2026/01/2025to202
 
 Accounts and entry points for these tools are on the [services](/services/) page.
 
+## Four ways in, by what you have
+
+The four routes are independent, so pick one and start. To see how far along you already are with Tor, Tails and OONI, the [skill self-assessment](/join/skill-level/) places you on a level and lists the reading that gets you to the next one.
+
+### A machine that stays on and steady bandwidth
+
+Start with a [Tor relay](/join/setup-tor-relay/). If your bandwidth is limited or your IP address changes, run a [WebTunnel bridge](/join/setup-tor-webtunnel/) instead. The guides are listed under "Running Infrastructure" below. The lowest bar is [Snowflake](docs:tools/tor-snowflake/), which helps people under censorship reach Tor for as long as the page stays open in your browser. Before setting anything up, [Tor Relay Watch](/projects/pulse/) shows how many relays Taiwan has today and which ASNs they sit in.
+
+### Code and data
+
+Observation data needs people who can read raw measurements and turn them into analysis. [OONI Coverage](/projects/asn-coverage/) collects how OONI measurement data is structured, how blocking is determined, how to use the community's extraction tool, and where Taiwan's coverage gaps are. [Tor relay lookup for AI assistants](/projects/onionoo-mcp/) is the community's Tor relay query service (onionoo MCP), and its interface has room to grow. For code changes, start with [Development Environment Setup](/join/dev-setup/).
+
+### Influence inside a school or organization
+
+A campus relay needs someone who can work with administrators and legal staff. The technical side is the easy part. The [Tor Relays on Campus Track](/join/relay-on-campus/) has a proposal template, a setup SOP and an FAQ for the university.
+
+### Writing and translation
+
+Read the [writing style](/join/writing-style/) before you start. The docs site's file naming, link format and pull request process are in the [Contributor Handbook](/join/contributor-handbook/), and the translation workflow for the three editions is in [Localization and Translation](/join/i18n/). If you draft with an AI assistant, paste [BECOME_ANONI](/join/become-anoni/) into it first so its drafts follow the same rules.
+
 ## Running Infrastructure
 
 Every Tor relay or bridge gives people under censorship one more way into the Tor network. Each guide goes from installation to day-to-day operation, and notes what to watch for in Taiwan's legal and network environment. For proposing a relay to a university and working with its IT and legal staff, see [Tor Relays on Campus Track](/join/relay-on-campus/).
@@ -59,4 +79,8 @@ Every Tor relay or bridge gives people under censorship one more way into the To
   <li><a class="row" href="/about/partners/"><span class="ic cat-community">ICON:handshake-outline</span><span class="b"><span class="t">Work with us as an organization</span><span class="d">What we can do together with civil society groups, advocacy organizations and newsrooms, and what we can't.</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/writing-style/"><span class="ic cat-content">ICON:format-letter-case</span><span class="b"><span class="t">Writing style</span><span class="d">The rules for voice, terminology, headings and sentence patterns shared by the community site, the docs site and News.</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="docs:community/how-to-contribute/"><span class="ic cat-content">ICON:folder-open-outline</span><span class="b"><span class="t">Contribute to the docs</span><span class="d">Discuss first, then the GitHub flow, the types of contribution and how licensing works.</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/contributor-handbook/"><span class="ic cat-content">ICON:folder-open-outline</span><span class="b"><span class="t">Contributor Handbook</span><span class="d">File naming, link and page format, the pull request process and issue labels for the docs site, plus the questions new contributors run into in their first week.</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/i18n/"><span class="ic cat-content">ICON:web</span><span class="b"><span class="t">Localization and Translation</span><span class="d">How the three editions relate, what helping with each one means, and how to propose a new language.</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/become-anoni/"><span class="ic cat-content">ICON:note-edit-outline</span><span class="b"><span class="t">BECOME_ANONI</span><span class="d">A loading protocol to paste into your AI assistant so it drafts, translates and proofreads to the community's writing and safety standards.</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/skill-level/"><span class="ic cat-content">ICON:checkbox-marked-circle-outline</span><span class="b"><span class="t">Skill self-assessment</span><span class="d">Awareness, practice and contribution levels for Tor, Tails and OONI, each with the reading that fills the gap.</span></span><span class="go">ICON:arrow-right</span></a></li>
 </ul>

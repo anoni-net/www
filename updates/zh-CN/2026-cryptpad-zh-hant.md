@@ -121,4 +121,4 @@ CryptPad 本身是 E2EE 的，无论你的连线管道是 Tor、VPN 或直连，
 
 - [从 Discord 年龄验证谈起：我们为什么自架 Matrix](/updates/2026/02/2026-discord-matrix-statement/)
 - [沟通与协作工具](/services/)
-- [中文化与文件翻译](docs:community/i18n/)
+- [中文化与文件翻译](/join/i18n/)

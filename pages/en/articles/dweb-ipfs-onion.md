@@ -139,7 +139,7 @@ How readers use the onion or IPFS copy, and who can see what along the way, is c
 - [Onion Service Setup Guide](/join/setup-onion-service/): set up a v3 onion service, connect it to nginx, and keep it running
 - [Tor Relay Setup Guide](/join/setup-tor-relay/): setting up and maintaining middle relays, bridges, and exit relays
 - [Tor Relays on Campus Track](/join/relay-on-campus/): proposing and negotiating a relay at a school
-- [Localization and Translation](docs:community/i18n/): the translation workflow for the docs site and Tor documentation
+- [Localization and Translation](/join/i18n/): the translation workflow for the docs site and Tor documentation
 
 [^1]: [V3 onion services usage](https://blog.torproject.org/v3-onion-services-usage/), The Tor Project
 [^2]: [EFF Now Has Tor Onions](https://www.eff.org/deeplinks/2023/04/eff-now-has-tor-onions), Electronic Frontier Foundation

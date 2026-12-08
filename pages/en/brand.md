@@ -409,7 +409,7 @@ Adding a `cat-<category>` class to an icon, a whole list or a card applies the c
 
 When News or the top-level site needs an accent, follow "Using the colours" above, and keep the emergency red for emergencies.
 
-The guide category colours, the Material interface colours, the diagram palette and the social cards are specified in the [Docs Visual Guide](docs:community/visual-guide/).
+The guide category colours, the Material interface colours, the diagram palette and the social cards are specified in the [Docs Visual Guide](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md).
 
 ## <i data-icon="alert-octagon-outline"></i> Incorrect use
 
@@ -434,7 +434,7 @@ The guide category colours, the Material interface colours, the diagram palette 
 
 ## <i data-icon="link-variant"></i> Next
 
-- [Docs Visual Guide](docs:community/visual-guide/): guide category colours, how to make diagrams, and social cards
-- [Contributor Handbook](docs:community/contributor-handbook/): the overall contribution process, PR conventions, and translation workflow
+- [Docs Visual Guide](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md): guide category colours, how to make diagrams, and social cards
+- [Contributor Handbook](/join/contributor-handbook/): the overall contribution process, PR conventions, and translation workflow
 - [Services](/services/): the Matrix, CryptPad, Etherpad, SearXNG, Send, and Formbricks instances the community hosts, with entry points and account requirements
 - [2026 roadmap](/join/roadmap-2026/): the three tracks and the schedule
