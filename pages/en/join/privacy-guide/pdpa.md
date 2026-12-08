@@ -168,5 +168,5 @@ If you have the Commission's latest secondary legislation or rulings, the channe
 
 ## Related
 
-- [Taiwan's 2026 VASP Act](docs:regional/taiwan-vasp-2026/) covers the parallel shift in financial regulation, where identity verification requirements bite hardest.
+- [Taiwan's 2026 VASP Act](/join/payments-research/vasp/) covers the parallel shift in financial regulation, where identity verification requirements bite hardest.
 - [Personal Privacy Guide Track](/join/privacy-guide/) collects the other local legal references.
