@@ -8,14 +8,14 @@ In early December, claims that "AI has broken encryption" spread along with two 
 
 ## Where things stand
 
-- **Affected algorithms**: neither the NSA nor the AI companies have named any, and nothing public shows a practical break of any encryption in use
-- **Two unrelated events**: Anthropic's lattice papers fall far short of breaking the standardized algorithms. According to Anthropic and OpenAI, what the NSA referred to are separate weaknesses
-- **Post-quantum standards**: NIST says it remains confident in them, and the two AI companies' statement says the post-quantum standards are not affected
+- **Affected algorithms**: neither the NSA nor the AI companies have said which algorithms are affected, and nothing public shows a practical break of any encryption in use
+- **The papers and the NSA's discoveries are separate matters**: the attack in Anthropic's published lattice papers would need a quantum computer far beyond anything that exists, and falls far short of breaking the standardized post-quantum algorithms. When the NSA called for a faster migration, it cited discoveries that AI companies had disclosed to the US government and that affect some cryptography in use. According to a joint statement from Anthropic and OpenAI, these are weaknesses their researchers found separately while testing unreleased models, unrelated to the papers
+- **Post-quantum standards**: NIST says it remains confident in the post-quantum standards it has published, and the two AI companies' statement says those standards are not affected
 - **Reported research pause**: Reuters reports that Google, OpenAI and Anthropic have paused AI-powered cryptography research at the NSA's request, with no response yet from those involved
-- **Migration timelines**: the NSA and Cloudflare are speeding up the move to post-quantum cryptography. Chrome and Edge plan to stop trusting certificate authorities with P-256 keys by 15 March 2027. In Taiwan, the Financial Supervisory Commission's guidelines and the Administration for Cyber Security's plans (according to media reports) both target 2035
+- **Migration timelines**: the NSA and Cloudflare are speeding up the move to post-quantum cryptography. Chrome and Edge plan to stop trusting certificate authorities with P-256 keys by 15 March 2027. In Taiwan, the Financial Supervisory Commission's guidelines and the Administration for Cyber Security's plans (the latter according to media reports) both target 2035
 - **Ordinary users**: keeping Signal and your browser updated is enough, with no need to switch tools
-- **Tor and VPNs**: the Tor Project has not published an official statement, and a core developer says the timeline has been accelerated. WireGuard recommends its preshared key and has begun planning a v2; see [Tor, Tails and VPNs](#tor-vpn)
-- **Cryptocurrency**: the Ethereum Foundation separately issued a security warning about the BN254 curve, and the Foundation advises Tornado Cash users to withdraw over the coming weeks; see [Cryptocurrency and anonymous payments](#crypto)
+- **Tor and VPNs**: the Tor Project has not published an official statement, and a core developer says the timeline for moving to post-quantum encryption has been accelerated. WireGuard's author recommends that users add a preshared key and has begun planning WireGuard v2; see [Tor, Tails and VPNs](#tor-vpn)
+- **Cryptocurrency**: the Ethereum Foundation separately issued a security warning about the BN254 curve, and the Foundation advises Tornado Cash users to withdraw the funds they hold there over the coming weeks; see [Cryptocurrency and anonymous payments](#crypto)
 
 ## What each party has said
 
