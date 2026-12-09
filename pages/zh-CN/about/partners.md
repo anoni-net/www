@@ -11,9 +11,9 @@ description: 给公民团体、倡议组织、新闻媒体与研究单位的合�
 
 ## 适合的组织
 
-- 倡议组织、社福团体与研究型 NGO，组织层面的准备见起步路径的[公民团体](docs:start/civil-society/)
-- 有编辑台、法务与 IT 的媒体组织，组织层面的做法见起步路径的[新闻媒体](docs:start/media/)
-- 独立媒体与一人团队，个人层面的做法见起步路径的[独立记者](docs:start/independent-journalist/)
+- 倡议组织、社福团体与研究型 NGO，组织层面的准备见起步路径的[公民团体](docs:start/#civil-society)
+- 有编辑台、法务与 IT 的媒体组织，组织层面的做法见起步路径的[新闻媒体](docs:start/#media)
+- 独立媒体与一人团队，个人层面的做法见起步路径的[独立记者](docs:start/#independent-journalist)
 - 关注本区域网络自由的国际组织、研究者与资助单位，台湾的法规整理在[个人隐私指引研究专题](/join/privacy-guide/)，观测数据在[项目](/projects/)
 - 想架设 Tor 中继节点的大专院校，见[Tor Relay 校园建立研究专题](/join/relay-on-campus/)
 
@@ -21,7 +21,7 @@ description: 给公民团体、倡议组织、新闻媒体与研究单位的合�
 
 ### 内部培训与设备盘点
 
-社区可以带组织成员实际走一次盘点，流程写在[带新同事做一次设备盘点](docs:utils/case-onboarding/)。两个人花一小时，用[威胁模型清单](docs:utils/threat-model/)回答三个问题，再用[我的准备清单](docs:utils/checklist/)记下接下来要做的事。
+社区可以带组织成员实际走一次盘点，流程写在[带新同事做一次设备盘点](docs:utils/cases/#onboarding)。两个人花一小时，用[威胁模型清单](docs:utils/threat-model/)回答三个问题，再用[我的准备清单](docs:utils/checklist/)记下接下来要做的事。
 
 形式是一次性的工作坊，教材全部取自文档站的公开页面，存进设备之后离线也能使用。场次依志愿者的时间安排，没有固定频率。
 

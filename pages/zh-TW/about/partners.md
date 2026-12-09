@@ -11,9 +11,9 @@ description: 給公民團體、倡議組織、新聞媒體與研究單位的合�
 
 ## 適合的組織
 
-- 倡議組織、社福團體與研究型 NGO，組織層面的準備見起步路徑的[公民團體](docs:start/civil-society/)
-- 有編輯台、法務與 IT 的媒體組織，組織層面的做法見起步路徑的[新聞媒體](docs:start/media/)
-- 獨立媒體與一人團隊，個人層面的做法見起步路徑的[獨立記者](docs:start/independent-journalist/)
+- 倡議組織、社福團體與研究型 NGO，組織層面的準備見起步路徑的[公民團體](docs:start/#civil-society)
+- 有編輯台、法務與 IT 的媒體組織，組織層面的做法見起步路徑的[新聞媒體](docs:start/#media)
+- 獨立媒體與一人團隊，個人層面的做法見起步路徑的[獨立記者](docs:start/#independent-journalist)
 - 關注本區域網路自由的國際組織、研究者與資助單位，台灣的法規整理在[個人隱私指引研究專題](/join/privacy-guide/)，觀測資料在[專案](/projects/)
 - 想架設 Tor 中繼節點的大專院校，見[Tor Relay 校園建立研究專題](/join/relay-on-campus/)
 
@@ -21,7 +21,7 @@ description: 給公民團體、倡議組織、新聞媒體與研究單位的合�
 
 ### 內部培訓與裝置盤點
 
-社群可以帶組織成員實際走一次盤點，流程寫在[帶新同事做一次裝置盤點](docs:utils/case-onboarding/)。兩個人花一小時，用[威脅模型清單](docs:utils/threat-model/)回答三個問題，再用[我的準備清單](docs:utils/checklist/)記下接下來要做的事。
+社群可以帶組織成員實際走一次盤點，流程寫在[帶新同事做一次裝置盤點](docs:utils/cases/#onboarding)。兩個人花一小時，用[威脅模型清單](docs:utils/threat-model/)回答三個問題，再用[我的準備清單](docs:utils/checklist/)記下接下來要做的事。
 
 形式是一次性的工作坊，教材全部取自文件站的公開頁面，存進裝置之後離線也能使用。場次依志工的時間安排，沒有固定頻率。
 
