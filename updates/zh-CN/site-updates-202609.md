@@ -48,7 +48,7 @@ kind: update
 
 每一件工具单独看都说明得够清楚，接起来要做什么仍然要自行判断。新增的九篇各从一个具体处境开始走完一遍。
 
-日常情境有[广告好像知道你在想什么](docs:utils/case-profile/)、[发一份简历出去](docs:utils/case-resume/)、[在二手平台卖东西](docs:utils/case-secondhand/)、[群里转来的链接](docs:utils/case-link/)。工作情境有[带新同事做一次设备盘点](docs:utils/case-onboarding/)、[把名单交给外部伙伴](docs:utils/case-roster/)、[工作坊现场要发东西给大家](docs:utils/case-workshop/)、[收到来源给的文件](docs:utils/case-source-file/)、[把对话截图整理成送件附件](docs:utils/case-evidence/)。
+日常情境有[广告好像知道你在想什么](docs:utils/cases/#profile)、[发一份简历出去](docs:utils/cases/#resume)、[在二手平台卖东西](docs:utils/cases/#secondhand)、[群里转来的链接](docs:utils/cases/#link)。工作情境有[带新同事做一次设备盘点](docs:utils/cases/#onboarding)、[把名单交给外部伙伴](docs:utils/cases/#roster)、[工作坊现场要发东西给大家](docs:utils/cases/#workshop)、[收到来源给的文件](docs:utils/cases/#source-file)、[把对话截图整理成送件附件](docs:utils/cases/#evidence)。
 
 「两个看起来很像的工具该用哪一个」的答案也在这几篇里。截图遮蔽与 metadata 清除器的分工，在二手平台那篇用十四张待上架的照片说明。
 

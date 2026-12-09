@@ -11,9 +11,9 @@ Apart from the public projects listed under [Partnerships and collaborations](/a
 
 ## Organizations that fit
 
-- Advocacy groups, social-service organizations, and research NGOs. The organizational groundwork is in the [Civil society](docs:start/civil-society/) starting path
-- Newsrooms with an editorial desk, legal, and IT. The newsroom-level practices are in the [Newsrooms](docs:start/media/) starting path
-- Independent media and one-person teams. The individual practices are in the [Independent journalists](docs:start/independent-journalist/) starting path
+- Advocacy groups, social-service organizations, and research NGOs. The organizational groundwork is in the [Civil society](docs:start/#civil-society) starting path
+- Newsrooms with an editorial desk, legal, and IT. The newsroom-level practices are in the [Newsrooms](docs:start/#media) starting path
+- Independent media and one-person teams. The individual practices are in the [Independent journalists](docs:start/#independent-journalist) starting path
 - International organizations, researchers, and funders covering Internet freedom in the region. Our regulatory explainers sit under the [Personal Privacy Guide Track](/join/privacy-guide/), and the measurement work under [Projects](/projects/)
 - Universities considering a Tor relay. The campus track is the [Tor Relays on Campus Track](/join/relay-on-campus/)
 
@@ -21,7 +21,7 @@ Apart from the public projects listed under [Partnerships and collaborations](/a
 
 ### Staff training and device reviews
 
-We can walk your staff through a device review. The procedure is in [Walking a new colleague through a device review](docs:utils/case-onboarding/): two people and an hour, answering three questions with the [Threat model checklist](docs:utils/threat-model/), then recording what comes next in [My preparation checklist](docs:utils/checklist/).
+We can walk your staff through a device review. The procedure is in [Walking a new colleague through a device review](docs:utils/cases/#onboarding): two people and an hour, answering three questions with the [Threat model checklist](docs:utils/threat-model/), then recording what comes next in [My preparation checklist](docs:utils/checklist/).
 
 It runs as a one-off workshop built entirely from public pages on the docs site, which keep working offline once saved to a device. Sessions depend on volunteer time and follow no fixed schedule.
 
