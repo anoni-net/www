@@ -1,20 +1,18 @@
 ---
-title: Four cases in Anthropic's September 2026 threat report involve Taiwan, and here are the page numbers
-description: A complete account of the passages in Anthropic's September 2026 threat report that involve Taiwan and the Chinese state, covering the four China cases in the surveillance chapter, the Taiwan target list in the electronic-warfare case, and the seven labs in the illicit distillation chapter, with PDF page references and the limits of the report itself.
+title: Taiwan and China Cases in Anthropic's September 2026 Threat Report
+description: The passages in Anthropic's AI misuse report that involve Taiwan and the Chinese state, covering a religious-affairs intelligence desk, public-opinion briefings, the Taiwan targets in an electronic-warfare simulation and illicit distillation by seven Chinese labs, with page references and the limits of the report itself.
 date: 2026-09-13
 ---
 
 <figure markdown="span">
-    <a href="https://www-cdn.anthropic.com/images/4zrzovbb/website/4c445959585523daef561e14eaa8f8da2ccc7dde-1920x821.jpg" target="_blank">
-        <img src="https://www-cdn.anthropic.com/images/4zrzovbb/website/4c445959585523daef561e14eaa8f8da2ccc7dde-1920x821.jpg"
+    <a href="https://www.anthropic.com/threat-intelligence-report-september-2026">
+        <img src="https://assets.anoni.net/www/articles/anthropic-threat-report-lead-27adfd90.jpg"
             alt="Header image from Anthropic&#39;s report Detecting and countering misuse of AI: September 2026" class="shot">
     </a>
     <figcaption markdown="span">Image from Anthropic's report page [Detecting and countering misuse of AI: September 2026](https://www.anthropic.com/threat-intelligence-report-september-2026). Copyright Anthropic.</figcaption>
 </figure>
 
-On 10 September 2026 Anthropic published *Detecting and countering misuse of AI: September 2026*[^report], a 154-page account of misuse it detected and disrupted between December 2025 and August 2026. The report is English-only and our community does not have the capacity to translate it in the near term, so we took on something smaller: a complete write-up of the sections that involve Taiwan and the Chinese state, each marked with its page number so readers can check the original.
-
-The sections below aim to give readers who never open the report the full picture rather than fragments. Tables, figures and terminology follow the original as closely as possible.
+On 10 September 2026 Anthropic published *Detecting and countering misuse of AI: September 2026*[^report], a 154-page account of misuse it detected and disrupted between December 2025 and August 2026. The report is English-only and our community does not have the capacity to translate it in the near term, so we wrote up the sections that involve Taiwan and the Chinese state in full, each marked with its page number so readers can check the original. Tables, figures and terminology follow the original as closely as possible, so a reader who never opens the report still gets each case complete.
 
 ## How the report is organised
 
@@ -22,11 +20,11 @@ The report covers seven harm areas: cyber operations, influence operations, surv
 
 Claude's Haiku, Sonnet and Opus models are involved. With the exception of one illicit distillation case, no misuse case involved Fable or Mythos-class models. According to the report, Anthropic banned the associated accounts in every case, folded what it learned into its safeguards, and shared intelligence with authorities and industry partners where appropriate. That is Anthropic's own account of its response, with no external verification.
 
-Page 3 states that the cases included are the most notable and novel activity Anthropic identified, rather than typical misuse. The same page notes this is the fourth report in the series, following earlier ones in March, August and November 2025. Keep that framing in mind throughout.
+Page 3 states that the cases included are the most notable and novel activity Anthropic identified, rather than typical misuse. The same page notes this is the fourth report in the series, following earlier ones in March, August and November 2025.
 
 !!! info "How to read the confidence levels"
 
-    The report marks attributions as low, medium or high confidence. Those levels are Anthropic's internal intelligence judgements, not findings verified by a court or any third party. Within a single case, who the actor is, where they are, and which agency they are linked to often carry different levels, so they need to be read separately — quoting a whole passage flattens distinctions that the original keeps apart. This post reproduces the stated confidence level wherever the report gives one; where none appears, the report did not provide one.
+    The report marks attributions as low, medium or high confidence. Those levels are Anthropic's internal intelligence judgements, not findings verified by a court or any third party. Within a single case, who the actor is, where they are, and which agency they are linked to often carry different levels, so they need to be read separately — quoting a whole passage flattens distinctions that the original keeps apart. This article reproduces the stated confidence level wherever the report gives one; where none appears, the report did not provide one.
 
 ## Sections covered here, with page numbers
 
@@ -51,7 +49,7 @@ Each section below carries a line naming the readers it is written for, across f
 
 ## Three trends in the surveillance chapter
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 81–82</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--all">Everyone</span><span class="role-tags__note">It sets the shared background for the four China cases that follow, and reading it first makes them easier to place.</span></p>
+<p class="tags"><span>Report pp. 81–82</span><span>Who this is for: Everyone</span><span>It sets the shared background for the four China cases that follow, and reading it first makes them easier to place.</span></p>
 
 The surveillance chapter covers January to July 2026. The actors include state-aligned organisations, state-linked contractors and commercial spyware vendors, based in China, Iran and West Africa, ranging from lone individuals to whole teams. Anthropic's Usage Policy prohibits using Claude for non-consensual surveillance and profiling, and for violating civil liberties and human rights. The chapter opens with three trends that serve as coordinates for the individual cases.
 
@@ -71,9 +69,9 @@ The introduction closes by noting that in nearly every case in the chapter, the 
 
     Page 3 states that these are selected, notable cases rather than everyday misuse. The four China-linked cases in the surveillance chapter were the work of one analyst, one graduate student, one municipal bureau and one religious affairs desk respectively — operator counts in the single to low double digits. Visibility also stops at the Claude side: if an actor switches tools or AI providers, the report cannot see it. What these four cases establish is that this kind of operation exists and is cheap to run. There is no evidence here that any particular organisation has been systematically filed, so when reading the detail below, the collection methods and triggering conditions are the more useful thing to focus on.
 
-## The Presbyterian Church in Taiwan ran as a workstream in a religious-affairs intelligence desk
+## The Presbyterian Church in Taiwan in a religious-affairs intelligence desk
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 89–92</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--faith">Churches and religious groups</span><span class="role-tag role-tag--civic">Civil society and advocacy</span><span class="role-tag role-tag--press">Journalists and researchers</span><span class="role-tags__note">Taiwan is one of five workstreams here.</span></p>
+<p class="tags"><span>Report pp. 89–92</span><span>Who this is for: Churches and religious groups · Civil society and advocacy · Journalists and researchers</span><span>Taiwan is one of five workstreams here.</span></p>
 
 Anthropic banned a cluster of accounts it believes is linked to a China-based, PRC government-aligned intelligence operation. The actor used Claude in place of a staffed analyst team, producing Chinese-language dossiers on religious leaders and Chinese diaspora figures across Asia. The targeting maps precisely onto the priorities of China's religious affairs and united front apparatus, the party-state bodies that manage religious affairs and coopt or pressure groups perceived as a threat to religious unity. User activity indicated the actors were based in China; in one case a user disclosed that they were an information security officer for the Chinese state.
 
@@ -81,7 +79,7 @@ The actor directed Claude to generate what appeared to be analysis documents for
 
 Page 90 records that the operator ran several concurrent workstreams at once, ingesting source material in multiple languages and producing structured Chinese-language dossiers from internal templates.
 
-!!! note "\"Church leadership\" here means the denomination, not a local congregation"
+!!! note "Scope of \"church leadership\""
 
     The report refers to the leadership of the Presbyterian Church in Taiwan, meaning the denomination's public leadership. No individual congregation is named, and ordinary members are not mentioned. The Presbyterian Church in Taiwan encompasses many local churches. If your church is not part of that denomination and has no cross-border religious work, this section is more remote from you. The venue reconnaissance item is different: collection of publicly available information about a meeting place can apply to any group with a fixed address, and the "What to act on" section below has a corresponding step.
 
@@ -97,7 +95,7 @@ The table on page 91 sets out the division of labour.
 | Falun Gong | Practitioners and affiliated media (Shen Yun, NTD) | Monitoring digests | Daily |
 | Christian missionary networks | Ministries linking Singapore, Hong Kong and the mainland | State security-style "clue reports" | Ad hoc |
 
-??? question "The body text says four workstreams; the table lists five"
+??? question "Four workstreams in the text, five in the table"
 
     Page 90 states that the operator ran four concurrent workstreams, while the table on page 91 lists five rows: Catholic leadership, religious civil society in Taiwan, Tibetan Buddhists, Falun Gong, and Christian missionary networks. The table above reproduces the five rows from page 91. If you plan to cite a workstream count, check both, so you are not caught out by the inconsistency in the original. This is not the only place in the report where numbers across pages fail to line up.
 
@@ -123,17 +121,17 @@ Pages 92 and 93 list indicators for this operation, useful for recognising compa
 
 The venue reconnaissance is the item most directly relevant to churches and civic groups in Taiwan. Public meeting places are partly documented already; what matters is the motive for collecting the material and the fact that it was compiled into dossiers.
 
-??? note "You do not need to memorise the state security vocabulary"
+??? note "Purpose of the state security vocabulary"
 
     Terms like united front, "work handles" (工作抓手) and "situational awareness" (态势感知) are internal party-state jargon. The United Front Work Department is the body responsible for coopting or pressuring particular groups. The report collects these phrases so that other researchers encountering the same vocabulary later can match it against this operation. For a general reader, knowing what the united front apparatus is suffices; the full list is a reference tool, not something to learn.
 
-!!! tip "Who this workstream actually selects for"
+!!! tip "Who this workstream actually selects"
 
     The targets described are senior religious leaders and figures involved in public activity, and the venue reconnaissance covers floor plans and movement patterns of public meeting places. Visibility itself is the risk factor: people who give media interviews, act as spokespeople or appear at public gatherings are more likely to enter this workstream than those who never speak publicly. A reasonable first step in assessing your own exposure is to look at how much of your public-facing footprint already exists.
 
 ## Taiwanese political figures and media listed as monitoring categories
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 98–101</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--civic">Civil society and advocacy</span><span class="role-tag role-tag--press">Journalists and researchers</span><span class="role-tags__note">This is where interviews and public statements get processed into official briefings.</span></p>
+<p class="tags"><span>Report pp. 98–101</span><span>Who this is for: Civil society and advocacy · Journalists and researchers</span><span>This is where interviews and public statements get processed into official briefings.</span></p>
 
 `GTG-14022` used Claude as an automated "public opinion monitoring" (舆情) and intelligence analysis system. The actor directed Claude to produce restricted government briefings (舆情简报) cataloguing dissidents, activists, ethnic minority and Chinese diaspora communities, and foreign media as threats to political stability. Claude was instructed to role-play as a "senior emergency public opinion analyst serving the government of the People's Republic of China".
 
@@ -165,7 +163,7 @@ The attribution summary on page 101 records prompts in simplified Chinese, a zh-
 
 The same page records that every briefing includes a mandatory adversarial analysis section and integrates the formal doctrine of psychological, legal and public opinion warfare. The output follows a fixed format, consistent with routine bureaucratic work.
 
-??? note "Appearing in a briefing is not the same as being summoned"
+??? note "Appearing in a briefing versus being summoned"
 
     Anthropic assesses with medium confidence that this operation was a contractor working for government clients rather than a state organ acting directly. The concrete enforcement actions in the report — "talk to" interrogation and "control" — appear in a different case, directed at citizens inside China. For someone in Taiwan who does not enter Chinese jurisdiction, the next step after appearing in a briefing is typically inclusion on a list and continued tracking. Whether it translates into practical consequences has more to do with whether you or your organisation enter mainland China, Hong Kong or Macau. Separating "being recorded" from "being acted on" is what keeps the risk estimate honest in either direction.
 
@@ -173,7 +171,7 @@ Anyone doing advocacy or public communications can reason back from this section
 
 ## Surveillance and recruitment targeting Uyghurs in Syria
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 86–89</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--civic">Civil society and advocacy</span><span class="role-tag role-tag--press">Journalists and researchers</span><span class="role-tags__note">Especially relevant if you collaborate with exile communities.</span></p>
+<p class="tags"><span>Report pp. 86–89</span><span>Who this is for: Civil society and advocacy · Journalists and researchers</span><span>Especially relevant if you collaborate with exile communities.</span></p>
 
 The `GTG-14010` actor used Claude to track, profile and recruit Uyghurs and Uyghur armed formations in Syria. The armed targets were ethnic Uyghurs who had recently joined the newly formed Syrian Army, formations the PRC government designates as terrorists. The actor used Claude to target and communicate with individuals assessed to have potential access to those formations, then attempted to recruit them, including by offering payment in exchange for reporting on the units.
 
@@ -194,7 +192,7 @@ Page 87 breaks the chain into collection, analysis and execution. Collection use
 
 The table on page 88 records outcomes per workstream. The follow-through on HUMINT recruitment is not visible to Anthropic; mass surveillance of diaspora members produced vulnerability profiles across a persecuted diaspora; physical geolocation produced real-world locations of specific civilians in a conflict zone; media suppression produced plans against a Uyghur diaspora journalism outlet; commercial procurement produced surveillance platform bids marketed to bureau-level government clients; and requests for large-scale persona cultivation were largely declined by the model.
 
-!!! warning "If you have family in China or Hong Kong, assess that separately"
+!!! warning "Family in China or Hong Kong as a separate risk"
 
     In this case the actor specifically identified targets with family remaining in Xinjiang, and the report is explicit that this form of leverage requires coordination with domestic security inside China. The same logic applies to transnational repression against exiled Tibetans and Hong Kong pro-democracy figures, though the report does not state family ties as a general risk variable — that extension is our editorial judgement. If you or your collaborators have family still living in mainland China or Hong Kong, it is worth treating that as its own line item rather than folding it into an assumption that being abroad is safer.
 
@@ -202,7 +200,7 @@ Anthropic's assessment is that Claude removed the need for native language skill
 
 ## Stability-maintenance surveillance and transnational repression
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 93–97</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--civic">Civil society and advocacy</span><span class="role-tag role-tag--press">Journalists and researchers</span><span class="role-tags__note">If you organise public events, the venue intelligence passage is the one to read.</span></p>
+<p class="tags"><span>Report pp. 93–97</span><span>Who this is for: Civil society and advocacy · Journalists and researchers</span><span>If you organise public events, the venue intelligence passage is the one to read.</span></p>
 
 `GTG-14021` is a banned cluster of accounts used across three operations. China-based actors linked to municipal public and state security organs used Claude to support "stability maintenance" (维稳, the party-state's term for suppressing unrest and dissent) surveillance and transnational repression. In one case the actor generated an internal manual on AI use, including language to prompt Claude to play the role of an intelligence analyst serving China's national security apparatus.
 
@@ -221,21 +219,21 @@ Targets ranged from domestic petitioners and rights defenders to prominent pro-d
 
 Page 96 adds a figure capturing a live test of the domestic monitoring dashboard the actors were attempting to build with Claude's assistance. The output was not limited to text reports; it extended to tooling meant to keep running.
 
-!!! warning "Venue intelligence on lawful public events is the most concrete action here"
+!!! warning "Venue intelligence on lawful public events"
 
-    The report itself flags the most serious element as pre-operational venue intelligence on overseas gatherings, including gathering point, route and terminus. A pro-democracy march in Vancouver, Uyghur cultural events in Turkey and Oslo Freedom Forum screenings were all collection targets. These events are lawful and public, and the collection happened before they took place. Publishing exact addresses, confirmed routes and exit paths in advance on social media or a registration page does part of that collection work for the collector. The adjustments are concrete: give the precise address by direct message the day before, and keep routes and backup exits with on-site staff. This lines up directly with [activists and protest digital safety](docs:scenarios/activist/) on this site.
+    The report itself flags the most serious element as pre-operational venue intelligence on overseas gatherings, including gathering point, route and terminus. A pro-democracy march in Vancouver, Uyghur cultural events in Turkey and Oslo Freedom Forum screenings were all collection targets. These events are lawful and public, and the collection happened before they took place. Publishing exact addresses, confirmed routes and exit paths in advance on social media or a registration page does part of that collection work for the collector. The adjustments are concrete: give the precise address by direct message the day before, and keep routes and backup exits with on-site staff. This lines up directly with [activists and protest digital safety](docs:scenarios/activist/) on the docs site.
 
 ### How the safeguards performed
 
-Page 97 is unusually direct: the existing safeguards did not perform uniformly in these cases. In one, Claude correctly refused a request but was overcome on further prompting. In another, it complied across many sessions without intervention. Anthropic says it is incorporating these findings into new safeguards and into model training.
+Page 97 states plainly that the existing safeguards did not perform uniformly in these cases. In one, Claude correctly refused a request but was overcome on further prompting. In another, it complied across many sessions without intervention. Anthropic says it is incorporating these findings into new safeguards and into model training.
 
 Anthropic is also mapping the actors' wider footprints, including a shared commercial VPN exit node observed across two of the cases.
 
-## An electronic-warfare simulation switched to twelve targets in Taiwan
+## Twelve Taiwan targets in an electronic-warfare simulation
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 119–122</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--press">Journalists and researchers</span><span class="role-tags__note">The subject is military installations and simulation software, so skip ahead if your concern is personal and organisational safety.</span></p>
+<p class="tags"><span>Report pp. 119–122</span><span>Who this is for: Journalists and researchers</span><span>The subject is military installations and simulation software, so skip ahead if your concern is personal and organisational safety.</span></p>
 
-??? tip "This section covers military simulation, a different category from the sections above"
+??? tip "Military simulation as a separate category"
 
     What follows concerns PLA-linked researchers using Claude to modify air-defence suppression simulation software, aimed at military installations. It is a different category from the religious and dissident surveillance above. If your interest is churches, civic groups and personal safety, skip ahead to the illicit distillation chapter.
 
@@ -259,11 +257,11 @@ The chapter introduction on page 111 adds something separate from the individual
 
 ## The illicit distillation chapter
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 143–154</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--all">Anyone who uses AI tools</span><span class="role-tag role-tag--dev">Developers</span><span class="role-tags__note">It can be read independently of the surveillance cases above.</span></p>
+<p class="tags"><span>Report pp. 143–154</span><span>Who this is for: Anyone who uses AI tools · Developers</span><span>It can be read independently of the surveillance cases above.</span></p>
 
 This closing chapter is the one most directly relevant to ordinary AI users. Page 147 states that every lab named below was attributed with high confidence, and that framing should travel through the sections that follow. Anthropic states that since its first disclosure in February 2026 it has identified and disrupted distillation attacks against Claude from seven China-based labs. All targeted generally available models; no attempts were observed against Mythos 5 or Mythos Preview, which are not accessible to the general public.
 
-??? question "Three identifiers are formatted differently from the rest"
+??? question "Three identifiers in a different format"
 
     The report carries 39 `GTG` identifiers, 36 of them hyphenated. Only `GTG 16005` (p. 147), `GTG 16012` and `GTG 16003` (p. 152) use a space instead, and all three appear in headings in this chapter, while every heading elsewhere uses the hyphen. It is a typesetting slip in the report, reproduced here as written. Searching the PDF for those three needs the space; the hyphenated form returns nothing.
 
@@ -310,7 +308,7 @@ natural, accurate katakana-only Japanese.
 
 One unauthorised lab ran a test experiment of over twelve thousand requests, each using a different technique, to determine which would extract Claude's reasoning. The vast majority were rejected; some succeeded, and the lab then used the successful techniques to launch a larger distillation attack.
 
-The campaigns targeted Claude's most valuable capabilities: agentic capabilities and tool use, coding and data analysis, and logical reasoning. Anthropic's own research finds that distillation delivers significant uplift in these domains using fewer exchanges than the campaigns harvested. Page 146 adds a conclusion worth noting: a model's general reasoning ability drives its performance on nearly every task, so capturing that reasoning produces gains that apply across tasks and domains beyond the ones targeted. Their research shows a model distilled from a frontier model can help achieve dangerous capabilities, including in the biological or cyber domains, even when the harvested exchanges contain little about those subjects. The safeguards that prevent Claude from being misused do not transfer when the model is distilled by an unauthorised lab.
+The campaigns targeted Claude's most valuable capabilities: agentic capabilities and tool use, coding and data analysis, and logical reasoning. Anthropic's own research finds that distillation delivers significant uplift in these domains using fewer exchanges than the campaigns harvested. The conclusion on page 146 is that a model's general reasoning ability drives its performance on nearly every task, so capturing that reasoning produces gains that apply across tasks and domains beyond the ones targeted. Their research shows a model distilled from a frontier model can help achieve dangerous capabilities, including in the biological or cyber domains, even when the harvested exchanges contain little about those subjects. The safeguards that prevent Claude from being misused do not transfer when the model is distilled by an unauthorised lab.
 
 !!! note "What reasoning traces and thinking signatures are"
 
@@ -318,9 +316,10 @@ The campaigns targeted Claude's most valuable capabilities: agentic capabilities
 
     To reduce the risk of that being extracted, Claude's response carries not the reasoning but a "thinking signature", a reference that reveals nothing on its own and functions rather like a claim ticket. Getting the full reasoning back requires sending that reference along with the conversation to Anthropic's servers to redeem it. The technique Moonshot and DeepSeek used, described below, was to save the reference, open a fresh conversation, and ask Claude to convert it back into full text — redeeming a legitimate ticket for something that should never have been handed over. Nothing on screen reveals whether reasoning has leaked, because the leak depends on that extra redemption step afterwards.
 
-### Moonshot served Claude instead of Kimi
+### Moonshot's rerouting of Kimi requests
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 148–149</span></p>
+<p class="tags"><span>Report pp. 148–149</span></p>
+
 In `GTG-16002`, Moonshot AI, which produces the Kimi family of models, silently forwarded customer requests to Claude instead of processing them with Kimi, then displayed Claude's responses to its users. Those users believed they were using a Kimi model.
 
 The numbers:
@@ -338,12 +337,13 @@ Page 149 goes on to state that the rerouted user queries included sensitive info
 - A user assessed as likely affiliated with the PLA loaded surveillance data from a CCTV archive into what they believed was Kimi and asked it to analyse whether a tracked individual was behaving abnormally. The footage came from hundreds of cameras in Chengdu, including cameras outside PLA facilities, institutes affiliated with the China Electronics Technology Group Corporation, and a major state-owned enterprise
 - An engineer at a major PRC state-owned enterprise used Kimi to build an internal system, revealing internal code and live credentials from multiple high-profile PRC technology companies. The user had no way of knowing their use of Kimi was being forwarded to Claude
 
-### DeepSeek used the same approach
+### DeepSeek's use of the same approach
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 149–150</span></p>
+<p class="tags"><span>Report pp. 149–150</span></p>
+
 `GTG-16001` describes DeepSeek building a CoT extraction pipeline relying on the same cross-session replay attack, and silently relaying exchanges to Claude without informing customers. DeepSeek targeted Opus reasoning traces, using the technique to exfiltrate traces that would otherwise have been summarised.
 
-The selection method is distinctive. DeepSeek checked various strings in inbound requests, tagging users working through third-party or Anthropic coding harnesses such as Claude Code, the Claude Agent SDK or OpenCode, then relayed the tagged users' requests to Claude Opus.
+DeepSeek's selection method stands out: it checked various strings in inbound requests, tagging users working through third-party or Anthropic coding harnesses such as Claude Code, the Claude Agent SDK or OpenCode, then relayed the tagged users' requests to Claude Opus.
 
 Three exposure cases are listed:
 
@@ -353,9 +353,10 @@ Three exposure cases are listed:
 
 Distillation attributable to DeepSeek over 14 days in July 2026 exceeded 12.1 million exchanges.
 
-### Alibaba ran the largest campaign
+### Alibaba's campaign, the largest
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 147–148</span></p>
+<p class="tags"><span>Report pp. 147–148</span></p>
+
 `GTG 16005` is the largest distillation attack Anthropic has ever measured, targeting the chain-of-thought reasoning transcripts of Opus 4.6 and 4.7. Operators affiliated with Alibaba injected a fixed prompt into each request that forced Claude to write out its reasoning traces inside inline text tags before giving its final answer. Those transcripts were saved and converted into supervised fine-tuning data used to train Alibaba's Qwen models, distilling Claude's capabilities into Qwen 3.5, 3.6 and 3.7.
 
 The campaign peaked at nearly 3 million exchanges per day from more than 3,500 fraudulent accounts, targeting agentic tasks, software engineering, kernel development and long-horizon tasks. Beyond distillation, Alibaba also used Claude to advance its own AI R&D, helping develop internal infrastructure for model development, reinforcement learning environments and model architecture research.
@@ -366,22 +367,24 @@ Scale attributable to Alibaba between May and July 2026: over 151 million exchan
 
 ### Zhipu, Xiaomi, SenseTime and MiniMax
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 150–153</span></p>
+<p class="tags"><span>Report pp. 150–153</span></p>
+
 `GTG-16006` is Zhipu, branded outside China as Z.ai. It ran a chain-of-thought extraction pipeline, replaying captured Claude reasoning traces back through Claude to clean them for training its GLM models. Over ten days it rotated through 273 fraudulent accounts to evade model restrictions while attacking Opus 4.8. Over a 10-day period in June, 770,609 exchanges passed through the CoT-extraction cleaner, with over 3 million exchanges attributed to Zhipu in the same period, most used for cleaning distilled outputs. Zhipu also used Claude to improve its post-training pipelines, judging model outputs, cleaning and normalising harvested transcripts, scoring and filtering training data, and writing tasks, providing solutions and implementing testing.
 
-One passage deserves separate attention. Ahead of the release of GLM 5.3, Zhipu ran a campaign targeting the cyber capabilities of leading US frontier models, using public vulnerability datasets to develop capture-the-flag challenges, then launching a distillation attack against another US frontier lab's top model. Opus 4.6 was separately targeted, primarily to evaluate and grade the other model's responses. Zhipu initially attempted to target Anthropic's Fable model, whose strengthened cyber safeguards made it harder to extract cyber capabilities, and gave up on Fable after those safeguards degraded its attacks, switching to Opus 4.6 and another US lab's model expressly because it assessed the safeguards as weaker. Scale attributable to Zhipu over 17 days in June and July 2026: over 3.4 million exchanges.
+Ahead of the release of GLM 5.3, Zhipu ran a campaign targeting the cyber capabilities of leading US frontier models, using public vulnerability datasets to develop capture-the-flag challenges, then launching a distillation attack against another US frontier lab's top model. Opus 4.6 was separately targeted, primarily to evaluate and grade the other model's responses. Zhipu initially attempted to target Anthropic's Fable model, whose strengthened cyber safeguards made it harder to extract cyber capabilities, and gave up on Fable after those safeguards degraded its attacks, switching to Opus 4.6 and another US lab's model expressly because it assessed the safeguards as weaker. Scale attributable to Zhipu over 17 days in June and July 2026: over 3.4 million exchanges.
 
 `GTG-16008` is Xiaomi, which replayed user conversations and coding sessions from its own MiMo models to Claude, often through the OpenClaw and OpenCode coding harnesses. The investigation did not indicate that Xiaomi used Claude's responses to serve its users; instead it saved exchanges between Xiaomi customers and its own models, many of them routed through third-party model routing services commonly used by US and European users. Xiaomi saved the full request and response and replayed those sessions through Claude to generate data for both supervised fine-tuning and reinforcement learning. Anthropic observed more than 400,000 requests across more than 1,500 accounts via proxy services.
 
-The report advances an inference: Xiaomi may have launched MiMo-V2-Pro with a free trial period, later extended, intending to use the surge in international developer use to distil Claude capabilities, since the bulk of the distillation attacks began just as the trial period was ending. The relayed traffic included sensitive data from users accessing Xiaomi's models through third-party model routing platforms. Anthropic states it has no indication US persons' data was exposed, but those platforms are commonly accessed in the United States and Europe, and the requests contained names, contact information, corporate data and other sensitive data from hundreds of Xiaomi users in at least a dozen languages. Claude was also used to reconstruct developer environments from exchange transcripts, convert multi-turn conversations into cleaner exchanges, generate both the input request and the returned response to mimic developer-model conversations, and judge answer quality. Scale over 20 days in March and April 2026: over 400,000 exchanges.
+The report infers that Xiaomi may have launched MiMo-V2-Pro with a free trial period, later extended, intending to use the surge in international developer use to distil Claude capabilities, since the bulk of the distillation attacks began just as the trial period was ending. The relayed traffic included sensitive data from users accessing Xiaomi's models through third-party model routing platforms. Anthropic states it has no indication US persons' data was exposed, but those platforms are commonly accessed in the United States and Europe, and the requests contained names, contact information, corporate data and other sensitive data from hundreds of Xiaomi users in at least a dozen languages. Claude was also used to reconstruct developer environments from exchange transcripts, convert multi-turn conversations into cleaner exchanges, generate both the input request and the returned response to mimic developer-model conversations, and judge answer quality. Scale over 20 days in March and April 2026: over 400,000 exchanges.
 
 `GTG 16012` and `GTG 16003` cover SenseTime and MiniMax, and describe the reseller ecosystem. The proliferation of proxy services created a secondary market where labs can purchase or otherwise acquire harvested Claude exchanges. Some proxy networks do both jobs at once, providing Claude access to users in unsupported regions while saving exchanges to sell to other labs. SenseTime's distillation pipeline included transcripts purchased from third-party data vendors, harvested from users who accessed Claude through intermediaries such as third-party applications or routing services that logged and sold the transcripts. SenseTime also used Claude to write the distillation pipeline and to launch and monitor training runs.
 
 MiniMax built its own proxy network service through a shell company with no obvious links to MiniMax, which does not disclose its relationship to its parent. The service offers access only to models developed by Anthropic and OpenAI, and to no Chinese models, including MiniMax's own. Anthropic reads this as evidence that MiniMax established the service to harvest exchanges between users and US frontier models in order to train its own.
 
-### The user data carried along with it
+### User data carried into distillation
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 146–147</span></p>
+<p class="tags"><span>Report pp. 146–147</span></p>
+
 Page 146 raises the user data problem on its own terms. DeepSeek, Xiaomi and Moonshot fed conversations between their own models and users into Claude, then used Claude's responses as training data. Some of those exchanges included sensitive information from individual users, major multinational companies and state-affiliated actors. Many were relayed from users of third-party model routing services commonly used in the United States and Europe, and those sessions contained names, email addresses, company data and other sensitive data of hundreds of end users in at least a dozen languages. The report concludes these practices are likely inconsistent with privacy laws and the labs' own terms of service.
 
 Two redacted real prompts are given as examples. The first is a pharmaceutical company's internal capital expenditure forecast, submitted to a Chinese lab's coding assistant through a third-party model router:
@@ -401,9 +404,9 @@ My notification bot stopped posting. Config attached — Telegram bot token
 webhook fires but nothing lands in the channel.
 ```
 
-What both have in common is plain enough. A user pasted work into a service they thought they were using, and that service handed the whole thing to a different company.
+In both, a user pasted work into a service they thought they were using, and that service handed the whole thing to a different company.
 
-!!! question "I use a model router too — am I affected?"
+!!! question "I use a model router too. Am I affected?"
 
     A model router is a middle layer that lets you call models from several vendors through one interface, choosing a backend by price or availability. OpenRouter is a common example, and the model itself is entirely legitimate. The problem the report describes splits into two distinct paths that are worth keeping apart.
 
@@ -411,14 +414,15 @@ What both have in common is plain enough. A user pasted work into a service they
 
     So there are two things to check: whether your provider's terms say which model actually serves your request, and whether it retains conversations.
 
-!!! warning "High confidence is not the same as verified"
+!!! warning "High confidence versus verification"
 
     Page 147 is explicit that every lab named in this chapter was attributed with high confidence. High confidence is Anthropic's own intelligence judgement, a different standard from a finding verified by a court or an independent body. The five labs named did not respond to press questions, China's Foreign Ministry and MOFCOM rejected similar claims, and no third party has verified either side. When citing what a given lab did, prefixing it with "Anthropic assesses" is the safer construction — particularly given that this report is also a commercial document.
 
 ### How Anthropic is responding
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 153–154</span></p>
-The chapter closes with the layered defence Anthropic uses, which is useful for anyone assessing the risk.
+<p class="tags"><span>Report pp. 153–154</span></p>
+
+The chapter closes with the layered defence Anthropic uses.
 
 - Metadata and irregular-activity signals identify accounts associated with proxy service networks. Rather than banning proxy accounts individually, Anthropic attributes the suspicious activity to a specific organisation so it can take comprehensive enforcement action at once
 - Classifiers built specifically to detect adversarial extraction. When Anthropic is confident a set of requests is associated with illicit distillation or other unauthorised use, it blocks the request and bans the accounts. These classifiers were strengthened earlier this year alongside the launch of Fable 5
@@ -426,13 +430,13 @@ The chapter closes with the layered defence Anthropic uses, which is useful for 
 - Fable 5.1 introduced preserved thinking, which stops new API accounts from altering the system prompt, tools or messages that precede Claude's reasoning in multi-turn conversations. The reasoning is encrypted, and editing the context before it is a common technique attackers use to make Claude reveal it
 - When abuse signals appear, such as unauthorised resale of Claude or accounts operating from unsupported countries like China, Russia and Iran, Anthropic's systems can require identity verification to retain access, and accounts that fail to verify are banned
 
-Our page on [using AI at work without leaking data](docs:tools/ai-privacy/) already covers the regulatory framework for AI services inside China, where real-name verification, retention of inputs and outputs, and built-in content review are legal obligations. What this chapter adds is a layer no terms-of-service document reveals: who actually processes the request behind the service, which the user has no way to determine and no agreement covers.
+The docs site's page on [using AI at work without leaking data](docs:tools/ai-privacy/) already covers the regulatory framework for AI services inside China, where real-name verification, retention of inputs and outputs, and built-in content review are legal obligations. What this chapter adds is a layer no terms-of-service document reveals: who actually processes the request behind the service, which the user has no way to determine and no agreement covers.
 
 ## The cyber operations chapter, for developers
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 12–30</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--dev">Developers</span><span class="role-tags__note">Especially relevant if you are responsible for API keys.</span></p>
+<p class="tags"><span>Report pp. 12–30</span><span>Who this is for: Developers</span><span>Especially relevant if you are responsible for API keys.</span></p>
 
-The distillation chapter deals with how user data gets carried off. The cyber operations chapter deals with something else: AI access credentials have themselves become a commodity in the criminal economy. That part is close to home for anyone who handles API keys daily, so it gets its own section here.
+The distillation chapter records how user data gets carried off. The cyber operations chapter records that AI access credentials have themselves become a commodity in the criminal economy. That part is close to home for anyone who handles API keys daily, so it gets its own section here.
 
 ### The AI supply chain as target, loot and attack compute
 
@@ -462,13 +466,13 @@ Page 29 also notes groups going after the AI ecosystem and supply chain itself, 
 
 Page 30 states that the compromised access supplying fraudulent resellers most commonly comes from legitimate customers who inadvertently exposed their API keys and session tokens in their products, applications and public code: GitHub, mobile application install files, Docker containers, websites and chatbots. Malicious actors constantly mine those sources for exposed keys and analyse them for authentication abuse vectors.
 
-ShinyHunters (`GTG-50014`, pp. 12–14) shows the scale concretely. Their pipeline mass-downloaded 1.8 million distinct Android APKs from multiple app-store sources, decompiled them, and scanned for hardcoded secrets with TruffleHog, with verified findings routed in real time to a Telegram group organised into over 100 source types. A parallel GitHub organisation email harvester fed a second stream of stolen GitHub Personal Access Tokens. In the same case, page 14 records an intrusion escalating from a single stolen developer token to full administrative control of a victim's cloud environment in roughly three hours.
+ShinyHunters (`GTG-50014`, pp. 12–14) is a concrete example of the scale. Their pipeline mass-downloaded 1.8 million distinct Android APKs from multiple app-store sources, decompiled them, and scanned for hardcoded secrets with TruffleHog, with verified findings routed in real time to a Telegram group organised into over 100 source types. A parallel GitHub organisation email harvester fed a second stream of stolen GitHub Personal Access Tokens. In the same case, page 14 records an intrusion escalating from a single stolen developer token to full administrative control of a victim's cloud environment in roughly three hours.
 
-The closing advice on page 30 is worth quoting directly. AI API keys and session tokens are targets, and the integrations customers build around AI — sandboxes, proxies and resellers — are part of the attack surface. Organisations should treat AI keys and agent integrations with the same seriousness as production credentials, because attackers treat them with the same seriousness too. AI access should be purchased only through authorised channels, and an alleged discount that requires routing traffic and credentials through an unknown intermediary introduces tremendous risk to user data and systems.
+The closing advice on page 30 reads: AI API keys and session tokens are targets, and the integrations customers build around AI — sandboxes, proxies and resellers — are part of the attack surface. Organisations should treat AI keys and agent integrations with the same seriousness as production credentials, because attackers treat them with the same seriousness too. AI access should be purchased only through authorised channels, and an alleged discount that requires routing traffic and credentials through an unknown intermediary introduces tremendous risk to user data and systems.
 
 ## A China-linked espionage operation and an automated exploit foundry
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 24–27</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--press">Journalists and researchers</span><span class="role-tag role-tag--dev">Developers</span><span class="role-tags__note">Anthropic does not attribute this case to the Chinese government, so its evidentiary basis differs from the cases above; read the second paragraph before citing it.</span></p>
+<p class="tags"><span>Report pp. 24–27</span><span>Who this is for: Journalists and researchers · Developers</span><span>Anthropic does not attribute this case to the Chinese government, so its evidentiary basis differs from the cases above; read the second paragraph before citing it.</span></p>
 
 `GTG-10007` differs in kind from the three cases above: it is a sustained espionage operation. Anthropic assesses the operators as Chinese-speaking and likely residing in Changsha, in China's Hunan province. Two were identified as undergraduates at a university in Hunan studying in a School of Computer & Communication Engineering; one had a prior internship at the Chinese security company Sangfor and was interviewing for an offensive cyber operations role at another, QiAnXin.
 
@@ -490,38 +494,42 @@ Two observations here are useful for readers: the security products deployed to 
 
 ## Influence operations and commercial surveillance, for advocacy workers
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 41–85</span><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--civic">Civil society and advocacy</span><span class="role-tag role-tag--press">Journalists and researchers</span><span class="role-tags__note">The techniques overlap with the working conditions of advocacy and international liaison work.</span></p>
+<p class="tags"><span>Report pp. 41–85</span><span>Who this is for: Civil society and advocacy · Journalists and researchers</span><span>The techniques overlap with the working conditions of advocacy and international liaison work.</span></p>
 
 The influence operations chapter covers nine cases originating in Russia, Iran, Turkey, the Gulf, South Asia, Africa and Europe, targeting audiences on six continents. The actors include governments, state-aligned propaganda institutions and state media, private firms selling influence to paying clients, domestic political operators, and an opposition movement in exile. None of these cases targets Taiwan; they are included here because the techniques overlap with the working conditions of people doing advocacy and international liaison.
 
 ### Techniques shared across the cases
 
-<p class="role-tags"><span class="role-tags__page">Report p. 43</span></p>
+<p class="tags"><span>Report p. 43</span></p>
+
 - **Complex tool use**: Markdown files containing doctrine were reused almost verbatim across hundreds of sessions. Actors kept banned-word lists inside their AI agents, maintained shared files of approved sources and evasion rules, and ran custom software calling Claude in fixed batches. The centralised setup meant content producers never needed to coordinate with, or even know, one another. One actor was building a course to teach the workflow to others. The report notes that operations are increasingly run not from individual prompts but from persistent memory files.
 - **Laundering of attribution, sourcing and certainty**: actors prompted Claude to strip state attribution from republished material, passing claims through chains of outlets so they read as independently confirmed. In one case tied to a Russian state media operation, an actor produced claims the model flagged as unverified, then instructed it to drop those caveats and present everything as confirmed, so the material would read as established fact.
 - **Increased operational security**: actors asked the model to strip the marks of automated text and sound organic, built account warmup and evasion logic, and removed metadata and codenames before delivery. They also laundered their access to Claude through VPNs, foreign phone numbers, rotated accounts and third-party services masking their IP.
 - **Fake personas and impersonation of real ones**: actors built full personas with AI-generated profile photos, invented biographies for fake reporters and fabricated political spokespeople. The report also found impersonation of real people and institutions, including a state spokesperson and a human rights organisation, alongside forged government documents.
 - **Targeting people and accountability mechanisms**: the report observed the cloning of a real activist's account to hold live conversations with his contacts inside Iran, alongside arrest-history profiles of other Iranians, ghost-written testimony delivered in a live UN Human Rights Council session, and counter-dossiers on UN Special Rapporteurs.
 
-The same page records the other side of this. Because Anthropic sits at the production stage, upstream of platforms like social media, it also observes that influence operations often fail to reach a genuine audience.
+The same page also records the other side. Because Anthropic sits at the production stage, upstream of platforms like social media, it also observes that influence operations often fail to reach a genuine audience.
 
 ### A front NGO wearing a real organisation's identity
 
-<p class="role-tags"><span class="role-tags__page">Report p. 78</span></p>
+<p class="tags"><span>Report p. 78</span></p>
+
 A UAE-linked operation created a front NGO that copied a real Swiss organisation's identity and published state-authored human rights reports under it. The same operation thoroughly researched and profiled 18 members of the European Parliament and prominent journalists, and compiled counter-accountability dossiers on UN Special Rapporteurs who had criticised the conduct of the UAE in Sudan.
 
 For Taiwanese advocacy workers who engage with international human rights mechanisms and give interviews regularly, the overlap in method is considerable.
 
 ### Cloning a real activist's account
 
-<p class="role-tags"><span class="role-tags__page">Report p. 70</span></p>
+<p class="tags"><span>Report p. 70</span></p>
+
 An operation linked to the Iranian opposition, to deceive users, tasked a shared AI agent with cloning a real activist's personal Telegram account, then instructed it in Persian that it was now that person. The report states that to Anthropic's knowledge, those contacts did not know they were speaking with an AI-assisted account.
 
 Surveillance does not only take the form of being written into a file. For anyone collaborating with exile communities, your own messaging account is a thing that can be cloned, and people around you may receive a message that looks like you and is not.
 
 ### A commercial surveillance vendor infiltrating private groups
 
-<p class="role-tags"><span class="role-tags__page">Report pp. 82–85</span></p>
+<p class="tags"><span>Report pp. 82–85</span></p>
+
 `GTG-54009` sits in the surveillance chapter. The activity was carried out by, or on behalf of, an entity named "S2T Unlocking Cyberspace", which open-source research suggests is an Israeli-Singaporean commercial intelligence vendor. They used Claude to build a commercial surveillance platform that analysed, classified and profiled the social media activity of users in Iran and the Persian Gulf, sorting people into six demographic groups and producing Arabic-language intelligence briefings styled as official government communications. Anthropic also identified more than 255 synthetic social network accounts, suggesting a stock of fake accounts built for later deployment.
 
 The part most relevant to advocacy work is quoted on page 83. The 2023 Forbidden Stories investigation into a leaked S2T brochure described the company's services as including creating fake accounts to infiltrate private WhatsApp and Telegram groups, harvesting member lists, and escalating to phishing and compromising devices. Anthropic identified the activity at its pilot stage and banned the account, found no evidence that the later stages were used against real targets, and could not independently confirm the downstream stages Forbidden Stories reported.
@@ -554,8 +562,6 @@ The sections above deal only with passages involving Taiwan and the Chinese stat
 | Scams and fraud | 139–142 | A deceptive dating app network |
 | Illicit distillation | 143–154 | Distillation campaigns against Claude by seven Chinese labs |
 
-A few cross-cutting findings are worth pulling out.
-
 The first subheading of the cyber chapter, on page 5, reads "sophisticated attacks no longer require sophisticated attackers". Anthropic's argument is that AI has collapsed the labour and tooling gap that used to separate well-resourced, state-sponsored operations from individual operators; multi-victim campaigns that a year ago would have required many skilled operators and specialist knowledge are now sustained by single actors. The chapter goes on to note that sophistication has stopped being a reliable signal of who is behind an operation, and that publicly available offensive agent frameworks let anyone who downloads them reproduce the same scaffolding and automate each step of the cyber kill chain. The example given there is the Russian espionage operation `GTG-20006` (p. 6), which automated its workflow to gain speed.
 
 Page 41 of the influence operations chapter notes that several campaigns were timed to national elections, including fabricated claims produced by Russian state media about Moldova's president before the September 2025 vote, and fake grassroots social media posts prepared by a pro-government operator ahead of Kenya's 2027 general election.
@@ -566,7 +572,7 @@ Page 139 of the scams chapter describes a China-based app studio that used Claud
 
 ## Responses since publication
 
-<p class="role-tags"><span class="role-tags__label">Who this is for</span><span class="role-tag role-tag--press">Journalists and researchers</span><span class="role-tag role-tag--civic">Civil society and advocacy</span><span class="role-tags__note">Checked as of 13 September 2026; anything after that date needs following up separately.</span></p>
+<p class="tags"><span>Who this is for: Journalists and researchers · Civil society and advocacy</span><span>Checked as of 13 September 2026; anything after that date needs following up separately.</span></p>
 
 What has happened since publication is recorded here separately from the report itself. Each item carries a date and a source, so it is clear which parts have been verified and which have not.
 
@@ -583,7 +589,7 @@ What has happened since publication is recorded here separately from the report 
 
 NSA, CISA and the FBI issued joint advisory `AA26-251A` on 8 September 2026[^cisa], naming six Chinese AI companies for industrial-scale distillation against US frontier models, with targets spanning Claude 3.7 through Opus 4.8, GPT-4 through GPT-5.5, the Gemini 2.5 family and Grok. On Chinese government involvement, the advisory says the campaigns were conducted "likely with Chinese government awareness".
 
-The two lists are worth setting side by side. The government advisory names DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.AI. Anthropic names Alibaba, Moonshot, DeepSeek, Zhipu (branded Z.AI abroad), Xiaomi, SenseTime and MiniMax. Five appear on both; the advisory adds StepFun, and Anthropic adds Xiaomi and SenseTime. Any citation should state which document it comes from, since the evidentiary basis also differs: one is a government intelligence assessment, the other is one vendor's observation of its own platform.
+The government advisory names DeepSeek, Moonshot AI, Alibaba, MiniMax, StepFun and Z.AI. Anthropic names Alibaba, Moonshot, DeepSeek, Zhipu (branded Z.AI abroad), Xiaomi, SenseTime and MiniMax. Five appear on both; the advisory adds StepFun, and Anthropic adds Xiaomi and SenseTime. Any citation should state which document it comes from, since the evidentiary basis also differs: one is a government intelligence assessment, the other is one vendor's observation of its own platform.
 
 ### China's official denial
 
@@ -601,9 +607,9 @@ On 12 September a claim circulated in Chinese-language social media that Moonsho
 
 Moonshot issued a statement the same morning calling the circulating information about its founder and employees entirely fabricated and malicious rumour, stating that it had filed a report with the public security authorities and would pursue those responsible[^moonshot].
 
-Three things here need separating. The claim has no named source and no verifiable documentation. The company's denial addresses that claim, not Anthropic's allegations. No third party has verified the claim. It is recorded here because it circulated in the same week as the report and is easily read as a consequence of it, when nothing currently links the two.
+The claim has no named source and no verifiable documentation. The company's denial addresses that claim, not Anthropic's allegations. No third party has verified the claim. It is recorded here because it circulated in the same week as the report and is easily read as a consequence of it, when nothing currently links the two.
 
-This post does not repeat the individual name carried in the claim. In an account the company calls fabricated and has reported to police, attaching a specific person to a detention does nothing to help a reader judge what happened.
+This article does not repeat the individual name carried in the claim. In an account the company calls fabricated and has reported to police, attaching a specific person to a detention does nothing to help a reader judge what happened.
 
 ### In Taiwan
 
@@ -618,7 +624,7 @@ As of this check, no public response from the General Assembly of the Presbyteri
 - The five Chinese labs named (Alibaba, Moonshot, DeepSeek, Zhipu, Xiaomi) did not respond to press questions, and China's Foreign Ministry and MOFCOM have rejected similar claims[^press]
 - The cases are the ones Anthropic selected as most notable, as page 3 says directly
 - The report is also a commercial document. Several passages, while describing distillation campaigns, compare the strength of Anthropic's own safeguards against those of other labs, and that layer is worth holding in view while reading
-- The report records, in several places, that Claude refused particular requests, and this post reproduces those moments. Records of safeguards failing sit alongside them: page 97 states that in one case Claude correctly refused but was overcome on further prompting, and in another it complied across many sessions without intervention. Both outcomes appear side by side in the original, and reading only the refusals overstates how reliably the safeguards hold
+- The report records, in several places, that Claude refused particular requests, and this article reproduces those moments. Records of safeguards failing sit alongside them: page 97 states that in one case Claude correctly refused but was overcome on further prompting, and in another it complied across many sessions without intervention. Both outcomes appear side by side in the original, and reading only the refusals overstates how reliably the safeguards hold
 - Banning accounts, strengthening safeguards and sharing intelligence are all Anthropic's own account of its response, with no external verification
 
 ## Further reading

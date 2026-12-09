@@ -1,71 +1,69 @@
 ---
-title: 腐败与监管：土库曼斯坦如何将网络审查变成一门生意
-description: 自从互联网在土库曼斯坦开始普及以来，就一直受到严格的限制和审查。整个国家的电信产业要么由政府直接掌控，要么由与统治家族有关联的人士持有
+title: 土库曼斯坦的网络审查生意
+description: Tor Project 整理土库曼斯坦的网络审查，负责封锁的网络安全部门同时私下贩卖 VPN 与 IP 白名单，2025 年起每月 1,000 马纳特的 VPN 与每月 2,000 美元的全面解除过滤又重新上市。本文为全文翻译。
 date: 2025-08-30
 ---
 
 !!! info ""
 
-    以下内容为翻译自本文，主语角色是 Tor：
+    本文翻译自 Tor Project 博客的 [Corruption and Control: How Turkmenistan turned internet censorship into a business](https://blog.torproject.org/Corruption-Control-Turkmenistan-internet-censorship-business/)（2025-08-27，作者 gus 与 nina），文中的「我们」是 Tor Project。
 
-    - [Corruption and Control: How Turkmenistan turned internet censorship into a business, Tor Blog, by gus, nina, 2025-08-27](https://blog.torproject.org/Corruption-Control-Turkmenistan-internet-censorship-business/)
+![Tor Project 原文的首图](https://assets.anoni.net/www/articles/turkmenistan-censorship-lead-426d22c9.png){ .shot }
 
-![](https://forum.torproject.org/uploads/default/original/2X/f/f0a900173e408d4d9f15f346fa3b5b7750efce96.png)
+2021 年 7 月，土库曼斯坦的 Tor 使用量突然骤降，[引起了我们的注意](https://archive.is/5Kp4s)。我们后来才明白，那次骤降标志着这个后苏联国家进入了审查与限制的新时代。先把时间倒回去，从头说起。
 
-2021 年 7 月，关于 Tor 使用量在土库曼斯坦骤降的现象[引起了我们的注意](https://archive.is/5Kp4s)。Tor 后来了解到，这标志着土库曼斯坦这个后苏联国家进入了审查与限制的新时代。不过让我们回到事件的起源看看整件事情的发展...
+Tor 社区长期捍卫网络自由，运营中继节点，并[提供网桥对抗网络审查](https://blog.torproject.org/2024-defend-internet-freedom-during-elections/)。多年来，Tor Project 多次号召更多人[架设网桥](https://forum.torproject.org/t/tor-relays-help-turkmens-to-bypass-internet-censorship-run-an-obfs4-bridge/7002)、运行 Snowflake 代理，我们也一边调查、一边调整反审查的策略，并分享土库曼斯坦网络审查的信息。
 
-Tor 社区长期以来致力于捍卫网络自由，运营中继节点并[提供网桥服务以对抗网络审查](https://blog.torproject.org/2024-defend-internet-freedom-during-elections/)。多年来，Tor 项目呼吁更多人加入[架设网桥](https://forum.torproject.org/t/tor-relays-help-turkmens-to-bypass-internet-censorship-run-an-obfs4-bridge/7002)、使用 Snowflake 代理，同时我们也调查并调整我们的反审查策略，并分享有关土库曼网络审查的信息。
+现代的审查规避系统通常建立在「[附带损害](https://www.bamsoftware.com/papers/fronting/)」的概念上，审查者要封锁某项服务，就得连整个互联网或热门的在线服务一起封锁。土库曼斯坦审查者的做法却截然不同。他们公然封锁互联网的一大部分，完全不在意附带的后果，让人好奇土库曼斯坦的审查者为什么对自己造成的附带损害毫不在乎。
 
-现代的网络审查规避系统通常建立在「[附带损害](https://www.bamsoftware.com/papers/fronting/)」的概念上，即审查者如果要封锁某些内容，就必须封锁整个互联网或某些热门的在线服务。然而，在土库曼斯坦，审查者的行为却出奇地不同。他们毫不避讳地封锁了互联网的大部分内容，对于可能造成的附带损害不以为意，这引发了人们的好奇：为什么土库曼斯坦的审查者似乎对其行为产生的附带损害无动于衷呢？
+## 土库曼斯坦的背景
 
-## 土库曼背景
+土库曼斯坦由专制的别尔德穆哈梅多夫家族统治，在全球自由与透明度的各项指数中一向排在末尾。在无国界记者组织（RSF）2025 年的新闻自由指数里，土库曼斯坦在 180 个国家中[排名第 174](https://rsf.org/en/country/turkmenistan)。自由之家（Freedom House）给这个国家的整体自由度评分只有 1/100。首都阿什哈巴德常被称为「白色大理石之城」，既是极权奢华的展示橱窗，也是[市民依赖翻墙工具突破审查的地方](https://theurbanactivist.com/governance/protecting-internet-freedom-in-the-city-of-white-marble/)。
 
-土库曼斯坦由专制的别尔德穆哈梅多夫家族执政。该国在全球自由和透明度指数中始终排名靠后。在 2025 年无国界记者组织（RSF）的新闻自由指数中，土库曼斯坦在 180 个国家中[排名第 174](https://rsf.org/en/country/turkmenistan)。自由之家（Freedom House）给予该国的总体自由度评分只有 1/100。首都阿什哈巴德，常被称为「白色大理石之城」，既是极权奢华的展示，也是[市民依赖翻墙工具来突破审查的地方](https://theurbanactivist.com/governance/protecting-internet-freedom-in-the-city-of-white-marble/)。
+土库曼斯坦的官方人口约 600 万，但[有些估计](https://www.rferl.org/a/turkmenistan-population-decline-exodus/31355045.html)认为实际不到 300 万，可见过去十年有数百万人离开这个国家，主要去了土耳其、俄罗斯，也有人前往[其他国家](https://eurasianet.org/turkmen-labor-migrants-turning-elsewhere-as-turkey-is-less-welcoming)。为了减少人口外流，土库曼斯坦政府要求土耳其对土库曼公民实施签证，土耳其也照办了。
 
-土库曼斯坦的官方人口约为 600 万，但根据[一些估计](https://www.rferl.org/a/turkmenistan-population-decline-exodus/31355045.html)，实际人数可能不到 300 万。过去十年间，数百万人离开了这个国家，主要流向土耳其、俄罗斯及[其他国家](https://eurasianet.org/turkmen-labor-migrants-turning-elsewhere-as-turkey-is-less-welcoming)。为了减少人口外流，土库曼斯坦政府要求土耳其对土库曼公民实行签证政策，而该要求已被满足。
+土库曼斯坦的腐败是系统性的，多篇[调查报道](https://www.occrp.org/en/investigation/how-a-51-million-state-built-beauty-clinic-in-turkmenistan-ended-up-in-the-hands-of-the-presidents-family-at-a-massive-discount)与纪录片（例如《[圣书之影](https://archive.org/details/shadow-of-the-holy-book-19353633-163997017)》）都以此为主题。土库曼斯坦的互联网普及率是全球最低之一，网速也在[全球最慢之列](https://bestbroadbanddeals.co.uk/broadband/speed/worldwide-speed-league/#speed)。
 
-土库曼斯坦的**腐败是系统性的**。有多个[调查报道](https://www.occrp.org/en/investigation/how-a-51-million-state-built-beauty-clinic-in-turkmenistan-ended-up-in-the-hands-of-the-presidents-family-at-a-massive-discount)和纪录片，例如《[圣书之影](https://archive.org/details/shadow-of-the-holy-book-19353633-163997017)》，都聚焦于此。该国的网络渗透率是全球最低之一，网速也位居[全球最慢之列](https://bestbroadbanddeals.co.uk/broadband/speed/worldwide-speed-league/#speed)。
+人权侵害同样是系统性的，[棉花田里普遍存在](https://www.cottoncampaign.org/turkmenistan)强迫劳动，包括童工。女性是特别弱势的群体，薪资较低，必须遵守[着装规定](https://www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html)，还受到非正式的限制，例如禁止做某些美容项目，[考取驾照](https://turkmen.news/vlasti-turkmenistana-obyasnili-pochemu-ne-vydavali-voditelskie-prava-zhenshchinam/)也极为困难。
 
-强迫劳动（包括童工）在[棉花田普遍存在](https://www.cottoncampaign.org/turkmenistan)，人权侵犯系统性地发生。女性是特别脆弱的群体，她们薪资较低，必须遵守[着装规定](https://www.rferl.org/a/turkmenistan-color-clothing-women-rules-repression/33349460.html)，还面临非正式限制，例如禁用某些美容程序或[取得驾照](https://turkmen.news/vlasti-turkmenistana-obyasnili-pochemu-ne-vydavali-voditelskie-prava-zhenshchinam/)的极大困难。
+愿意谈论国内情况的活动人士极少。即使离开了土库曼斯坦，他们仍有被遣返的风险。住在土耳其的[博主阿里舍尔·萨特夫（Alisher Sahtov）与阿卜杜拉·奥鲁索夫（Abdulla Orusov）](https://www.hrw.org/news/2025/07/30/turkiye-turkmen-risking-deportation-reported-missing)，今年看来已经[被遣返回土库曼斯坦](https://turkmen.news/istochnik-blogerov-sahatova-i-orusova-estradirovali-v-turkmenistan/)。
 
-极少数的活动人士愿意谈论国内情况。即使他们离开国家，仍面临被遣返回土库曼斯坦的风险，例如住在土耳其的[博主阿里舍尔·萨特夫（Alisher Sahtov）和阿卜杜拉·奥鲁索夫（Abdulla Orusov）](https://www.hrw.org/news/2025/07/30/turkiye-turkmen-risking-deportation-reported-missing)，他们今年似乎[被遣返回国](https://turkmen.news/istochnik-blogerov-sahatova-i-orusova-estradirovali-v-turkmenistan/)。
+许多土库曼斯坦公民不敢公开发声，担心仍住在国内的亲友的性命与安危。国内的打压手段，可以从 75 岁记者索尔坦·阿奇洛娃（Soltan Achilova）的遭遇看出来。她原本要前往瑞士领取表彰人权捍卫者的马丁·恩纳尔斯奖，土库曼斯坦当局为了[阻止她出国](https://rsf.org/en/turkmenistan-rsf-denounces-poisoning-attempt-soltan-achilova)试图对她下毒，下毒失败后又[强制她住院](https://cpj.org/2024/11/turkmen-journalist-soltan-achilova-forcibly-hospitalized-prevented-from-traveling-abroad/)。
 
-许多土库曼斯坦公民不敢公开发声，担心留在土库曼斯坦的亲友的安全和福祉。国内的压制手段可以从 75 岁记者索尔坦·阿奇洛娃（Soltan Achilova）的例子看出。她原本计划前往瑞士领取马丁·恩纳尔斯人权捍卫者奖。为了[阻止她](https://rsf.org/en/turkmenistan-rsf-denounces-poisoning-attempt-soltan-achilova)前往，土库曼斯坦当局试图毒害她，当企图失败时，[强行将她住院](https://cpj.org/2024/11/turkmen-journalist-soltan-achilova-forcibly-hospitalized-prevented-from-traveling-abroad/)。
+数百万土库曼斯坦公民住在国外，政府想尽办法切断国内居民与海外侨民之间的家庭联系，严厉的网络审查就是手段之一。
 
-尽管有数百万土库曼斯坦公民旅居海外，但他们的政府无所不用其极地割断本国居民与海外移民之间的家庭联系，而严厉的网络审查正是其工具之一。
+## 网络审查与对互联网的战争
 
-## 网络审查与对抗互联网
+土库曼斯坦的互联网从一开始就受到限制与审查，全国的电信产业都由国家或与统治家族有关的人持有。前总统在 2013 年通过了[禁止新闻审查的法律](https://cpj.org/2013/02/turkmenistan-opens-up-media-in-name-only/)，法律却只存在于纸上。实际上，几乎所有的社交网站与即时通信应用都被封锁，YouTube、Facebook、Instagram、WhatsApp、TikTok、Discord、Signal、[IMO](https://www.rferl.org/a/turkmenistan-last-messaging-app-internet/32535618.html) 与 Telegram 这些热门服务在土库曼斯坦都无法使用。根据 Progres 基金会的报告，网络封锁可能让土库曼斯坦每年损失[高达 8% 的 GDP](https://progres.online/reports/internet-freedom/what-does-internet-shutdown-cost-the-turkmen-economy)。
 
-自从互联网在土库曼斯坦开始普及以来，就一直受到严格的限制和审查。整个国家的电信产业要么由政府直接掌控，要么由与统治家族有关联的人士持有。尽管前总统在 2013 年通过了一项[法律禁止新闻审查](https://cpj.org/2013/02/turkmenistan-opens-up-media-in-name-only/)，但这部法律仅存在于文件上。在实际运作中，几乎所有的社交网站和消息应用程序都被封锁。像 YouTube、Facebook、Instagram、WhatsApp、TikTok、Discord、Signal、[IMO](https://www.rferl.org/a/turkmenistan-last-messaging-app-internet/32535618.html) 和 Telegram 这样的热门服务在该国都是无法访问的。根据 Progres 基金会的报告，这样的网络封锁可能使土库曼斯坦的年度 [GDP 损失高达 8%](https://progres.online/reports/internet-freedom/what-does-internet-shutdown-cost-the-turkmen-economy)。
+2021 年，公民甚至被迫[手按古兰经发誓不使用 VPN](https://www.rferl.org/a/turkmenistan-vpn-koran-ban/31402718.html)。使用 VPN 被抓到要罚 1,500 马纳特（按市场汇率约 80 美元），大约是一个月的平均工资。但多年来，官方从未公布过封锁网站的清单。
 
-2021 年，公民甚至被强迫[对着古兰经发誓不使用 VPN](https://www.rferl.org/a/turkmenistan-vpn-koran-ban/31402718.html)。如果被抓到使用 VPN，罚款为 1,500 马纳特（按市场汇率约 80 美元），这大约相当于一个月的平均薪水。然而，数年内并没有官方的封锁网站列表。
+封锁的范围与规模太大，从土库曼斯坦境内测量网络审查几乎不可能，[OONI Explorer](https://explorer.ooni.org/chart/mat?probe_cc=TM&test_name=web_connectivity&since=2024-07-23&until=2025-07-24&axis_x=measurement_start_day&time_grain=day) 上只偶尔出现零星的测量结果。2022 年，[一组研究人员](https://tmc.np-tokumei.net/)用一种不需要在当地测量或设置观测点的新[测量技术](https://arxiv.org/pdf/2304.04835)，绘出了这个政权的审查版图，找到超过 183,000 条封锁规则，以及[超过 122,000 个被封锁的域名](https://advox.globalvoices.org/2023/04/12/new-study-finds-internet-censorship-in-turkmenistan-reaches-over-122000-domains/)。
 
-由于封锁的程度和规模，从土库曼斯坦内部衡量网络审查几乎是不可能的，但 [OONI Explorer](https://explorer.ooni.org/chart/mat?probe_cc=TM&test_name=web_connectivity&since=2024-07-23&until=2025-07-24&axis_x=measurement_start_day&time_grain=day) 上偶尔会出现一些测试结果。2022 年，[一个研究团队](https://tmc.np-tokumei.net/)使用一种创新的[测量技术](https://arxiv.org/pdf/2304.04835)成功地绘制了该政权的审查地图，而这种技术不依赖于当地测试或观测点。他们的发现显示超过 183,000 条封锁规则和[超过 122,000 个域名被封锁](https://advox.globalvoices.org/2023/04/12/new-study-finds-internet-censorship-in-turkmenistan-reaches-over-122000-domains/)。
+## 土库曼斯坦的网络审查产业
 
-## 土库曼的网络审查产业
+真相由 [Turkmen.news](https://en.turkmen.news/news/internet-access-a-money-spinner-for-turkmenistan-s-cyber-security-service/) 的一篇调查报道揭露。负责网络审查的土库曼斯坦网络安全部门，工作包括封锁 Tor 这类翻墙工具，同时也在私下贩卖网络访问。报道里写道：「一旦付了贿款，土库曼公民就能完全自由地使用高速网络。」
 
-真相在一篇由 [Turkmen.news](https://en.turkmen.news/news/internet-access-a-money-spinner-for-turkmenistan-s-cyber-security-service/) 的调查报道中被揭露。负责土库曼斯坦网络审查的机构（网络安全部门）不仅负责封锁如 Tor 这类翻墙工具，还在暗中出售网络接入。正如报道所言：「**一旦行贿，土库曼公民就能获得完整的高速网络自由接入。**」
+到了 2023 年，这套审查生意已经明目张胆。Turkmen.news 的新报道揭露，网络安全部门的人员在贩卖付费 VPN，并提供 IP 白名单服务，而这些服务正是他们对普通民众限制的东西。
 
-到 2023 年，这种网络审查商业模式已无法忽视。Turkmen.news 的新报告揭示，网络安全部门的代理正在销售付费 VPN 服务，并提供 IP 白名单服务，而这些服务正是他们自己对公众限制的。
+他们从网络压制中获利，更自己制造需求。就像奥威尔笔下的情节，封锁网络的人和偷偷把网络卖回去的人是同一批人，卖的价格是多数土库曼人负担不起的。报道刊出后，土库曼斯坦官员甚至[想花钱让文章下架](https://en.turkmen.news/news/turkmen-official-behind-internet-restrictions-offers-to-pay-for-removal-of-expose/)。
 
-他们不仅从网络压制中赚取收益，还创造了需求。在一种仿佛出自《1984》的情节转折中，那些封锁网络的人，正是秘密将网络卖回去的人，以土库曼人大多无法负担的价格出售。报道曝光后，土库曼官员甚至[试图付钱让文章下架](https://en.turkmen.news/news/turkmen-official-behind-internet-restrictions-offers-to-pay-for-removal-of-expose/)。
+封锁 Tor 的理由除了国家安全或意识形态，还有替「网络安全」部门自己创造一块有利可图的市场。阻挡访问的人，就是把访问卖回去的人。Tor 免费，也能有效突破审查，因此威胁到他们灰色市场 VPN 生意的获利。
 
-封锁 Tor 并不仅仅关乎国家安全或意识形态，而是为「网络安全」部门自身创造了一个可盈利的市场空间。那些阻止接入的人，正是把接入卖回去的人。Tor 是免费且有效的突破审查工具，这对其灰色市场 VPN 服务的盈利能力构成威胁。
+## 网络大赦与 2025 年的审查
 
-## 2025 的「网络大赦」与审查制度
+2024 年年中，情况短暂出现变化。有几个月的时间，网络审查看似放松，大量的 IP 封锁被解除，翻墙工具也能使用，连 Tor Project 的网站都曾短暂可以从土库曼斯坦境内访问。
 
-在 2024 年年中，土库曼斯坦的网络状况短暂出现了一些变化。几个个月间，网络审查似乎有所放松，大量 IP 封锁被解除，包括翻墙工具也可以使用。甚至 Tor 项目的网站在土库曼斯坦境内也可以短暂访问。
+这段短暂的时期被称为「[网络大赦](https://turkmen.news/internet-amnistiya-v-turkmenistane-razblokirovany-3-milliarda-ip-adresov-hostingi-i-cdn/)」。到了 12 月，网络审查回来了，新一波的封锁针对整段 IP 范围与各种在线服务。
 
-这段短暂的时期被称为「[网络大赦](https://turkmen.news/internet-amnistiya-v-turkmenistane-razblokirovany-3-milliarda-ip-adresov-hostingi-i-cdn/)」。然而，到 12 月时，网络审查又回归，并且掀起了新一波的审查浪潮，瞄准整个IP范围和在线服务进行封锁。
+2025 年 4 月的报道证实，灰色市场的 VPN 生意已经恢复。VPN 密钥每月卖 1,000 马纳特（约 50 美元），也有比较便宜的每周「套餐」，但通常不包含音乐与视频流媒体这类在线服务。每月付 2,000 美元，连接上的所有过滤都会拿掉。Turkmen.news 的[分析](https://turkmen.news/v-turkmenistane-vnov-blokiruyut-internet-krupnymi-podsetyami-politicheskogo-smysla-v-etom-nikakogo/)是这样写的：
 
-到 2025 年 4 月，报告证实灰色市场的 VPN 业务已经恢复。VPN 的使用权以每月 1,000 马纳特（约 50 美元）的价格出售，还有更便宜的每周「方案」，但经常排除音乐和影音串流等在线服务。而每月支付 2,000 美元即可移除所有连接过滤。正如 Turkmen.news 的[分析所言](https://turkmen.news/v-turkmenistane-vnov-blokiruyut-internet-krupnymi-podsetyami-politicheskogo-smysla-v-etom-nikakogo/)：
+> 「最近这一波地毯式封锁，是网络安全官员的一种营销活动。他们刻意让网络环境变差，好增加对自己服务的需求。」
 
-> 「最近一波的大规模封锁是网络安全官员的一种营销活动。他们故意恶化网络环境以增加对其服务的需求。」
+在其他地方以「网络安全」为名销售的东西，在土库曼斯坦恰好相反，是刻意破坏网络访问、维持一门获利的勒索生意。
 
-在其他地方被称为「网络安全」的，在土库曼斯坦却变成了相反的现象：故意干扰网络接入以维持一场盈利的骗局。
+审查者成了贩卖者，这个故事除了审查，也是国家撑腰的敲诈。网络安全部门的官员经营一套腐败的机制，用监控与控制的工具，向早已生活在严密威权统治下的民众榨取钱财。
 
-这个故事不仅关乎审查，更涉及到国家支持的敲诈勒索，当审查者成为了供应者。网络安全部门的官员正运行一个腐败计划，利用监控与控制的工具，从已经受到严格统治的民众中榨取金钱。
+## 延伸阅读
 
-## 审查无国界，请分享这个故事
-
-这是一个报道不足，但其影响远超一国范围的故事。了解更多关于《[土库曼斯坦网络安全部门人员公然在线销售 VPN 服务](https://turkmen.news/dilery-upravleniya-kiberbezopasnosti-turkmenistana-otkryto-torguyut-vpn-servisami-online/)》的信息，并分享这篇文章，支持那些追究权力责任的记者。扩大他们的报道能帮助增加公众压力，确保这些重要的故事不被默默消失。
+土库曼斯坦的情况很少被报道，影响却远远超出一个国家。想进一步了解，可以阅读 Turkmen.news 的〈[土库曼斯坦网络安全部门人员公开在网上贩卖 VPN](https://turkmen.news/dilery-upravleniya-kiberbezopasnosti-turkmenistana-otkryto-torguyut-vpn-servisami-online/)〉，也请分享这篇文章，支持追究权力责任的记者。让他们的报道被更多人看到，能累积公众压力，也让这些重要的故事不至于无声消失。

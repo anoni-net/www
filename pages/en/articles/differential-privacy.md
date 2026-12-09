@@ -1,22 +1,20 @@
 ---
-title: What is Differential Privacy?
-description: Differential privacy makes it mathematically provable that collecting aggregate statistics from a population does not meaningfully compromise any individual's privacy. This explainer covers the history from k-anonymity to Google RAPPOR, Apple, and the U.S. Census — and what it means for Taiwan and the Chinese-speaking world.
+title: Differential Privacy and Its Real-World Deployments
+description: A guide to Privacy Guides' explainer on differential privacy, from re-identification attacks, randomized response and k-anonymity to the deployments at Google, Apple, Mozilla and the U.S. Census, with our notes on government statistics, regulation and civil society in Taiwan and the wider Chinese-speaking world.
 date: 2026-04-27
 ---
 
 !!! info ""
 
-    This article is based on the original explainer by fria at Privacy Guides:
+    This is our guide to fria's post [What is Differential Privacy?](https://www.privacyguides.org/articles/2025/09/30/differential-privacy/) on Privacy Guides (2025-09-30). It summarises the main points and adds our own notes; read the original for the full text. The Chinese versions of this page carry a fuller Chinese rendering of the original.
 
-    - [What is Differential Privacy?, fria, 2025-09-30](https://www.privacyguides.org/articles/2025/09/30/differential-privacy/)
-
-Can you collect data from a large group of people while still protecting each individual's privacy? Differential privacy answers yes — with a mathematical proof to back it up. This article introduces the concept, traces its history from early anonymization failures to real-world deployments, and explores what it means for users and policymakers in Taiwan and the broader Chinese-speaking world.
+Can you collect data from a large group of people while still protecting each individual's privacy? Differential privacy answers yes, with a mathematical proof to back it up. Its history runs from early anonymization failures to deployments at Google, Apple and the U.S. Census, and it gives users and policymakers in Taiwan and the broader Chinese-speaking world a concrete standard to ask for.
 
 !!! info "A note for anonymous network users"
 
     Differential privacy and tools like Tor address different layers of privacy. Tor protects your *transmission* — it prevents an observer from knowing who you are communicating with. Differential privacy protects *data release* — it ensures that published statistics cannot be reversed to identify individuals. They are complementary, not interchangeable, and together cover different parts of a complete threat model.
 
-    If you care about where your data ends up across services, platforms, or government datasets, differential privacy is worth understanding: even "anonymized" or "aggregate" data can be reversed through cross-referencing with other sources. This article helps you identify which privacy claims are verifiable — and which are marketing.
+    If you care about where your data ends up across services, platforms, or government datasets, differential privacy is worth understanding: even "anonymized" or "aggregate" data can be reversed through cross-referencing with other sources. Understanding it helps you tell which privacy claims can be verified and which are marketing.
 
 ## Summary of the Original Article
 
@@ -34,13 +32,13 @@ For k-anonymity specifically, researchers demonstrated the attack mechanism agai
 
 **Local vs. Central DP**: Central DP adds noise after data is collected, requiring trust in the central authority. Local DP (as implemented by Google's RAPPOR in 2014) adds noise on the device before transmission, eliminating the need to trust any server.
 
-**Real deployments** include Google Chrome and Maps (RAPPOR), Apple's keyboard and emoji telemetry (Sketch/Matrix), Mozilla Firefox telemetry (Prio), and the U.S. 2020 Census Disclosure Avoidance System. Neither Google nor Apple publicly discloses the ε values used in their deployments. "We use local differential privacy" can be verified from published papers and code; "our ε is strong enough to protect you" remains a claim users cannot independently audit.
+**Real deployments** include Google Chrome, Maps and Fi, Apple's keyboard, emoji and Safari telemetry (Sketch Matrix), and the U.S. 2020 Census Disclosure Avoidance System. Mozilla's Prio splits Firefox telemetry processing between parties with multi-party computation, and Mozilla researchers studied a differentially private variant, DPrio, in 2023. Apple publishes the ε for each feature in its [Differential Privacy Overview](https://www.apple.com/privacy/docs/Differential_Privacy_Overview.pdf), for example 4 for emoji, 8 for QuickType and 2 for health data types. A published ε can be compared, but whether it is small enough to protect you, and whether the code on the device follows the document, remain things users cannot independently audit.
 
-**OpenDP**, developed at Harvard, provides an open-source toolkit for applying differential privacy to arbitrary datasets.
+**OpenDP** is a community project building open-source tools for differential privacy, with members from universities such as Harvard and companies such as Microsoft.
 
 **Where research is heading**: Machine learning models trained on personal data can leak information about their training set through *membership inference attacks* — an adversary probes the model to determine whether a specific record was included in the training data. Applying differential privacy during model training is the strongest known defense with formal guarantees. As AI systems increasingly rely on sensitive personal data, this application of differential privacy is growing in importance alongside the classical data-release use cases covered in the original article.
 
-The full article is detailed, well-structured, and accessible to non-specialists — making it an excellent reference for anyone explaining privacy-enhancing technologies to a general audience.
+The original is written for non-specialists and works well as a reference when explaining privacy-enhancing technologies to a general audience.
 
 ## Taiwan Perspective
 
@@ -56,7 +54,7 @@ Taiwan's Personal Data Protection Act (個人資料保護法) requires de-identi
 
 Taiwan's National Health Insurance database is one of the richest health datasets in the world, and its secondary use for research has sparked repeated controversies around privacy. Differential privacy offers a path to publishing aggregate statistics from such databases while providing provable individual-level protection. Advocates working on health data governance, academic data sharing, or smart city projects can use this article as accessible educational material to raise the technical standard of the conversation.
 
-### Online Resources from Taiwan
+### The PETs Application Guidelines
 
 Taiwan's Ministry of Digital Affairs (數位發展部) has published a *Privacy Enhancing Technologies Application Guidelines* (隱私強化技術應用指引) on HackMD, covering five key PETs including differential privacy, synthetic data, and federated learning. The document provides application scenarios, technical workflows, and case studies grounded in a Taiwan policy context — one of the few Chinese-language PET guides that connects regulatory needs to specific technical choices. It is a useful reference for advocates, researchers, and policymakers working in Taiwan or other Chinese-speaking contexts.
 

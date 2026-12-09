@@ -30,6 +30,17 @@ The translation follows the report's own table of contents. Each link opens the 
 7. [Blocking Internet Privacy and Circumvention Tools](zh-tw:/library/interseclab-network-coup/chapter-7/)
 8. [Conclusion, Reflections and Next Steps](zh-tw:/library/interseclab-network-coup/chapter-8/)
 
+## Revisions to the translation
+
+The first version of our translation, released in October 2025, had gaps and mistranslations that could mislead readers about the risks: someone reading it might conclude that Tor had been broken, or not realise that an unencrypted connection exposes even passwords. In October 2026 we retranslated all eight chapters from the original PDF. The new version restores the section on data sovereignty in Key Findings, the closing paragraph of the Tor section in chapter 7, and the timelines that open the Kazakhstan, Ethiopia, Pakistan and Myanmar sections. Where the report hedges with "appears" or "seems", the translation now does too. Four places are worth rereading for anyone who read the first version (links open the Traditional Chinese chapters):
+
+* **Research on blocking WebTunnel**: At the time of the leak Geedge appeared to have no effective countermeasure against WebTunnel, and students at Mesalab, a Chinese Academy of Sciences lab closely tied to Geedge, were researching how to block it. The first version said their research showed WebTunnel to be effective, and it left out the paragraph stating that InterSecLab coordinated disclosure with the Tor Project and found no evidence that Geedge has discovered or is exploiting unknown vulnerabilities in Tor ([chapter 7](zh-tw:/library/interseclab-network-coup/chapter-7/#封鎖-Tor)).
+* **Unencrypted connections**: When a connection is not encrypted, Geedge's Tiangou Secure Gateway (TSG) can intercept passwords, email addresses, attachments and email content. The first version left out passwords and email content, and rendered attachments as attachment metadata ([chapter 5](zh-tw:/library/interseclab-network-coup/chapter-5/#深度封包檢測)).
+* **Access to user data**: Geedge staff in China appear to be able to access data on internet users in client countries, and the data appears to be shared with Mesalab students. The first version omitted this section from Key Findings, so readers of the summary chapters had no way to learn it ([Key Findings](zh-tw:/library/interseclab-network-coup/chapter-2/)).
+* **The companies' replies**: In AppLogic Networks' reply on behalf of Sandvine, the statement that none of Sandvine's products "had or has" the capability to decrypt user data could be read in the first version as saying they can. The question put to ATOM's parent company omitted Myanmar's Ministry of Transport and Communications, leaving unclear on whose behalf the surveillance was carried out. The letters are now translated sentence by sentence without smoothing the companies' wording ([annex in chapter 8](zh-tw:/library/interseclab-network-coup/chapter-8/#附錄)).
+
+Chapter addresses and the old section anchors still resolve.
+
 ## Editorial statement
 
 The translation renders InterSecLab's original faithfully. The information and claims in it are the report's own and do not represent the position of anoni.net.

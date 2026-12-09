@@ -1,17 +1,14 @@
 ---
-title: 测量网络审查：挑战、趋势与影响
-description: OONI 整理出全球网络审查正在变得更精细、更难检测的几项关键趋势，包括 HTTPS 加密化反而让封锁更不透明、TLS 干扰与 DPI 的扩散、流量限速、国家内网等现象，并说明这些观察如何支持数字人权倡议。
+title: 网络审查测量的挑战、趋势与影响
+description: OONI 文章的翻译，整理网络审查越来越精细、越来越难检测的几项趋势，包括加密化让封锁更不透明、TLS 干扰与 DPI 的扩散、流量限速与国家内网，以及观测数据如何支持数字人权倡议，文末补上简体中文使用者所在地区的观察。
 date: 2026-07-21
 ---
 
+网络看起来能用，不代表没有被审查。OONI 维护全球规模最大的网络审查公开数据集，Maria Xynou 在这篇文章整理了测量网络审查的方法挑战、近年观察到的审查趋势，以及观测数据如何用在数字人权的倡议。文末补上简体中文使用者所在地区的观察，帮助读者评估自己所在地区的网络层介入形态。
+
 !!! info ""
 
-    **翻译说明：**这篇文章由 OONI 的 Maria Xynou 撰写，原刊于 Internet Society 的 Pulse blog，后由 OONI 转贴。OONI 是目前全球规模最大的网络审查观测公开数据集，本文整理了测量网络审查的方法挑战、近年观察到的审查趋势，以及这些数据如何被用在数字人权的倡议行动。对简体中文使用者来说，这份脉络有助于理解为什么「网络看起来能用」不等于「没有被审查」，也有助于评估自己所在地区的网络层介入形态。
-
-    以下内容原文翻译来自：
-
-    - [Measuring Internet Censorship: Challenges, Trends, and Impact, Maria Xynou 2026-05-05](https://ooni.org/post/2026-measuring-internet-censorship-trends-challenges-impact/)
-    - 原始版本刊载于 [Internet Society Pulse blog](https://pulse.internetsociety.org/en/blog/2026/05/measuring-internet-censorship-challenges-trends-and-impact/)
+    本文翻译自 OONI 的 [Measuring Internet Censorship: Challenges, Trends, and Impact](https://ooni.org/post/2026-measuring-internet-censorship-trends-challenges-impact/)（2026-05-05，作者 Maria Xynou），原刊于 Internet Society 的 [Pulse 博客](https://pulse.internetsociety.org/en/blog/2026/05/measuring-internet-censorship-challenges-trends-and-impact/)，文中的「我们」是 OONI。文末的「简体中文使用者地区的观察」一节由 anoni.net 撰写。
 
 重点摘要：
 
@@ -29,11 +26,11 @@ date: 2026-07-21
 
 要判断一件事算不算网络审查，[很少能用](https://ramakrishnansr.com/assets/censorship-data-analysis.pdf)「能不能连」、「有没有被封锁」这种二分结果就说明清楚。
 
-许多因素都可能让服务看起来无法访问，即使没有任何人刻意限制。架在不稳定服务器上的网站可能短暂失效，跟政府毫无关系。网络质量不佳时，用户也可能难以打开网站或 App。连[ DNS 设置错误](https://ooni.org/post/not-quite-network-censorship/)都可能造成访问失败，但跟审查无关。
+许多因素都可能让服务看起来无法访问，即使没有任何人刻意限制。架在不稳定服务器上的网站可能短暂失效，跟政府毫无关系。网络质量不佳时，用户也可能难以打开网站或 App。连 [DNS 设置错误](https://ooni.org/post/not-quite-network-censorship/)都可能造成访问失败，但跟审查无关。
 
 [误报（false positives）](https://ooni.org/support/faq/#what-are-false-positives)很常见。挑战更进一步来自审查做法的多样性，从 DNS 操纵、IP 封锁，到更隐蔽的流量限速或注入伪造响应都有。同一个网站可能在某个网络能用、在另一个网络被挡，因此需要广泛、去中心化的测试才有机会做出可靠判断。
 
-[OONI](https://ooni.org/) 用几个方式来面对这些挑战。一是开发[公开的测量方法论](https://github.com/ooni/spec/tree/master/nettests)并鼓励同行评议与专家反馈，并利用对照测量（control measurements）作为基准。OONI 也使用一套[概率式指标](https://docs.ooni.org/data/pipeline-design/)估计某个资源在特定网络与时间区间内被限制的可能性。这套方法在 [OONI Pipeline v5](https://github.com/ooni/data) 上实现，会比对测量结果并套用启发式规则，把结果分类为「blocked」、「down」或「OK」，并附上一定信心度的估计。
+[OONI](https://ooni.org/) 用几个方式来面对这些挑战。一是开发[公开的测量方法论](https://github.com/ooni/spec/tree/master/nettests)、鼓励同行评议与专家反馈，并利用对照测量（control measurements）作为基准。OONI 也使用一套[概率式指标](https://docs.ooni.org/data/pipeline-design/)估计某个资源在特定网络与时间区间内被限制的可能性。这套方法在 [OONI Pipeline v5](https://github.com/ooni/data) 上实现，会比对测量结果并套用启发式规则，把结果分类为「blocked」、「down」或「OK」，并附上一定信心度的估计。
 
 直接从本地网络收集到的测量，比远程测试更有价值，因为它反映了用户真实的审查体验。当志愿者根据他们实际遇到的封锁内容、在自己所在的脉络下执行测试时，这些数据比较有机会捕捉到突发、情境特定的审查事件。
 
@@ -83,17 +80,17 @@ OONI 的[长期数据](https://ooni.org/data)揭示了几项全球网络审查�
 
 OONI 数据集的规模也强化了倡议价值。自 2012 年起，已从 245 个国家与地区、30,000 个网络收集到[超过 30 亿笔测量](https://explorer.ooni.org/)，[OONI 数据](https://ooni.org/data)是同类型中全球最大的网络审查公开数据集。每个月都有数千万笔新的测量从约 180 个国家收进来，每天则持续以即时方式发布来自世界各地的新测量。
 
-OONI 数据是一份等待被探索的[丰富数据集](https://ooni.org/data)。它的广度与深度能支持研究，即时发布的特性则能支持倡议与快速响应行动。它也定期被收进 [ISOC 的 Pulse Shutdown 项目](https://pulse.internetsociety.org/en/shutdowns/)用来记录全球的社交媒体封锁。你也可以使用这份数据，[加入社区](https://ooni.org/get-involved/)，一起捍卫自由开放的网络。
+OONI 数据是一份等待被探索的[丰富数据集](https://ooni.org/data)。它的广度与深度能支持研究，即时发布的特性则能支持倡议与快速响应行动。它也定期被收进 [ISOC 的 Pulse Shutdown 项目](https://pulse.internetsociety.org/en/shutdowns/)用来记录全球的社交媒体封锁。你也可以使用这份数据，[加入 OONI 社区](https://ooni.org/get-involved/)，一起捍卫自由开放的网络。
 
 ## 简体中文使用者地区的观察
 
-### 文章描述的多数现象在中国大陆是长期常态
+### 中国大陆的长期常态
 
 本文整理的多项手段，包括 DNS 操纵、IP 封锁、TLS 干扰、加密 DNS 与 ECH 封锁，以及走向白名单式国家内网的做法，在中国大陆是长期存在的网络治理实践。OONI 在大陆的长期测量数据，是研究人员理解这套体系如何演变的重要数据。对身在大陆的读者，本文也是「为什么常见的工具会突然失效」这件事的技术背景。
 
-### 港澳、新马等地区的网络层介入呈现不同形态
+### 港澳与新马的网络层介入
 
-简体中文使用者所在的不同地区，网络层介入的形态差异很大。香港在 2020 年之后开始出现新的网络层封锁案例，OONI 数据可以追踪相关变化。澳门规模较小但有类似迹象。新加坡、马来西亚则以法定下架与平台合规为主，网络层干扰相对少见。这些差异可以透过 [OONI Explorer](https://explorer.ooni.org/) 直接比对，本文描述的趋势在不同地区呈现出不同强度。
+简体中文使用者所在的不同地区，网络层介入的形态差异很大。香港在 2020 年之后开始出现新的网络层封锁案例，OONI 数据可以追踪相关变化。澳门规模较小但有类似迹象。新加坡、马来西亚则以法定下架与平台合规为主，网络层干扰相对少见。这些差异可以通过 [OONI Explorer](https://explorer.ooni.org/) 直接比对，本文描述的趋势在不同地区呈现出不同强度。
 
 ### 使用 OONI Probe 时的风险评估
 
@@ -102,7 +99,7 @@ OONI Probe 的测量本身会产生可被网络侧观察到的流量。在网络
 ## 延伸阅读
 
 - [什么是 OONI](/projects/asn-coverage/what-is-ooni/)
-- [OONI 网站检测清单](/join/ooni-test-list/)
+- [OONI 网站检测清单的维护](/join/ooni-test-list/)
 - [Tor 中继节点观测](/projects/pulse/)
-- [ASNs 自治网络观测数据分析](/projects/asn-coverage/asn-diversity/)
+- [ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)
 - [OONI Run v2 操作说明](/projects/asn-coverage/ooni-run-v2/)

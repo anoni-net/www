@@ -197,7 +197,7 @@ Gears 能讓檔案不離開你的裝置，但裝置或瀏覽器本身如果已�
     <figcaption>端傳媒 2026 年 9 月 17 日的報導，點圖可以閱讀全文。</figcaption>
 </figure>
 
-9 月，Anthropic 發布的 AI 濫用報告寫到台灣，我們在文件站整理了[報告裡與台灣有關的段落](docs:blog/2026/09/2026-anthropic-threat-report-taiwan/)。端傳媒的記者也來訪問我們，在〈[監控、殺豬盤、非法蒸餾：如何理解 Anthropic 的 AI 濫用報告？](https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/)〉裡，我們談到這份報告更像是案例分享，也談到一個更根本的問題，誰來監督掌握大量用戶資料的 AI 公司。
+9 月，Anthropic 發布的 AI 濫用報告寫到台灣，我們整理了[報告裡與台灣有關的段落](/articles/anthropic-threat-report-taiwan/)。端傳媒的記者也來訪問我們，在〈[監控、殺豬盤、非法蒸餾：如何理解 Anthropic 的 AI 濫用報告？](https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/)〉裡，我們談到這份報告更像是案例分享，也談到一個更根本的問題，誰來監督掌握大量用戶資料的 AI 公司。
 
 端傳媒也把這個題目做成了一集 [Podcast](https://podcasts.apple.com/tw/podcast/%E6%97%A2%E6%98%AF%E9%81%B8%E6%89%8B%E5%8F%88%E6%98%AF%E8%A3%81%E5%88%A4-%E8%A7%A3%E8%AE%80anthropic%E7%9A%84ai%E6%BF%AB%E7%94%A8%E5%A0%B1%E5%91%8A/id1572879315?i=1000793624248)。
 
@@ -223,7 +223,7 @@ Gears 能讓檔案不離開你的裝置，但裝置或瀏覽器本身如果已�
 
 10 月，我們回頭重新對照 2025 年釋出的[網路政變](/library/interseclab-network-coup/)譯文，才發現自己漏譯、誤譯了幾處會影響判斷的內容。讀舊版的人可能以為 Tor 已經被攻破，也不知道沒有加密的連線連密碼都會被攔截。
 
-其中一處誤譯，就跟我們營運的 WebTunnel 有關，報告寫的是與 Geedge 關係密切的實驗室在研究如何封鎖 WebTunnel，舊譯文卻寫成研究證明 WebTunnel 有效。錯是我們自己犯的，所以八章全部重新翻譯，更正的地方也全部寫了出來（見[網路政變報告的全文重譯](docs:blog/2026/10/interseclab-coup-retranslation/)）。
+其中一處誤譯，就跟我們營運的 WebTunnel 有關，報告寫的是與 Geedge 關係密切的實驗室在研究如何封鎖 WebTunnel，舊譯文卻寫成研究證明 WebTunnel 有效。錯是我們自己犯的，所以八章全部重新翻譯，更正的地方也全部寫了出來（見網路政變導讀頁的[譯文的修訂](/library/interseclab-network-coup/#譯文的修訂)）。
 
 <figure markdown="span">
     <a href="/library/interseclab-network-coup/" target="_blank">

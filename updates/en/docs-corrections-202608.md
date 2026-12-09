@@ -1,14 +1,13 @@
 ---
-title: Retracting what we published, and what changed on the docs site in the past two weeks
-description: Hong Kong moved from medium to high risk for device inspection, the exemption for eSIMs bought outside Japan was withdrawn, a 2FA app we recommended had changed owners, and a distribution drawn from 40 samples was overturned by the full dataset. The docs site merged 50 pull requests between 27 July and 10 August, a sizeable share of them fixing what we had already published. Here is what changed on each page, the evidence behind it, and the five things to do if you followed the old guidance.
+title: Docs site corrections, August 2026
+description: The docs site merged 50 pull requests between 27 July and 10 August, a sizeable share of them correcting what we had already published, including a higher device-inspection risk for Hong Kong, a withdrawn exemption for eSIMs bought outside Japan, a recommended 2FA app under new ownership and a blocking distribution recomputed over the full dataset, plus five things to do if you followed the old guidance.
 date: 2026-08-10
 kind: update
 ---
 
 ![What changed on the docs site](https://assets.anoni.net/updates/post-update-6ce5f133.png){ .shot }
 
-Several pages changed over the past two weeks, and in most cases the change was to withdraw a passage rather than extend it. Hong Kong moved from medium to high risk for device inspection, the exemption for eSIMs bought outside Japan came out, a 2FA app we recommended turned out to have changed owners, and a blocking distribution drawn from 40 samples was recomputed over all 22,105. The site merged 50 pull requests between 27 July and 10 August, and a sizeable share of them went into corrections of this kind. What follows is page by page: what changed, what the evidence was, and a checklist in the middle for anyone who already prepared using the old guidance.
-
+Several pages changed over the past two weeks, and in most cases the change was to withdraw a passage rather than extend it. Hong Kong moved from medium to high risk for device inspection, the exemption for eSIMs bought outside Japan came out, a 2FA app we recommended turned out to have changed owners, and a blocking distribution drawn from 40 samples was recomputed over all 22,105. The site merged 50 pull requests between 27 July and 10 August, and a sizeable share of them went into corrections of this kind. The changes and their evidence are listed page by page below, with a checklist in the middle for anyone who already prepared using the old guidance.
 
 ## Three claims withdrawn from the Asia travel guidance
 
@@ -20,9 +19,9 @@ We re-verified the Asia travel guidance in early August, and six independent fac
 
 The same pass replaced the source for the South Korea section. The Cybernews article originally cited carries no byline and no citations, and the site has a disclosed relationship with a VPN alliance. We replaced it with Lumen Database `#73101162` and The Korea Times, and an outdated "200,000 cases" figure became 356,945 cases reviewed in 2024.
 
-Hong Kong also moved from medium to high risk for device inspection, on the strength of the same verifiable decryption obligation. Withdrawing an exaggerated claim while raising the risk level looks contradictory, and points at one thing: the obligation is real, only its scope was overstated.
+Hong Kong also moved from medium to high risk for device inspection, on the strength of the same verifiable decryption obligation. Withdrawing an exaggerated claim while raising the risk level may look contradictory, but both follow from the same fact. The obligation is real, and only its scope was overstated.
 
-## A 2FA app we recommended had changed owners
+## A recommended 2FA app under new ownership
 
 [Maintaining multiple online identities](docs:basics/multiple-identities/) recommended Raivo as a replacement for Authy. Raivo was acquired by Mobime in July 2023, and the acquirer's privacy policy introduced advertising trackers and log collection. The same line also explained that Authy's desktop client had been discontinued and therefore needed replacing, so the page argued against itself. The revision keeps only Aegis and 2FAS, and replaces the brand list with three durable criteria: open source, exportable backups, and no change of ownership.
 
@@ -34,7 +33,7 @@ Two further problems were conflicts across pages. [Activists and protest digital
 
 All six came out of eight pages answering reader questions that went up between late July and early August. A review pass followed, with three reviewers working in parallel on structure, line editing and the target reader.
 
-## If you followed the old guidance
+## Five steps for readers who followed the old guidance
 
 Five of the items above change preparations a reader may already have made. Here is the current position and the action for each.
 
@@ -77,7 +76,7 @@ Three statements were overstated:
 - **An ASN being "operated by a single provider."** The claim was contradicted by a comment in the project's own snapshot generator, which notes that an ASN can be registered by an individual.
 - **"Eighty countries."** Hard-coding an exact integer goes stale whenever the snapshot is regenerated, so it now reads as approximately eighty with the source snapshot noted.
 
-## Most English readers never reached an article
+## Where English readers landed
 
 Cloudflare data for the trailing 90 days, excluding subdomains and bots, showed the English edition at 25.9% of docs traffic. Of 440 pageviews, only 70 (16%) reached an actual article, 290 landed on section index pages, and 80 were 404s.
 
@@ -87,7 +86,7 @@ Five pages were restored based on measured traffic, raising the share of English
 
 ## Six new automated checks on the writing standards
 
-The errors in the sections above share an upstream cause: when a standard is written but nothing enforces it, the content keeps drifting until someone reads it. Our writing standards say colloquial words should be rewritten in a formal register, while `docs_style_lint.py` had implemented that rule for exactly one character. A site-wide scan found 605 further instances of other colloquial words, and our own tooling reported `0 errors` and `0 warnings` on that state. (The full standard is maintained in the [Traditional Chinese contributor handbook](https://anoni.net/join/contributor-handbook/).)
+The errors in the sections above share an upstream cause: when a standard is written but nothing enforces it, the content keeps drifting until someone reads it. Our writing standards say colloquial words should be rewritten in a formal register, while `docs_style_lint.py` had implemented that rule for exactly one character. A site-wide scan found 605 further instances of other colloquial words, and our own tooling reported `0 errors` and `0 warnings` on that state. (The full standard is maintained in the [Traditional Chinese contributor handbook](zh-tw:/join/contributor-handbook/).)
 
 Counting the one character the tool already caught, the late-July sweep handled 669 instances across 158 files and added six linter rules, all of them warnings, because the right replacement depends on context and a machine should not apply it directly. Two mechanical replacements caused real damage during that sweep, both fixed and added to the exception list: 20 speaker introductions on the schedule page were mangled across two language editions, and a phrase meaning "had not understood" was turned into one meaning "had not handled cleanly."
 
@@ -95,9 +94,9 @@ While closing another pull request the same week, we found that the matching rul
 
 An earlier site-wide clean-up had already rewritten 266 paragraphs across 99 files for overuse of the character 這. In early August we added the density standard behind it, because the criteria actually used during copy-editing existed only in a commit message and would not apply the next time someone wrote a new page. They went into the contributor handbook, and the machine-checkable part became the `zhe-repeat` rule. The 8-character distance threshold was calibrated against 429 pages, widening it to 10 would start catching legitimate usage, and whole-document density needs semantic judgement and was deliberately left to humans.
 
-## Two pages had drifted from their own current state
+## Two pages out of step with their current state
 
-The [personal privacy guide](https://anoni.net/join/privacy-guide/) (the Mandarin edition) gained a "related articles" index on 6 August, and the progress section further down was never updated to match, so one page said two different things. The index listed eight concept-layer articles while the section below still read "five concept-layer articles published" and listed only the original five. The per-layer indexes had fallen behind as well: 18 tools articles with 7 listed, 10 scenario articles with 5, 5 advanced articles with 2. Fourteen were added back.
+The [personal privacy guide](zh-tw:/join/privacy-guide/) (the Traditional Chinese edition) gained a "related articles" index on 6 August, and the progress section further down was never updated to match, so one page said two different things. The index listed eight concept-layer articles while the section below still read "five concept-layer articles published" and listed only the original five. The per-layer indexes had fallen behind as well: 18 tools articles with 7 listed, 10 scenario articles with 5, 5 advanced articles with 2. Fourteen were added back.
 
 The same page lists four common misconceptions in a way that reads as though none had been started. Two were already written and simply never linked: "VPN ≠ anonymity" has a full article in the [VPN guide](docs:tools/vpn-guide/), and "decentralised ≠ anonymous" is covered for IPFS, Yggdrasil, DN42 and I2P in [Networks mistaken for anonymity](docs:basics/mistaken-for-anonymity/). The other two have genuinely not been started, and the page now says so.
 
@@ -109,7 +108,7 @@ The second was a contributor who wanted to configure the community node as a fix
 
 The third was the opening line, "right now only the community's own node does". A DHT lookup found another provider serving the site's content from a third-party network, either someone else's mirror or a public gateway that had fetched the content and announced it. Either way the sentence no longer held, and it now reads that few nodes currently serve the mirror, with the community's own carrying most of it. No exact count is given, because `findprovs` is best-effort and returns whatever it finds before the query times out, so "only N" would be its own kind of inaccuracy.
 
-## A white strip on narrow screens traced back to the language switcher
+## The white strip on narrow screens and the language switcher
 
 A reader reported a blank strip appearing to the right of the pinned announcement. Measurement showed the announcement was not the cause: with it hidden entirely, `documentElement.scrollWidth` still exceeded the viewport by 14px. Hiding candidate elements one at a time located the language switcher in the header, where the Chinese labels give the collapsed menu a width of 177px. On narrow screens the button sits close to the right edge, so the menu pushes the layout outwards. The announcement's dark background and the header's blue are only as wide as the viewport, so scrolling right exposes white underneath. The breakpoint falls exactly at 960px, where the header switches to its desktop layout. The fix anchors the menu to the button's right edge below that breakpoint and leaves the desktop centring alone. The same change raised the contrast of links inside the pinned announcement in light theme, previously `2.79:1` against the dark background.
 
@@ -125,7 +124,7 @@ Two of the 50 pull requests came from community members.
 
 Both pull requests removed content that would have led readers to a wrong decision. The lowest-effort way in is to open an issue naming the sentence that is wrong and the source you found. To change the content yourself, [How to contribute](docs:community/how-to-contribute/) covers choosing and claiming a topic, the pull request process, and what a good pull request looks like.
 
-## The part you cannot check for yourself
+## What readers cannot check for themselves
 
 The site is about privacy and security, and readers change their behaviour based on what it says, so the cost of a wrong sentence lands on the reader. The harder part is that readers cannot check for themselves: a distribution drawn from a sample, written up as a general rule, reads exactly like one computed over everything, and no reader can tell whether the conclusion came from 40 measurements or 22,105. So the corrections are published with their reasoning, including the original wording of what was withdrawn and why we did not accept it.
 

@@ -1,14 +1,13 @@
 ---
 title: Docs site update review, September 2026
-description: The first of a recurring look back at the docs site itself, covering 2 to 20 September, the window since the previous release. The Lab, the utilities growing from 9 tools to 15, nine worked examples, the settings drawer, a fifth surveillance tier, three regional pages, and the follow-ups for anyone who acted on the old guidance.
+description: The first of a recurring look back at the docs site itself, covering the 140 pull requests merged from 2 to 20 September, including the Lab, the utilities growing from 9 tools to 15, nine worked examples, the settings drawer, a fifth surveillance tier and three regional pages, plus follow-ups for anyone who acted on the old guidance.
 date: 2026-09-21
 kind: update
 ---
 
 ![Docs site update review](https://assets.anoni.net/updates/post-update-6ce5f133.png){ .shot }
 
-The previous release went out on 2 September. Between then and the 20th, the docs site merged 140 pull requests. The Lab went live, the utilities grew from 9 tools to 15, nine worked examples string those tools into paths you can follow end to end, a settings drawer collects controls that used to be scattered, and the surveillance page gained a fifth tier. On the content side, three regional pages went up, one of them taking forty-nine public sources to pull apart identity binding and the data market beside it. The last two sections are for readers who acted on the old guidance.
-
+The previous release went out on 2 September. Between then and the 20th, the docs site merged 140 pull requests. The Lab went live and the utilities grew from 9 tools to 15. Nine new worked examples chain those tools into end-to-end paths, controls that used to be scattered moved into a settings drawer, and the surveillance page gained a fifth tier. On the content side, three regional pages went up, one of them drawing on forty-nine public sources to separate identity binding from the data market beside it. The last two sections are for readers who acted on the old guidance.
 
 ## Scope and cadence
 
@@ -20,7 +19,7 @@ The scope is the docs site itself: what you can now do, which subjects we have o
 
 ## Offline reading and passkeys in the first half
 
-The main thread from 2 to 8 September was offline reading and passkeys, already covered in full in [Storing the whole docs site and its tools on a device](/articles/offline-first-docs/), including how the six Service Worker caches divide the work, why the passkeys here need no account and no server, and why the age tool was chosen for encryption. What follows is only the pages that post did not open up.
+The main thread from 2 to 8 September was offline reading and passkeys, already covered in full in [Storing the whole docs site and its tools on a device](/articles/offline-first-docs/), including how the six Service Worker caches divide the work, why the passkeys here need no account and no server, and why the age tool was chosen for encryption. The list below covers only the pages that post did not go into.
 
 - [Passkey as your key](docs:utils/passkey/), [My preparation checklist](docs:utils/checklist/) and [Local file encryption](docs:utils/age/) are three landing points for one key. The checklist turns the site's recommendations into tickable items, with the tick state encrypted and stored on your own device.
 - [What is a passkey?](docs:utils/passkey/) and [What is age?](docs:tools/what-is-age/) explain the mechanisms and their limits, so the tool pages do not repeat that layer.
@@ -83,9 +82,9 @@ This tier is not limited to organisations running events. The page itself notes 
 
 ## Three articles from this period
 
-- **[Four cases in Anthropic's September 2026 threat report involve Taiwan](/articles/anthropic-threat-report-taiwan/)**: a walk through the parts of the 154-page report that concern Taiwan and the Chinese government, with PDF page numbers on every passage, plus the responses that followed publication and one rumour that has since been denied. The material behind the fifth tier above comes from this piece.
+- **[Taiwan and China Cases in Anthropic's September 2026 Threat Report](/articles/anthropic-threat-report-taiwan/)**: a walk through the parts of the 154-page report that concern Taiwan and the Chinese government, with PDF page numbers on every passage, plus the responses that followed publication and one rumour that has since been denied. The material behind the fifth tier above comes from this piece.
 - **[Storing the whole docs site and its tools on a device](/articles/offline-first-docs/)**: the offline work written up after Global Gathering 2026.
-- **[What Tor VPN Beta's first year looks like across seven Asia-Pacific regions](https://blog.torproject.org/tor-vpn-beta/)**: a translation of the official retrospective, covering the isolation design that gives each app its own circuit, the misuse that exit selection produced in usability testing, and congestion control as work still not ported over from C Tor, with regional notes added at the end.
+- **[What Tor VPN Beta's first year looks like across seven Asia-Pacific regions](https://blog.torproject.org/tor-vpn-beta/)**: a translation of the Tor Project's official retrospective, covering the isolation design that gives each app its own circuit, the misuse that exit selection produced in usability testing, and congestion control as work still not ported over from C Tor. The docs site's translation has since been retired and the link now points to the original; the point about exit selection was folded into [VPN: risks and how to choose](docs:tools/vpn-guide/).
 
 ## Follow-ups for readers of the old guidance
 

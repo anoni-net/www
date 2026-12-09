@@ -1,6 +1,6 @@
 ---
-title: 'Financial Companies as Censors: A Sinophone Asia-Pacific Reading of EFF''s Transaction Denied'
-description: 'A Sinophone Asia-Pacific reading of EFF''s Transaction Denied: Taiwan as concrete case study (PayPal 2017, Stripe still closed in 2026), then situated against Hong Kong, mainland China, Macau, Singapore, and Malaysia where the same mechanisms produce regionally specific outcomes.'
+title: Financial Intermediaries as Censors in the Sinophone Asia-Pacific
+description: PayPal closed domestic transactions in Taiwan in 2017, and Stripe is still closed to Taiwan in 2026. Read against the cases in Rainey Reitman's Transaction Denied, both are financial censorship, and the same mechanisms show up in Hong Kong, mainland China, Macau, Singapore and Malaysia.
 date: 2026-05-21
 ---
 
@@ -18,7 +18,7 @@ The legal trigger was Article 3, Paragraph 1 of Taiwan's **Electronic Payment In
 
 In Taiwan's payment conversation, these two facts have usually been filed under "compliance trade-offs" or "market size." EFF's former Activism Director **Rainey Reitman**, in her April 2026 book **_Transaction Denied_**[^1][^2], compiles cases from 2012 onward across the U.S. and the Middle East. Stacked together, the cases reveal a cross-region, cross-issue pattern that's been running for more than a decade. Taiwan's two events belong in that record. So do parallel events from Hong Kong, mainland China, Macau, Singapore, and Malaysia, which Reitman's book — focused on U.S. and Middle Eastern material — does not yet cover.
 
-## What Reitman compiles: a decade-plus of financial censorship cases
+## A Decade of Financial Censorship Cases in Transaction Denied
 
 Rainey Reitman spent 11 years at EFF, serving as Activism Director and later Chief Program Officer, before leaving in 2022. She co-founded the Freedom of the Press Foundation and chairs its board[^11]. Half of the author royalties from this book go to that foundation. In EFF Executive Director Cindy Cohn's introduction on Deeplinks[^1], she writes: "Rainey is a storyteller and an activist. She uncovers hidden systems of power that shape our choices, our voice, and ultimately our society."
 
@@ -30,7 +30,7 @@ When a multi-year small-amount donor has a single fresh donation flagged as susp
 
 Reitman points out that this pattern works long-term because the underlying assumption — financial institutions are neutral conduits — is widely accepted. In practice, the combination of overcautious compliance-driven risk avoidance, service terms vague to the point of unpredictability, automated decisions with no human review interface, and no functioning appeals path for those cut off produces an outcome that's effectively the same as content removal[^7]. EFF has tracked dozens of these cases over the past decade-plus, faster than any legislature has moved on the issue.
 
-## From account blocks to platform content policy: a new chain of cases in 2025-2026
+## Pressure on Platform Content Policies, 2025 to 2026
 
 The cases Reitman compiles mostly center on financial institutions cutting off individual or organizational accounts. From 2025 onward, a different mode of pressure has emerged. Payment processors use contract terms and fine threats to push platforms into revising their own content policies. The target has shifted from individual accounts to entire platform-level policies.
 
@@ -38,21 +38,21 @@ In February 2025, Mastercard and Visa pressured multiple Japanese cultural-indus
 
 From individual accounts severed, to entire markets shut out, to platform content policies rewritten by proxy, the reach of financial intermediaries has expanded steadily over the past decade-plus.
 
-## Taiwan as case study: PayPal's domestic shutdown, Stripe's continued closure
+## PayPal and Stripe in Taiwan
 
 Read PayPal's 2017 domestic shutdown and Stripe's continued closure through Reitman's lens, and both look like the same thing: financial intermediaries unilaterally deciding who can collect money on their networks.
 
-**PayPal's case is "compliance-driven domestic shutdown."** After Taiwan's Electronic Payment Institution Management Act took effect in 2015, PayPal opted out of applying for a license and closed domestic payment functions. Cross-border functions stayed. Local third-party processors like ECPay, NewebPay, and Pay2Go filled the gap. In hindsight, this localized Taiwan's domestic payment infrastructure further. But applications that had built on PayPal for local Taiwan flows needed an alternative the same day[^8].
+PayPal's case is a compliance-driven domestic shutdown. After Taiwan's Electronic Payment Institution Management Act took effect in 2015, PayPal opted out of applying for a license and closed domestic payment functions. Cross-border functions stayed. Local third-party processors like ECPay, NewebPay, and Pay2Go filled the gap. In hindsight, this localized Taiwan's domestic payment infrastructure further. But applications that had built on PayPal for local Taiwan flows needed an alternative the same day[^8].
 
-**Stripe's case is "the market was never opened."** Individuals and companies in Taiwan cannot apply for a Stripe account directly. The common workaround is to register a U.S. LLC, apply for an EIN, open a U.S. bank account, and operate Stripe under the U.S. corporate name[^10]. That route carries its own compliance cost — failure to file IRS Form 5472 starts at a US$25,000 penalty — and the threshold is high for individual creators. In October 2025, Stripe Tax began supporting Taiwan remote-seller tax registration[^12], but Stripe Tax handles tax registration only. Taiwan users still cannot open a Stripe payment account.
+In Stripe's case, the market was never opened. Individuals and companies in Taiwan cannot apply for a Stripe account directly. The common workaround is to register a U.S. LLC, apply for an EIN, open a U.S. bank account, and operate Stripe under the U.S. corporate name[^10]. That route carries its own compliance cost — failure to file IRS Form 5472 starts at a US$25,000 penalty — and the threshold is high for individual creators. In October 2025, Stripe Tax began supporting Taiwan remote-seller tax registration[^12], but Stripe Tax handles tax registration only. Taiwan users still cannot open a Stripe payment account.
 
-Neither is "censorship" in the traditional sense, but for advocacy organizations, independent media, and creators, the effect is censorship-shaped. Depending on cross-border payment rails means the primary collection channel can disappear at any time, or may have never existed. Domestic third-party processors fill some of the gap, but cross-border collection, international convergence on KYC, and the gradual rollout of Taiwan's Virtual Asset Service Provider Act are tightening simultaneously. The institutional framing is in [Taiwan VASP Act 2026](/join/payments-research/vasp/). Organization-side responses sit under [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/).
+Neither is "censorship" in the traditional sense, but for advocacy organizations, independent media, and creators, the effect is censorship-shaped. Depending on cross-border payment rails means the primary collection channel can disappear at any time, or may have never existed. Domestic third-party processors fill some of the gap, but cross-border collection, international convergence on KYC, and the gradual rollout of Taiwan's Virtual Asset Service Provider Act are tightening simultaneously. The regulatory side is covered in [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/), and what organizations can do in [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/).
 
-## Sinophone Asia-Pacific: the same mechanisms with regionally specific outcomes
+## The Same Mechanisms Across the Sinophone Asia-Pacific
 
 Reitman's book doesn't expand into Asia. But the four elements she identifies — overcautious compliance-driven risk avoidance, vague service terms, automated decisions, and absent appeals — map cleanly onto specific events across the Sinophone Asia-Pacific. The differences are who drives the cutoff and what the motivation is.
 
-- **Mainland China**: Account freezes after mandatory real-name registration on WeChat Pay and Alipay are a long-running phenomenon. Transfers touching sensitive topics, cross-border collection, or inbound flows from outside the country trigger "protective freezes" on accounts. The product of state censorship layered onto platform compliance — the mechanism Reitman documents in U.S. cases, with an additional policy-driven layer on top.
+- **Mainland China**: Account freezes after mandatory real-name registration on WeChat Pay and Alipay are a long-running phenomenon. Transfers touching sensitive topics, cross-border collection, or inbound flows from outside the country trigger "protective freezes" on accounts. These freezes are state censorship layered onto platform compliance: the mechanism Reitman documents in U.S. cases, with an additional policy-driven layer on top.
 - **Hong Kong**: After the 2019–2020 protests, HSBC, Stripe, PayPal, and others faced a mix of international due diligence and local compliance pressure. Accounts belonging to pro-democracy organizations, independent media, and overseas Hong Konger fundraising platforms have been frozen or terminated repeatedly. Domestic regulation and external due diligence tightened during the same window.
 - **Macau**: AML compliance pressure from the gaming industry spills over to ordinary users. Cross-border small transfers easily trigger EDD (enhanced due diligence), and independent media or human rights workers find their cross-border collection options thinning.
 - **Singapore**: The Monetary Authority of Singapore's Payment Services Act and the 2023 onward tightening of crypto/DPT licensing make it difficult for startups, independent creators, and cross-border NGOs to access stable collection infrastructure inside the country. Some foreign providers have stopped accepting Singapore registrants outright.
@@ -60,23 +60,25 @@ Reitman's book doesn't expand into Asia. But the four elements she identifies �
 
 Taiwan's situation — PayPal closed in 2017, Stripe never opened — belongs to the same family of mechanisms. The Taiwan payment conversation simply tends to file these under "compliance trade-offs" rather than identify them as financial censorship.
 
-For English-language readers approaching this from outside the region, the takeaway is that Reitman's framework — financial intermediaries as de facto censors — extends well into the Sinophone Asia-Pacific. The U.S. and Middle Eastern cases in her book are well-documented and serve as the global anchor. The Sinophone Asia-Pacific cases summarized above are not yet catalogued at the same level of detail. That gap is exactly where the anoni.net community wants to contribute.
+Reitman's framework of financial intermediaries as de facto censors extends well into the Sinophone Asia-Pacific. The U.S. and Middle Eastern cases in her book are well documented, while the regional cases above have not yet been catalogued in the same detail. That gap is where we, a community based in Taiwan, want to contribute.
 
-## What the community wants to advance next
+## Next Steps for the Community
 
-The community set anonymous payments as one of three 2026 focus areas. The original framing was "individual financial flows are an independent dimension of metadata." Reitman's book reframes the question: financial flows can be actively wielded as a censorship tool, and the risk is not abstract for advocacy organizations, independent media, or creators.
+The community set anonymous payments as one of three 2026 focus areas. The original framing was "individual financial flows are an independent dimension of metadata." Reitman's book adds a second concern. Financial flows can be actively wielded as a censorship tool, and the risk is not abstract for advocacy organizations, independent media, or creators.
 
-The existing anchor, [Why anonymous payments matter](docs:basics/payments-anonymity/), addresses payment flows as passively observed. This post addresses payment flows as actively cut off. Reading both together gives the fuller picture.
+The docs site's [Why anonymous payments matter](docs:basics/payments-anonymity/) is about payment flows being passively observed, and this article is about payment flows being actively cut off. The two read best together.
 
-Next steps planned include adding a "cross-border sanctions and over-compliance side effects" section to **Taiwan VASP Act 2026**, and selecting 5–8 EFF Financial Censorship articles from the past decade-plus for curated translation. Tracking the progress of alternative payment systems is also part of the picture. Europe's European Payments Initiative and Brazil's Pix are two existing implementations[^17][^18], though payment rails are heavily regulated in every jurisdiction and building a scaled alternative is not cheap. The [anonymous payments research track](/join/payments-research/) is where the community discussion and translation backlog live.
+Next steps planned include adding a "cross-border sanctions and over-compliance side effects" section to [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/), and selecting 5–8 EFF Financial Censorship articles from the past decade-plus for curated translation. Tracking the progress of alternative payment systems is also part of the picture. Europe's European Payments Initiative and Brazil's Pix are two existing implementations[^17][^18], though payment rails are heavily regulated in every jurisdiction and building a scaled alternative is not cheap. The [anonymous payments research track](/join/payments-research/) is where the community discussion and translation backlog live.
 
 For English-language readers who want the underlying material, EFF's [Financial Censorship issue page](https://www.eff.org/issues/financial-censorship) is the best entry point. _Transaction Denied_ is available from [Beacon Press](https://www.beacon.org/Transaction-Denied-P2455.aspx).
 
-## Related reading
+## Related Reading
 
-- [Internet Freedom](/about/internet-freedom/): why the broader internet freedom frame matters for payment infrastructure
-- [LGBTQ+ scenarios](docs:scenarios/lgbtq/): a scenario page covering anonymous social participation, which intersects with payment privacy
-- _Existing English coverage is sparse on payments. Several Mandarin anchor pages are linked above and will be ported to English on the roadmap._
+- [Why anonymous payments matter](docs:basics/payments-anonymity/): payment flows as an independent dimension of metadata
+- [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/): lawful anonymous giving for organizations and donors
+- [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/): the draft's structure, penalties and effect on organizations
+- [Anonymous Payments Track](/join/payments-research/): the community discussion, translation backlog and COSCUP sessions
+- [Networked freedom in the Asia-Pacific](/about/internet-freedom/): the broader internet freedom frame behind payment infrastructure
 
 [^1]: [Former EFF Activism Director's New Book, Transaction Denied, Explores What Happens When Financial Companies Act like Censors](https://www.eff.org/deeplinks/2026/04/former-eff-activism-directors-new-book-transaction-denied-explores-what-happens) - EFF Deeplinks
 [^2]: [Transaction Denied book page](https://www.beacon.org/Transaction-Denied-P2455.aspx) - Beacon Press
@@ -85,13 +87,13 @@ For English-language readers who want the underlying material, EFF's [Financial 
 [^5]: [PayPal Shuts Down Long-Time Tor Supporter with No Recourse](https://www.eff.org/deeplinks/2021/06/paypal-shuts-down-long-time-tor-supporter-no-recourse) - EFF Deeplinks
 [^6]: [Why Is PayPal Denying Service to Palestinians?](https://www.eff.org/deeplinks/2021/10/why-paypal-denying-service-palestinians) - EFF Deeplinks
 [^7]: [Financial Censorship issue page](https://www.eff.org/issues/financial-censorship) - EFF
-[^8]: [PayPal withdraws, Taiwan local payment platforms rise](https://technews.tw/2017/05/11/paypal-drop-out-taiwan/) - TechNews (in Mandarin)
-[^9]: [Streamer donations affected? PayPal announces end to Taiwan domestic transactions](https://gnn.gamer.com.tw/detail.php?sn=146778) - Bahamut GNN (in Mandarin)
-[^10]: [Essential guide for Taiwan creators: platform fees and remittance back to Taiwan](https://most.tw/posts/blog/creatorsplatform202409/) - most.tw (in Mandarin)
+[^8]: [PayPal withdraws, Taiwan local payment platforms rise](https://technews.tw/2017/05/11/paypal-drop-out-taiwan/) - TechNews (in Chinese)
+[^9]: [Streamer donations affected? PayPal announces end to Taiwan domestic transactions](https://gnn.gamer.com.tw/detail.php?sn=146778) - Bahamut GNN (in Chinese)
+[^10]: [Essential guide for Taiwan creators: platform fees and remittance back to Taiwan](https://most.tw/posts/blog/creatorsplatform202409/) - most.tw (in Chinese)
 [^11]: [Rainey Reitman](https://www.eff.org/about/staff/rainey-reitman-0) - EFF Staff (11 years at EFF, co-founder and current board chair of the Freedom of the Press Foundation)
 [^12]: [Adds support for remote sellers in Taiwan to Stripe Tax](https://docs.stripe.com/changelog/clover/2025-10-29/stripe-tax-taiwan-remote-support) - Stripe Changelog (2025-10-29)
-[^13]: [Mastercard and VISA's Offensive Against Japanese Cultural Industries](https://blog.gslin.org/archives/2025/02/24/12271/mastercard-%e8%88%87-visa-%e5%b0%8d%e6%97%a5%e6%9c%ac%e6%96%87%e5%8c%96%e7%94%a2%e6%a5%ad%e7%9a%84%e6%94%bb%e5%8b%a2/) - Gea-Suan Lin's BLOG (in Mandarin)
-[^14]: [Steam (Valve) confirms adult games removed under payment processor pressure](https://blog.gslin.org/archives/2025/07/21/12523/) - Gea-Suan Lin's BLOG (in Mandarin)
+[^13]: [Mastercard and VISA's Offensive Against Japanese Cultural Industries](https://blog.gslin.org/archives/2025/02/24/12271/mastercard-%e8%88%87-visa-%e5%b0%8d%e6%97%a5%e6%9c%ac%e6%96%87%e5%8c%96%e7%94%a2%e6%a5%ad%e7%9a%84%e6%94%bb%e5%8b%a2/) - Gea-Suan Lin's BLOG (in Chinese)
+[^14]: [Steam (Valve) confirms adult games removed under payment processor pressure](https://blog.gslin.org/archives/2025/07/21/12523/) - Gea-Suan Lin's BLOG (in Chinese)
 [^15]: [FTC Chairman Andrew N. Ferguson Issues Warning Letters to CEOs of PayPal, Stripe, Visa and Mastercard About Debanking American Consumers](https://www.ftc.gov/news-events/news/press-releases/2026/03/ftc-chairman-andrew-n-ferguson-issues-warning-letters-ceos-paypal-stripe-visa-mastercard-about-debanking-american-consumers) - U.S. Federal Trade Commission
 [^16]: [Kickstarter Is The Latest Platform Seemingly Forced To Ban Adult Content By Payment Processors](https://kotaku.com/kickstarter-is-the-latest-platform-seemingly-forced-to-ban-adult-content-by-payment-processors-2000695648) - Kotaku
 [^17]: [European Payments Initiative](https://en.wikipedia.org/wiki/European_Payments_Initiative) - Wikipedia

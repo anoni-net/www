@@ -18,7 +18,7 @@ This is not legal advice. Charitable-solicitation, political-donation, anti-mone
 - **Cross-border support for a persecuted group abroad**: Giving to a Hong Kong journalists' fund, or to groups supporting people in Myanmar or Xinjiang, can put a donor's money trail in reach of a foreign jurisdiction's investigators. Hong Kong readers should also see the warning box below.
 - **Internal supporters who cannot be seen**: Civil servants, teachers, and senior corporate staff may be unable to back a cause publicly but want to express support with money.
 - **The reverse risk of a data breach**: Even if an organization protects its donor roster perfectly, one security incident can expose every supporter at once.
-- **Payment processors can cut a channel off unilaterally**: PayPal, Stripe, and Patreon have repeatedly closed advocacy and creator accounts under vague rules, and some markets carry structural exclusion on top of that. Beyond anonymity, plan a fallback in case your main rail gets cut off: see [when financial companies act as censors](docs:blog/2026/05/2026-financial-companies-as-censors/).
+- **Payment processors can cut a channel off unilaterally**: PayPal, Stripe, and Patreon have repeatedly closed advocacy and creator accounts under vague rules, and some markets carry structural exclusion on top of that. Beyond anonymity, plan a fallback in case your main rail gets cut off: see [when financial companies act as censors](/articles/financial-censorship/).
 
 Put differently, a donor's identifying information is tied to their politics, sexuality, family structure, and community relationships, which makes it far more sensitive than an ordinary purchase record. Offering an optional anonymous channel is a basic form of respect for the people who support you. Everything below serves three requirements that have to hold at the same time — lawful, auditable, and protective of the vulnerable — which we return to at the end.
 
@@ -226,7 +226,7 @@ The universal principle underneath all of them: check your own jurisdiction's ch
 - [How to build a threat model](docs:basics/threat-model/): start by naming your adversary and the money-trail clues they can see.
 - [The cryptocurrency privacy spectrum](docs:tools/crypto-privacy-spectrum/): how BTC, ETH, Monero, Zcash, and stablecoins differ on privacy.
 - [Secure messaging compared](docs:tools/messaging-comparison/): for the encrypted channel you use to send a prepaid serial or coordinate quietly.
-- [When financial companies act as censors](docs:blog/2026/05/2026-financial-companies-as-censors/): why a payment rail can be severed, and why a fallback matters.
+- [When financial companies act as censors](/articles/financial-censorship/): why a payment rail can be severed, and why a fallback matters.
 - [The anonymous payments track](/join/payments-research/): the community entry point, resources awaiting translation, and conference collaboration.
 - [Emergency help](docs:help/): if a receiving channel has already been frozen or an organizer is under pressure.
 
