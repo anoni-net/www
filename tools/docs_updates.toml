@@ -44,6 +44,9 @@ moved = [
     "games-globe-open-data.md",
     "report-madlink.md",
     "report-the-internet-coup.md",
+    # 2026-12 文件站部落格下架（toomore/anoni-net-ws#544），文件站自己的更新回顧
+    "docs-corrections-202608.md",
+    "site-updates-202609.md",
 ]
 
 # 活動公告與回顧，標籤「活動」
@@ -86,6 +89,8 @@ update = [
     "updates-202505.md",
     "updates-202504.md",
     "updates-202503.md",
+    "docs-corrections-202608.md",
+    "site-updates-202609.md",
 ]
 
 # 社群的觀點、立場與經驗，不加標籤

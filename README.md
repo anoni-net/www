@@ -74,7 +74,7 @@ clearnet 版本載入自架的 Umami 流量統計，設定在 `site.toml` 的 `[
 
 動態裡可以嵌入觀測季報的圖表，寫成 `<!-- rq-types@2026-q3 -->`，`@` 前面是季報的區塊名稱（`REPORT_BLOCKS`），後面是季度，圖表與那一期季報頁上的同一張一樣，從 `data/reports/<季度>.json` 畫出來。名稱或季度不存在時建置會停下來。
 
-寫給技術讀者的分析與翻譯導讀放在下方的「技術文章」。寫給一般讀者的翻譯、分析、在地觀察與文件站自己的更新回顧，照樣發在文件站的部落格。
+寫給技術讀者的分析與翻譯導讀放在下方的「技術文章」。文件站的部落格在 2026-12 下架（toomore/anoni-net-ws#544），剩下的翻譯與分析搬到技術文章，網路政變重譯的說明併進導讀頁，文件站自己的兩篇更新回顧搬到 `updates/`。
 
 ## 技術文章
 
@@ -363,7 +363,7 @@ Each entry can carry a tag: `New` (a project or service going live), `Event` (ev
 
 A post can embed a chart from a quarterly report by writing `<!-- rq-types@2026-q3 -->`: the report block name (`REPORT_BLOCKS`) before the `@` and the quarter after it. The chart is the same one shown on that quarter's report page, drawn from `data/reports/<quarter>.json`, and the build stops if the name or the quarter does not exist.
 
-Analyses and research guides written for technical readers go in "Articles" below. Translations, analysis and regional observations for a general audience, plus the docs site's own update reviews, are still published on the docs site's blog.
+Analyses and research guides written for technical readers go in "Articles" below. The docs site's blog was retired in 2026-12 (toomore/anoni-net-ws#544): its remaining translations and analyses moved to Articles, the note on the retranslation of The Internet Coup was folded into that report's overview page, and the docs site's two update reviews moved to `updates/`.
 
 ## Articles
 

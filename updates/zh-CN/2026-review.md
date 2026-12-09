@@ -233,7 +233,7 @@ Gears 能让文件不离开你的设备，但设备或浏览器本身如果已�
     <figcaption>端传媒 2026 年 9 月 17 日的报道，点击图片可以阅读全文。</figcaption>
 </figure>
 
-9 月，Anthropic 发布的 AI 滥用报告写到台湾，我们在文档站整理了[报告里与台湾有关的段落](docs:blog/2026/09/2026-anthropic-threat-report-taiwan/)。
+9 月，Anthropic 发布的 AI 滥用报告写到台湾，我们整理了[报告里与台湾有关的段落](/articles/anthropic-threat-report-taiwan/)。
 
 端传媒的记者也来采访我们，在〈[监控、杀猪盘、非法蒸馏：如何理解 Anthropic 的 AI 滥用报告？](https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/)〉里，我们谈到报告更像是案例分享，也谈到一个更根本的问题，谁来监督掌握大量用户数据的 AI 公司。
 
@@ -269,7 +269,7 @@ Gears 能让文件不离开你的设备，但设备或浏览器本身如果已�
 
 其中一处误译，就跟我们运营的 WebTunnel 有关，报告写的是与 Geedge 关系密切的实验室在研究如何封锁 WebTunnel，旧译文却写成研究证明 WebTunnel 有效。
 
-错是我们自己犯的，所以八章全部重新翻译，更正的地方也全部写了出来（见[网络政变报告的全文重译](docs:blog/2026/10/interseclab-coup-retranslation/)）。
+错是我们自己犯的，所以八章全部重新翻译，更正的地方也全部写了出来（见网络政变导读页的[译文的修订](/library/interseclab-network-coup/#译文的修订)）。
 
 <figure markdown="span">
     <a href="/library/interseclab-network-coup/" target="_blank">

@@ -648,3 +648,61 @@ docs = "scenarios/org-website-vulnerability.md"
 page = "join/org-website-vulnerability"
 langs = ["zh-TW", "zh-CN", "en"]
 import = true
+
+# 2026-12 文件站部落格下架（toomore/anoni-net-ws#544），剩下的文章搬過來。翻譯與分析搬到技術文章，
+# date 用文件站的原發表日。只有正簡兩語的文章，英文版在本站新寫，舊網址只轉有的語系。
+# 文件站兩篇更新回顧搬到 updates/（tools/docs_updates.toml 的 moved），Signal 自動金鑰驗證併進文件站的 signal-guide
+[[moved]]
+docs = "blog/posts/2025-what-is-differential-privacy.md"
+page = "articles/differential-privacy"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "blog/posts/2026-anthropic-threat-report-taiwan.md"
+page = "articles/anthropic-threat-report-taiwan"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "blog/posts/2026-defending-the-public-s-right-to-know.md"
+page = "articles/ooni-public-right-to-know"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "blog/posts/2026-financial-companies-as-censors.md"
+page = "articles/financial-censorship"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "blog/posts/2026-measuring-internet-censorship-challenges-trends-and-impact.md"
+page = "articles/measuring-internet-censorship"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "blog/posts/2026-victory-702-has-expired.md"
+page = "articles/fisa-702-expired"
+langs = ["zh-TW", "zh-CN", "en"]
+import = true
+
+[[moved]]
+docs = "blog/posts/tor-corruption-control.md"
+page = "articles/turkmenistan-censorship"
+langs = ["zh-TW", "zh-CN"]
+import = true
+
+[[moved]]
+docs = "blog/posts/tor-military-to-privacy.md"
+page = "articles/tor-history"
+langs = ["zh-TW", "zh-CN"]
+import = true
+
+# 網路政變重譯的說明濃縮成導讀頁的「譯文的修訂」一節，只轉址
+[[moved]]
+docs = "blog/posts/interseclab-coup-retranslation.md"
+page = "library/interseclab-network-coup"
+langs = ["zh-TW", "zh-CN", "en"]
+import = false

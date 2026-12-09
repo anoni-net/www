@@ -211,7 +211,7 @@ You are welcome to submit a column too. You do not need to be a technical expert
     <figcaption>Initium Media's article of 17 September 2026, in Mandarin. Click the image to read it.</figcaption>
 </figure>
 
-In September, Anthropic's AI misuse report included cases involving Taiwan, and on the docs site we gathered [the parts of the report that relate to Taiwan](docs:blog/2026/09/2026-anthropic-threat-report-taiwan/). A journalist from Initium Media, a Chinese-language outlet, also interviewed us.
+In September, Anthropic's AI misuse report included cases involving Taiwan, and we gathered [the parts of the report that relate to Taiwan](/articles/anthropic-threat-report-taiwan/). A journalist from Initium Media, a Chinese-language outlet, also interviewed us.
 
 In [Initium Media's article on the report](https://theinitium.com/20260917-international-anthropic-threat-intelligence-report/) (in Mandarin), we said the report reads more like a collection of case studies, and raised a more fundamental question: who oversees AI companies that hold large amounts of user data?
 
@@ -241,7 +241,7 @@ In July we held a sharing session with the Taiwan Association for Human Rights (
 
 In October we went back to our 2025 translation of [The Internet Coup](/library/interseclab-network-coup/), checked it against the original, and found several omissions and mistranslations that affect how readers judge the situation. Readers of the old version may have thought Tor had already been broken, and would not have learned that on unencrypted connections even passwords can be intercepted.
 
-One of the mistranslations concerned WebTunnel, which we run ourselves. In the original, a lab closely tied to Geedge was researching how to block WebTunnel, but our old translation said the research proved WebTunnel effective. The mistake was ours, so we retranslated all eight chapters and listed every correction (see [A Full Retranslation of The Internet Coup](docs:blog/2026/10/interseclab-coup-retranslation/)).
+One of the mistranslations concerned WebTunnel, which we run ourselves. In the original, a lab closely tied to Geedge was researching how to block WebTunnel, but our old translation said the research proved WebTunnel effective. The mistake was ours, so we retranslated all eight chapters and listed every correction (see [Revisions to the translation](/library/interseclab-network-coup/#Revisions-to-the-translation) on the report page).
 
 <figure markdown="span">
     <a href="/library/interseclab-network-coup/" target="_blank">

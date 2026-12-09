@@ -80,7 +80,7 @@ VASP 法把交易所、稳定币发行人、保管业者全部纳入金融专法
 - 长期使用 Tor 或自管钱包的个人账户，被归到「高风险」分类后申诉成本升高
 - 支持港媒、乌克兰基层、维吾尔人权专案的台湾捐款人，可能在台湾的收款管道被询问用途，或在境外收款管道被无预警关停
 
-EFF 前任主管所著的新书《Transaction Denied》整理了十多年的金融审查案例，机制相同，差别在台湾同时站在受影响的捐款人与合规负担加重的业者两端。完整案例见[金融公司也能当审查者](docs:blog/2026/05/2026-financial-companies-as-censors/)，对倡议组织的操作建议见[倡议组织的匿名捐款管道](/join/payments-research/nonprofit-donation/)。
+EFF 前任主管所著的新书《Transaction Denied》整理了十多年的金融审查案例，机制相同，差别在台湾同时站在受影响的捐款人与合规负担加重的业者两端。完整案例见[金融公司也能当审查者](/articles/financial-censorship/)，对倡议组织的操作建议见[倡议组织的匿名捐款管道](/join/payments-research/nonprofit-donation/)。
 
 ## 隐私币的处境与香港的对照
 

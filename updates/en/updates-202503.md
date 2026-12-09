@@ -52,4 +52,4 @@ Of course, we are also looking for partners familiar with processing large volum
 
 ## Lastly
 
-The above outlines the current progress of this project. We will continue to translate important articles, import observation data from Tor and OONI, and prepare for the workshop activities in August. We welcome you to keep following us or subscribe to updates from [this page](docs:blog/) via <i data-icon="rss-box"></i> RSS.
+The above outlines the current progress of this project. We will continue to translate important articles, import observation data from Tor and OONI, and prepare for the workshop activities in August. We welcome you to keep following us or subscribe to updates from [this page](/updates/) via <i data-icon="rss-box"></i> RSS.

@@ -100,7 +100,7 @@ Over-compliance is itself lawful. Facing ambiguous rules, a provider minimizing 
 - Individual accounts with a long history of Tor use or self-custody being classified as high-risk, raising the cost of appealing
 - Taiwanese donors supporting Hong Kong media, Ukrainian grassroots organizations, or Uyghur human rights projects being questioned about the purpose of a domestic transfer, or having an overseas channel closed without warning
 
-The mechanism matches the decade and more of financial censorship cases documented by a former EFF director in *Transaction Denied*. What is particular about Taiwan's position is that it holds both ends: affected donors, and providers carrying the added compliance load. The cases are in [When financial companies act as censors](docs:blog/2026/05/2026-financial-companies-as-censors/), and the operational guidance for advocacy organizations is in [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/).
+The mechanism matches the decade and more of financial censorship cases documented by a former EFF director in *Transaction Denied*. What is particular about Taiwan's position is that it holds both ends: affected donors, and providers carrying the added compliance load. The cases are in [When financial companies act as censors](/articles/financial-censorship/), and the operational guidance for advocacy organizations is in [Anonymous donation channels for advocacy organizations](/join/payments-research/nonprofit-donation/).
 
 ## Comparison with the US "Crypto Week" bills of 2025
 

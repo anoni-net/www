@@ -24,12 +24,12 @@ In August 2025, we are continuing to update information from the official websit
 
 - [Test 7.0~rc2](https://tails.net/news/test_7.0-rc2/)（[zh-TW](https://anoni.net/docs/changelog/tails/), [zh-CN](https://anoni.net/docs/zh-cn/changelog/tails/)） - 2025/08/29
 - [OMG! Summary of the 3rd Open Measurement Gathering (OMG) Ask Me Anything (AMA) event](https://ooni.org/post/2025-omg/)- 2025/08/29
-- [Corruption and Control: How Turkmenistan turned internet censorship into a business](https://blog.torproject.org/Corruption-Control-Turkmenistan-internet-censorship-business/)（[zh-TW](https://anoni.net/docs/blog/2025/08/tor-corruption-control/), [zh-CN](https://anoni.net/docs/zh-cn/blog/2025/08/tor-corruption-control/)） - 2025/08/30
+- [Corruption and Control: How Turkmenistan turned internet censorship into a business](https://blog.torproject.org/Corruption-Control-Turkmenistan-internet-censorship-business/)（[zh-TW](zh-tw:/articles/turkmenistan-censorship/), [zh-CN](https://anoni.net/zh-cn/articles/turkmenistan-censorship/)） - 2025/08/30
 - [New Release: Tails 6.18](https://blog.torproject.org/new-release-tails-6_18/)（[zh-TW](https://anoni.net/docs/changelog/tails/), [zh-CN](https://anoni.net/docs/zh-cn/changelog/tails/)） - 2025/07/31
 
 Additionally, we noticed that [The MIT Press Reader](https://thereader.mitpress.mit.edu/) published a pretty good article. After obtaining permission from The MIT Press, we translated it into Mandarin. In this translation, we not only focused on translating the content but also added annotations to supplement the historical context mentioned in the article.
 
-- [The Secret History of Tor: How a Military Project Became a Lifeline for Privacy](https://thereader.mitpress.mit.edu/the-secret-history-of-tor-how-a-military-project-became-a-lifeline-for-privacy/)（[zh-TW](https://anoni.net/docs/blog/2025/09/tor-military-to-privacy/), [zh-CN](https://anoni.net/docs/zh-cn/blog/2025/09/tor-military-to-privacy/)） - 2025/09/07
+- [The Secret History of Tor: How a Military Project Became a Lifeline for Privacy](https://thereader.mitpress.mit.edu/the-secret-history-of-tor-how-a-military-project-became-a-lifeline-for-privacy/)（[zh-TW](zh-tw:/articles/tor-history/), [zh-CN](https://anoni.net/zh-cn/articles/tor-history/)） - 2025/09/07
 
 ## SearXNG
 

@@ -28,12 +28,12 @@ kind: update
 
 - [Tails 7.0 发布第二个最终测试版本（7.0~rc2）](docs:changelog/tails/) - 2025/08/29
 - [OMG！第三届 Open Measurement Gathering（OMG）的有问必答（AMA）活动总结](https://ooni.org/post/2025-omg/) - 2025/08/29
-- [贪腐与管控：土库曼如何将网络审查变成一门生意](docs:blog/2025/08/tor-corruption-control/) - 2025/08/30
+- [土库曼斯坦的网络审查生意](/articles/turkmenistan-censorship/) - 2025/08/30
 - [Tails 6.18 支持 WebTunnel 网桥协议](docs:changelog/tails/) - 2025/07/31
 
 此外，我们还看到 [The MIT Press Reader](https://thereader.mitpress.mit.edu/) 发布了一篇不错的文章，并在获得 The MIT Press 的同意后翻译成中文内容。这篇文章我们不仅仅翻译了内容，还通过注释的方式补充提及到的一些历史事件的背景。
 
-- [Tor 的秘密历史：如何从军事项目到维系隐私的生命线](docs:blog/2025/09/tor-military-to-privacy/) - 2025/09/07
+- [Tor 的秘密历史，从美国海军的研究到隐私的救命绳索](/articles/tor-history/) - 2025/09/07
 
 ## 匿名搜索 SearXNG
 
