@@ -8,6 +8,7 @@ description: 匿名網路社群 anoni.net 舉辦與參與過的活動，包括 2
 ## 2026
 
 <ul class="rows">
+  <li><a class="row" href="/events/meetup-2026-12/"><span class="b"><span class="meta">2026/12/16 20:00 – 21:30 · 線上</span><span class="t">觀測小聚 2026/12</span><span class="d">兩段線上分享，談年齡驗證與數位身分的常見誤解，以及隱私推理遊戲的製作，最後帶大家安裝 OONI Probe，並介紹觀測季報。用瀏覽器加入社群自架的 Jitsi，不需要報名，不錄影。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/events/gg2026/"><span class="b"><span class="meta">2026/09/04 – 09/06 · 葡萄牙 Estoril</span><span class="t">Global Gathering 2026</span><span class="d">社群在會場的攤位紀錄，主要話題是匿名支付，包括 9 月 6 日的攤位時段、桌上十二個離線也可使用的瀏覽器小工具、三件 Tor 的 3D 互動作品，以及用 passkey 把加密資料留在自己裝置上的研究。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/events/coscup-2026/"><span class="b"><span class="meta">2026/08/08 – 08/09 · 國立臺灣科技大學</span><span class="t">COSCUP 2026 匿名網路社群議程軌</span><span class="d">兩天的社群議程與工作坊，主題有網路審查、瀏覽器追蹤、校園 Tor 節點、個資權利、隱私指南與匿名支付，其中匿名支付場與 ETHTaipei 合辦。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/events/coscup-2026-cfp/"><span class="b"><span class="meta">徵稿截止 2026/05/23</span><span class="t">COSCUP 2026 公開徵稿</span><span class="d">社群議程軌的徵稿說明，徵求匿名、隱私與數位安全的議題，徵稿已經結束。</span></span><span class="go">ICON:arrow-right</span></a></li>
