@@ -35,6 +35,7 @@ The data comes from [Pulse](https://github.com/anoni-net/pulse), which the commu
 - User estimates come from [Tor Metrics](https://metrics.torproject.org/userstats-relay-country.html), updated daily with a lag of two to three days; [Tor Users in Taiwan](/projects/pulse/tor-users/) explains the method and its limits
 - Relay roles follow Onionoo's probabilities: a relay counts as a guard, middle or exit when that probability is above zero
 - Days when collection was interrupted show as gaps in the charts, with nothing filled in
+- On some days in 2025, a bug in Pulse's collector left out some relays (Taiwan 2025-06-27 and 2025-10-29 to 2026-01-13, Hong Kong 2025-10-24 to 12-21, Japan 2025-06-16 to 08-16 and 12-11 to 12-13). In December 2026 the running relays missing from the last snapshot of those days were added back from the Tor network consensus; the cause and what remains inaccurate are in Pulse's [data corrections](https://github.com/anoni-net/pulse#-data-corrections)
 - The raw data is available from the [Pulse API](https://anoni.net/api/readme); this page uses `/api/summary`
 
 ## The user side
