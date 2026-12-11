@@ -35,7 +35,7 @@ Tor 中繼節點是志工架設、替全球 Tor 使用者轉送加密流量的�
 - 使用者估計來自 [Tor Metrics](https://metrics.torproject.org/userstats-relay-country.html)，每天更新、晚兩三天，推算方法與限制見[台灣的 Tor 使用者數](/projects/pulse/tor-users/)
 - 中繼的角色依 Onionoo 給的機率判斷，guard、middle、exit 的機率大於 0 就算在該角色
 - 收集中斷的日子在圖上留下缺口，不補值
-- 2025 年有三段期間，Pulse 的收集程式出錯，漏記了部分中繼（臺灣 2025-10-30 到 2026-01-13、香港 2025-10-24 到 12-21、日本 2025-06-17 到 08-09）。2026 年 12 月用 Tor 網路共識補回每天最後一次快照裡運作中的中繼，原因與仍然不準的地方見 Pulse 的[資料更正紀錄](https://github.com/anoni-net/pulse#-資料更正紀錄)
+- 2025 年有幾段期間，Pulse 的收集程式出錯，漏記了部分中繼（臺灣 2025-06-27 與 2025-10-29 到 2026-01-13、香港 2025-10-24 到 12-21、日本 2025-06-16 到 08-16 與 12-11 到 12-13）。2026 年 12 月用 Tor 網路共識補回這些日子最後一次快照裡運作中的中繼，原因與仍然不準的地方見 Pulse 的[資料更正紀錄](https://github.com/anoni-net/pulse#-資料更正紀錄)
 - 原始資料可以從 [Pulse 的 API](https://anoni.net/api/readme) 讀取，這一頁用的是 `/api/summary`
 
 ## 使用者端的觀測
