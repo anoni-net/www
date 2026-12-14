@@ -83,12 +83,13 @@
 <p class="pulse-note">{{ L.diversity_note }}</p>
 <figure class="pulse-chart">
   <figcaption>{{ L.asn_share }}</figcaption>
-  <div class="pulse-share" role="img" aria-label="{{ L.asn_share }}">
+  <div class="pulse-share" aria-hidden="true">
   {% for a in v.asn_share %}
     <span class="{{ a.shade }}" style="width:{{ '%.2f' | format(a.pct) }}%" title="{{ a.asn }} {{ a.name }} {{ a.count }}（{{ '%.0f' | format(a.pct) }}%）"></span>
   {% endfor %}
   </div>
   <table class="pulse-asn">
+    <caption class="sr-only">{{ L.asn_share }}</caption>
     <thead><tr><th>{{ L.asn_col }}</th><th>{{ L.asn_name }}</th><th class="n">{{ L.asn_relays }}</th></tr></thead>
     <tbody>
     {% for a in v.asn_top %}
@@ -157,6 +158,7 @@
 <h3 id="use-compare">{{ L.cmp }}</h3>
 <p class="pulse-note">{{ L.cmp_note }}</p>
 <table class="pulse-asn pulse-cmp">
+  <caption class="sr-only">{{ L.cmp }}</caption>
   <thead><tr><th>{{ L.col_region }}</th><th class="n">{{ L.col_weight }}</th><th class="n">{{ L.col_users }}</th><th class="n">{{ L.col_bridge }}</th></tr></thead>
   <tbody>
   {% for c in countries %}

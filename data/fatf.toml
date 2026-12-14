@@ -26,6 +26,14 @@ count = { zh-TW = "{n} 國", zh-CN = "{n} 国", en = "{n}" }
 total = { zh-TW = "共 {n} 國", zh-CN = "共 {n} 国", en = "{n} in total" }
 pause = { zh-TW = "疫情暫停審查，名單沿用 2020/02", zh-CN = "疫情暂停审查，名单沿用 2020/02", en = "Review paused for COVID-19; the February 2020 list stayed in force" }
 plenary = { zh-TW = "大會", zh-CN = "大会", en = "Plenary" }
+# 圖的替代文字，數字由 fatf.py 從資料算出來
+grey_alt = { zh-TW = "堆疊長條圖，每次大會一條。{first_m} 有 {first} 國，{peak_m} 最多，有 {peak} 國，{last_m} 有 {last} 國，其中{groups}。每次大會的數字列在圖下方的數據表。", zh-CN = "堆叠柱状图，每次大会一条。{first_m} 有 {first} 国，{peak_m} 最多，有 {peak} 国，{last_m} 有 {last} 国，其中{groups}。每次大会的数字列在图下方的数据表。", en = "Stacked bar chart, one bar per plenary. The list had {first} jurisdictions in {first_m}, peaked at {peak} in {peak_m}, and stood at {last} in {last_m}: {groups}. The data table below the chart gives the figures for every plenary." }
+share_alt = { zh-TW = "折線圖，{first_m} 到 {last_m}。灰名單的比例在 {lo} 到 {hi} 之間，最近一次是 {last}。全世界的比例在 {wlo} 到 {whi} 之間，最近一次是 {wlast}。", zh-CN = "折线图，{first_m} 到 {last_m}。灰名单的比例在 {lo} 到 {hi} 之间，最近一次是 {last}。全世界的比例在 {wlo} 到 {whi} 之间，最近一次是 {wlast}。", en = "Line chart, {first_m} to {last_m}. The grey list share ranges from {lo} to {hi} and is {last} at the latest plenary. The world share ranges from {wlo} to {whi} and is {wlast} at the latest." }
+ratings_alt = { zh-TW = "長條圖。{bins}。台灣在 {k} 項那一格。", zh-CN = "柱状图。{bins}。台湾在 {k} 项那一格。", en = "Bar chart. {bins}. Taiwan is in the group with {k} outcomes." }
+imf_alt = { zh-TW = "長條圖，四個項目都是減少。{items}。", zh-CN = "柱状图，四个项目都是减少。{items}。", en = "Bar chart, all four items decline. {items}." }
+bars_alt = { zh-TW = "長條圖。{items}。", zh-CN = "柱状图。{items}。", en = "Bar chart. {items}." }
+bar_note = { zh-TW = "{text}（{note}）", zh-CN = "{text}（{note}）", en = "{text} ({note})" }
+sep = { zh-TW = "，", zh-CN = "，", en = ", " }
 table = { zh-TW = "數據表", zh-CN = "数据表", en = "Data table" }
 
 share = { zh-TW = "非高所得國家占灰名單的比例，對照全世界", zh-CN = "非高收入国家占灰名单的比例，对照全世界", en = "Share of non-high-income jurisdictions on the grey list, against the world" }

@@ -74,8 +74,7 @@ def view(root: Path, data: dict, labels: dict, pick, names: dict) -> dict:
         return {d: f(by_day[d][key]) for d in days if d in by_day}
 
     relays_chart = stacked_bars(days, [(pick(labels["running"]), col("running"), "pc-s1"),
-                                       (pick(labels["stopped"]), col("stopped"), "pc-s4")],
-                                pick(labels["chart_relays"]))
+                                       (pick(labels["stopped"]), col("stopped"), "pc-s4")], pick)
 
     # 升級：季末跑這一季新版本的比例，以及新版本在各地區第一次出現的日期
     new_versions = [r["version"] for r in p["releases"]]
@@ -181,8 +180,8 @@ def view(root: Path, data: dict, labels: dict, pick, names: dict) -> dict:
         (pick(labels["anomaly"]), ocol("anomaly"), "oc-anomaly"),
         (pick(labels["confirmed"]), ocol("confirmed"), "oc-confirmed"),
         (pick(labels["failure"]), ocol("failure"), "oc-failure"),
-    ], pick(labels["chart_measurements"]))
-    asns_chart = lines(od, [(pick(labels["chart_asns"]), ocol("asns"), "pc-s1")], pick(labels["chart_asns"]))
+    ], pick)
+    asns_chart = lines(od, [(pick(labels["chart_asns"]), ocol("asns"), "pc-s1")], pick)
 
     run = {int(k): v for k, v in o["run_per_asn"].items()}
     run_total = sum(run.values())

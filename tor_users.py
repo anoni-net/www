@@ -134,9 +134,8 @@ def view(raw: dict, world: dict | None, labels: dict, pick, recent_days: int = 3
                                   for d in days]),
         "spark_bridge": sparkline([bridge_pct.get(d) for d in days]),
         # 透過橋接的人數多半只有直接連線的幾十分之一，畫在同一張圖會貼在底線上，改畫比例
-        "chart": lines(days, [(pick(labels["users_direct"]), col("relay"), "pc-s1")], pick(labels["chart_users"])),
-        "chart_bridge": lines(days, [(pick(labels["bridge_share"]), bridge_pct, "pc-s2")],
-                              pick(labels["chart_bridge"])),
+        "chart": lines(days, [(pick(labels["users_direct"]), col("relay"), "pc-s1")], pick),
+        "chart_bridge": lines(days, [(pick(labels["bridge_share"]), bridge_pct, "pc-s2")], pick, "%"),
     }
 
 

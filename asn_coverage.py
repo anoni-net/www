@@ -240,10 +240,9 @@ def view(code: str, raw: dict, names: dict[int, str], labels: dict, pick, recent
             (pick(labels["anomaly"]), col("anomaly_count"), "oc-anomaly"),
             (pick(labels["confirmed"]), col("confirmed_count"), "oc-confirmed"),
             (pick(labels["failure"]), col("failure_count"), "oc-failure"),
-        ], pick(labels["chart_measurements"])),
-        "asns": lines(days, [(pick(labels["stat_asns"]), col("asns"), "pc-s1")], pick(labels["chart_asns"])),
-        "coverage": area(days, col("coverage"), pick(labels["chart_coverage"]),
-                         pick(labels["stat_coverage"]), f"g-cov-{code}"),
+        ], pick),
+        "asns": lines(days, [(pick(labels["stat_asns"]), col("asns"), "pc-s1")], pick),
+        "coverage": area(days, col("coverage"), pick, pick(labels["stat_coverage"]), f"g-cov-{code}", "%"),
     }
 
     total = now["total"] or 1

@@ -36,6 +36,7 @@
 <figure class="pulse-chart">
   <figcaption>{{ L.networks }}<span class="lg"><i class="sw pc-s3"></i>{{ L.col_users }}<i class="sw pc-s1"></i>{{ L.col_measured }}</span></figcaption>
   <table class="pulse-asn asncov-net">
+    <caption class="sr-only">{{ L.networks }}</caption>
     <thead><tr><th>{{ L.col_asn }}</th><th>{{ L.col_name }}</th><th class="n">{{ L.col_users }}</th><th class="n">{{ L.col_measured }}</th><th class="n">{{ L.col_days }}</th></tr></thead>
     <tbody>
     {% for n in v.networks %}
@@ -59,6 +60,7 @@
 <p class="pulse-note">{{ L.gaps_note | replace('{n}', v.gaps_count | string) | replace('{pct}', '%.1f' | format(v.gaps_users)) }}</p>
 <figure class="pulse-chart">
   <table class="pulse-asn m-asn">
+    <caption class="sr-only">{{ L.gaps }}</caption>
     <thead><tr><th>{{ L.col_asn }}</th><th>{{ L.col_name }}</th><th class="n">{{ L.col_users }}</th></tr></thead>
     <tbody>
     {% for g in v.gaps %}
@@ -79,7 +81,7 @@
 <p class="pulse-note">{{ L.concentration_note }}</p>
 <figure class="pulse-chart">
   <figcaption>{{ L.asn_share }}<span class="lg">{% for a in v.asn_share %}<i class="sw {{ a.shade }}"></i>{{ a.asn or a.name }}{% endfor %}</span></figcaption>
-  <div class="pulse-share" role="img" aria-label="{{ L.asn_share }}">
+  <div class="pulse-share" aria-hidden="true">
   {% for a in v.asn_share %}
     <span class="{{ a.shade }}" style="width:{{ '%.2f' | format(a.pct) }}%" title="{{ a.asn }} {{ a.name }}（{{ '%.1f' | format(a.pct) }}%）"></span>
   {% endfor %}
@@ -152,6 +154,7 @@
 <p class="pulse-more">{{ multi_scale }}</p>
 
 <table class="pulse-asn pulse-cmp">
+  <caption class="sr-only">{{ L.compare }}</caption>
   <thead><tr><th>{{ L.col_region }}</th><th class="n">{{ L.col_coverage }}</th><th class="n">{{ L.col_stable }}</th></tr></thead>
   <tbody>
   {% for c in countries %}
@@ -168,6 +171,7 @@
 <p class="pulse-note">{{ L.apps_cmp_note }}</p>
 <div class="pulse-scroll">
 <table class="pulse-asn pulse-cmp asncov-appcmp">
+  <caption class="sr-only">{{ L.apps_cmp }}</caption>
   <thead><tr><th>{{ L.col_region }}</th>{% for t in tests %}<th class="n">{{ t.name }}</th>{% endfor %}</tr></thead>
   <tbody>
   {% for c in countries %}

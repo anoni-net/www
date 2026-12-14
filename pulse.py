@@ -116,12 +116,12 @@ def view(summary: dict, labels: dict, pick, days_back: int = 30) -> dict:
     running_name, stopped_name = pick(labels["running"]), pick(labels["stopped"])
     charts = {
         "relays": stacked_bars(days, [(running_name, col("running"), "pc-s1"),
-                                      (stopped_name, col("stopped"), "pc-s4")], pick(labels["chart_relays"])),
-        "bandwidth": area(days, col("bandwidth", mbps), pick(labels["chart_bandwidth"]),
-                          pick(labels["bandwidth"]), f"g-bw-{summary['country']}"),
-        "asns": lines(days, [(pick(labels["asn_trend"]), col("asns"), "pc-s1")], pick(labels["asn_trend"])),
+                                      (stopped_name, col("stopped"), "pc-s4")], pick),
+        "bandwidth": area(days, col("bandwidth", mbps), pick, pick(labels["bandwidth"]),
+                          f"g-bw-{summary['country']}", " MB/s"),
+        "asns": lines(days, [(pick(labels["asn_trend"]), col("asns"), "pc-s1")], pick),
         "roles": lines(days, [("Guard", col("guard"), "pc-s1"), ("Middle", col("middle"), "pc-s3"),
-                              ("Exit", col("exit"), "pc-s2 pc-dash")], pick(labels["roles"])),
+                              ("Exit", col("exit"), "pc-s2 pc-dash")], pick),
     }
 
     # Tor 版本：最近一天最多的四個，其他的合併。舊的快取沒有 versions，退回按系列分
@@ -140,7 +140,7 @@ def view(summary: dict, labels: dict, pick, days_back: int = 30) -> dict:
     version_series = [(k, series_by[k], SHADES[i]) for i, k in enumerate(keep)]
     if other:
         version_series.append((pick(labels["other"]), other, "pc-s5"))
-    charts["versions"] = share_bars(days, version_series, pick(labels["versions"]))
+    charts["versions"] = share_bars(days, version_series, pick)
 
     asns = summary["latest"]["asns"]
     total_relays = sum(a["count"] for a in asns) or 1

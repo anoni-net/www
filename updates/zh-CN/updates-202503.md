@@ -10,7 +10,7 @@ kind: update
 
 ## 工作坊活动
 
-![](https://assets.anoni.net/updates/tor-tails-workshop-slide-045752ea.webp){ .shot }
+![工作坊幻灯片的封面，写着 Tails & Tor Workshop、2025 年 2 月 23 日、台北，插图是一台屏幕上有洋葱的老式电脑](https://assets.anoni.net/updates/tor-tails-workshop-slide-045752ea.webp){ .shot }
 
 RightsCon 2025 顺利在二月最后一周举办完毕，我们在活动前一天与 Tor/Tails、OONI 团队[一同举办](/updates/2025/02/rightscon25-tor-tails-ooni/)了工作坊，总参加人次达三百多人，是一个报名人数意料之外踊跃的活动，也感谢 Tor/Tails、OONI 团队的支持。这次活动也感谢志愿者伙伴在人手不够的状态下给予了我们有力的帮助！
 

@@ -26,6 +26,6 @@ Therefore, if you happen to be available on August 9th and 10th, we invite you t
 Feel free to share our [event information](/events/workshop-2025/) with friends who might be interested in "anonymous networks."
 
 <figure markdown="span">
-  ![Event Schedule](https://assets.anoni.net/updates/event_workshop_2025_schedule-ce5e57e2.svg)
+  ![Timetable. 9 August: lecture 10:30 to 11:30, round table 1-1 until 12:30, OONI network interference observation until 13:30, Tor/Tails anonymous network until 15:30, round table 1-2 until 16:30. 10 August: round tables 2-1 at 11:00, 2-2 at 13:00 and 2-3 at 14:00, one hour each](https://assets.anoni.net/updates/event_workshop_2025_schedule-ce5e57e2.svg)
   <figcaption>Two-Day Event Schedule</figcaption>
 </figure>

@@ -175,6 +175,8 @@ WWW_OG_RSYNC=<主機>:<目錄> uv run --with playwright tools/make_og_cards.py
 
 共用的圖表函式在 [`charts.py`](./charts.py)，下一節的 OONI 觀測涵蓋率頁也用同一套。
 
+圖表的名稱寫在圖說（`figcaption`），替代文字（`aria-label`）由 `charts.py` 的 `describe()` 從資料算出起訖日期與每個系列的起點、最新值、最低與最高，文字在 `data/charts.toml`。`figure` 裡的表格各有一個只給螢幕閱讀器讀的 `<caption>`。`build.py --check` 會擋下沒有替代文字的圖片、跟圖說相同或只有圖號的替代文字，以及 `figure` 裡沒有 `<caption>` 的表格。
+
 子頁「台灣的 Tor 使用者數」（`/projects/pulse/tor-users/`）是寫給記者與研究者引用的分析，正文的數字都標了查核日期。頁上的三張圖跟觀測頁不同，不在建置時重抓，長期曲線讀 `data/tor-users/tw-relay.csv` 的快照，兩張地區比較讀 `data/tor-users.toml`，Markdown 裡寫 `<!-- tu-trend -->`、`<!-- tu-growth -->`、`<!-- tu-density -->`。改寫正文的數字時，快照與設定檔一起更新。
 
 兩個觀測頁的頁首與社群動態文章裡的 `<!-- region-map -->` 放一張觀測地區地圖（[`region_map.py`](./region_map.py)），觀測地區用主色、參照地區用淺色，點下去開那個地區的頁面。國界資料在 `data/region-map.json`，由 `tools/make_region_map.py` 從 [Natural Earth](https://www.naturalearthdata.com/) 的 1:50m 國界（公有領域）產生，只留亞洲那一塊、簡化到一個像素，約 25 KB。國界很少變動，資料改了才需要重新執行，產出的 JSON 進版控，建置時不連網路。香港、澳門、新加坡小到看不見，畫成圓點。
@@ -463,6 +465,8 @@ The "Use and contribution" section also reads the user estimates from [Tor Metri
 The country list must match Pulse's `backend/countries.py`. To add a country, deploy Pulse first and then edit `data/pulse.toml`. In the other order `/api/summary` returns 422 for the new country, and those pages say the data is temporarily unavailable.
 
 The shared chart functions are in [`charts.py`](./charts.py), which the OONI Coverage pages in the next section use as well.
+
+A chart's name goes in its `figcaption`. Its text alternative (`aria-label`) is computed from the data by `describe()` in `charts.py`: the date range, and each series' first, latest, lowest and highest value, with the wording in `data/charts.toml`. Each table inside a `figure` has its own `<caption>`, visible only to screen readers. `build.py --check` rejects images without alt text, alt text that repeats the caption or is only a figure number, and tables inside a `figure` without a `<caption>`.
 
 The "Tor Users in Taiwan" subpage (`/projects/pulse/tor-users/`) is an analysis written for journalists and researchers to cite, and every figure in its text carries a check date. Unlike the observation pages, its three charts are not refetched at build time: the long-term curve reads the snapshot in `data/tor-users/tw-relay.csv`, the two regional comparisons read `data/tor-users.toml`, and the Markdown places them with `<!-- tu-trend -->`, `<!-- tu-growth -->` and `<!-- tu-density -->`. When the figures in the text are revised, update the snapshot and the data file with them.
 

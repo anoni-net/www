@@ -3,17 +3,24 @@
 /projects/pulse/ 與 /projects/asn-coverage/ 都用這裡的函式，頁面不需要 JavaScript，
 onion 版也不會連到 clearnet。顏色一律用 CSS class（`.pc-s1` 到 `.pc-s5`），深色模式跟著
 網站的樣式走。每個長條與資料點都有 <title>，滑鼠停在上面會顯示數值。
+
+整張圖是 role="img"，螢幕閱讀器讀不到裡面的 <title>，只會讀 aria-label。圖的名稱寫在圖說，
+aria-label 由 describe() 從資料算出起訖、最新值與範圍，兩邊不重複。文字在 data/charts.toml。
 """
 
 import math
+import tomllib
 from datetime import date, timedelta
 from html import escape
+from pathlib import Path
 
 from markupsafe import Markup
 
 # 圖表的畫布，SVG 用 viewBox 縮放，寬度跟著外框走
 W, H = 640, 220
 LEFT, RIGHT, TOP, BOTTOM = 54, 10, 14, 30
+
+TEXT = tomllib.loads((Path(__file__).parent / "data" / "charts.toml").read_text(encoding="utf-8"))
 
 
 # 日期
@@ -62,6 +69,26 @@ def tick(value: float) -> str:
     return f"{value:g}"
 
 
+# 替代文字
+
+def describe(kind: str, days: list[date], series: list[tuple[str, dict, str]], pick, unit: str = "") -> str:
+    """圖表的替代文字：類型、起訖日期，每個系列的起點、最新值、最低與最高。
+
+    kind 是 data/charts.toml 裡的圖表類型，pick 取出該語系的文字，unit 接在每個數值後面。
+    沒有資料的日子略過，起點與最新值是有資料的第一天與最後一天。"""
+    name = pick(TEXT[kind])
+    rows = [(label, [values[d] for d in days if values.get(d) is not None]) for label, values, _ in series]
+    rows = [(label, vals) for label, vals in rows if vals]
+    if not rows:
+        return pick(TEXT["empty"]).format(kind=name)
+    out = pick(TEXT["span"]).format(kind=name, first=f"{days[0]:%Y/%m/%d}", last=f"{days[-1]:%Y/%m/%d}")
+    for label, vals in rows:
+        start, end, lo, hi = (f"{num(v)}{unit}" for v in (vals[0], vals[-1], min(vals), max(vals)))
+        shape = "flat" if lo == hi else "same" if start == end else "series"
+        out += pick(TEXT[shape]).format(name=label, start=start, end=end, lo=lo, hi=hi)
+    return out.strip()
+
+
 # SVG 的共用部分
 
 def _frame(days: list[date], top: float, label: str, height: int = H) -> tuple[list[str], callable, callable]:
@@ -91,11 +118,11 @@ def _step(days: list[date]) -> float:
     return (W - LEFT - RIGHT) / max(len(days), 1)
 
 
-def stacked_bars(days: list[date], series: list[tuple[str, dict, str]], label: str) -> Markup:
+def stacked_bars(days: list[date], series: list[tuple[str, dict, str]], pick) -> Markup:
     """series 是 (名稱, {日期: 數值}, CSS class)，由下往上疊。"""
     totals = [sum(s[1].get(d, 0) or 0 for s in series) for d in days]
     top = nice_max(max(totals, default=0))
-    parts, x, y = _frame(days, top, label)
+    parts, x, y = _frame(days, top, describe("bars", days, series, pick))
     bar = _step(days) * 0.72
     parts.append('<g class="pc-marks pc-bars">')
     for i, d in enumerate(days):
@@ -112,9 +139,9 @@ def stacked_bars(days: list[date], series: list[tuple[str, dict, str]], label: s
     return Markup("".join(parts))
 
 
-def area(days: list[date], values: dict, label: str, name: str, gid: str) -> Markup:
+def area(days: list[date], values: dict, pick, name: str, gid: str, unit: str = "") -> Markup:
     top = nice_max(max((v for v in values.values() if v is not None), default=0))
-    parts, x, y = _frame(days, top, label)
+    parts, x, y = _frame(days, top, describe("lines", days, [(name, values, "")], pick, unit))
     half = _step(days) / 2
     parts.append(f'<defs><linearGradient id="{gid}" x1="0" x2="0" y1="0" y2="1">'
                  '<stop offset="0" class="pc-grad-top"/><stop offset="1" class="pc-grad-bottom"/></linearGradient></defs>')
@@ -143,9 +170,9 @@ def area(days: list[date], values: dict, label: str, name: str, gid: str) -> Mar
     return Markup("".join(parts))
 
 
-def lines(days: list[date], series: list[tuple[str, dict, str]], label: str) -> Markup:
+def lines(days: list[date], series: list[tuple[str, dict, str]], pick, unit: str = "") -> Markup:
     top = nice_max(max((v for s in series for v in s[1].values() if v is not None), default=0))
-    parts, x, y = _frame(days, top, label)
+    parts, x, y = _frame(days, top, describe("lines", days, series, pick, unit))
     half = _step(days) / 2
     parts.append('<g class="pc-marks pc-trace">')
     for name, values, cls in series:
@@ -213,13 +240,17 @@ def timeline(points: list[tuple[date, float]], cap: float, label: str, bands=(),
     return Markup("".join(parts))
 
 
-def share_bars(days: list[date], series: list[tuple[str, dict, str]], label: str) -> Markup:
+def share_bars(days: list[date], series: list[tuple[str, dict, str]], pick) -> Markup:
     """每天的長條疊滿 100%，看各系列的占比變化。"""
-    parts, x, y = _frame(days, 100, label)
+    # 替代文字寫占比，某一天沒有這個系列就是 0%
+    totals = {d: sum(s[1].get(d, 0) or 0 for s in series) for d in days}
+    shares = [(name, {d: round((values.get(d) or 0) / t * 100) for d, t in totals.items() if t}, cls)
+              for name, values, cls in series]
+    parts, x, y = _frame(days, 100, describe("share", days, shares, pick, "%"))
     bar = _step(days) * 0.72
     parts.append('<g class="pc-marks pc-bars">')
     for i, d in enumerate(days):
-        total = sum(s[1].get(d, 0) or 0 for s in series)
+        total = totals[d]
         if not total:
             continue
         base = 0

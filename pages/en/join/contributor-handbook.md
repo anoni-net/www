@@ -106,6 +106,10 @@ Screenshots (application windows, web pages) go in `docs/<lang>/assets/images/`:
 
 Diagrams (flowcharts, architecture diagrams, comparison matrices, timelines) keep their source in `docs/diagrams/`, are published to assets.anoni.net, and are referenced by all three languages through the same URL. See "Contributing technical diagrams" in the [docs visual guide](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md) for how to make, name, and publish one.
 
+Alt text (`alt`) says what the image shows: the numbers on a screen, the order of a flow, the regions marked on a map, so that a reader who cannot see it gets the same information. The caption (`figcaption`) gives the source, the licence and the background. Do not put the same text in both, since a screen reader reads it twice in a row, and do not write only "Figure 1" or leave the alt empty.
+
+A data table inside a `<figure>` needs its own `<caption>`. The figure's caption does not name the table.
+
 ## Cross-file links
 
 Internal links use relative paths, not absolute `/docs/en/...` paths:
@@ -197,7 +201,7 @@ A PR description covers at least:
 
 - Translation and copy editing: request at least one reviewer who is not the author
 - Structural changes such as moves or nav edits: propose on Matrix first, then open the PR
-- Images and assets: check alt text, filename, and licensing yourself
+- Images and assets: check alt text (see "Images and assets"), filename, and licensing yourself
 
 Maintainers merge. Contributors, including AI assistants working on a contributor's behalf, do not self-merge, and pages touching security-sensitive material always get a maintainer's technical review.
 
