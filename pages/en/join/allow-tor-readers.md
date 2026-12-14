@@ -16,7 +16,7 @@ Firewalls and CDNs (services that distribute a site's content around the world) 
 
 ??? note "How we tested, and the limits"
 
-    The sites tested are Taiwanese websites with a record of being blocked in China or Hong Kong, so they do not represent all Taiwanese websites. Each site was tried 8 times over Tor, 5 times with a plain request and 3 times with a browser, and twice directly from a server in a data centre for comparison.
+    The sites tested are Taiwanese websites blocked in China, so they do not represent all Taiwanese websites. Each site was tried 8 times over Tor, 5 times with a plain request and 3 times with a browser, and twice directly from a server in a data centre for comparison.
 
     Of the 81 sites, 38 failed or were unreliable over Tor. Sixteen of those worked when connected to directly. The other 22 also failed directly, so we cannot tell whether Tor was the reason.
 
