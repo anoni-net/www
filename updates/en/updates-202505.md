@@ -23,7 +23,7 @@ The materials are currently [being translated](https://docs.google.com/presentat
 ## Open Source and Anonymous Network Roundtable
 
 <figure markdown="span">
-  ![schedule](https://assets.anoni.net/updates/event_workshop_2025_schedule-ce5e57e2.svg)
+  ![Timetable. 9 August: lecture 10:30 to 11:30, round table 1-1 until 12:30, OONI network interference observation until 13:30, Tor/Tails anonymous network until 15:30, round table 1-2 until 16:30. 10 August: round tables 2-1 at 11:00, 2-2 at 13:00 and 2-3 at 14:00, one hour each](https://assets.anoni.net/updates/event_workshop_2025_schedule-ce5e57e2.svg)
   <figcaption>The proposed itinerary for the two event days. </figcaption>
 </figure>
 

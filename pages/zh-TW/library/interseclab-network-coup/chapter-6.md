@@ -26,7 +26,7 @@ Geedge Networks（積至公司）把產品整套賣給政府客戶。Geedge 到�
 Geedge 在各客戶國家的系統架構大致相同，但不同客戶之間仍有些差異。Geedge 在當地的建置通常包含一個指揮控制中心，多半稱為國家中心（national center）。有幾個國家設有兩個國家中心，而非只有一個。多數情況下，國家中心是系統的核心，連接十多個節點，由這些節點把資料送進國家中心[^19]。把資料送進核心的節點位在各家 ISP 的場地裡，Geedge 把這些 ISP 資料中心的所在地稱為「區域中心」（regional centers）。每個國家中心只查詢區域中心的儲存伺服器上收集、儲存的資料。
 
 <figure markdown="span">
-  [![圖 13](https://assets.anoni.net/the-internet-coup/index-6-31-1.png)](https://assets.anoni.net/the-internet-coup/index-6-31-1.png)
+  [![流程圖。Geedge 與客戶政府之間有合約協商、技術支援與回饋的雙向往來。Geedge 在政府的國家中心與 ISP 機房安裝硬體，ISP 機房的監控資料送往國家中心，也送回 Geedge。Geedge 把監控資料交給 Mesalab 研究，Mesalab 則協助改進監控系統](https://assets.anoni.net/the-internet-coup/index-6-31-1.png)](https://assets.anoni.net/the-internet-coup/index-6-31-1.png)
   <figcaption>圖 13：Geedge Networks 的系統部署流程。Geedge 在國家指揮控制中心與區域中心安裝硬體、設定審查規則（policy），並持續收集、保存資料來執行監控。Geedge 也持續提供技術支援，並把資料分享給中國科學院的 Mesalab 實驗室（Massive and Effective Stream Analysis），用來改善系統。</figcaption>
 </figure>
 
@@ -45,7 +45,7 @@ Geedge 系統主要有兩種部署模式，鏡像（mirrored）與內聯（in-li
 內聯模式的優點是可以完全擋下特定的流量，讓它根本無法通過網路。想要絕對控制的客戶常選擇這種做法，代價是犧牲可靠度與網路品質。
 
 <figure markdown="span">
-  [![內聯模式與鏡像模式](https://assets.anoni.net/the-internet-coup/index-6-33-1.png)](https://assets.anoni.net/the-internet-coup/index-6-33-1.png)
+  [![兩張並排的流程圖，上方是全球網際網路，下方是使用者的裝置。左圖的封包上下往返時都要穿過中間的 Geedge 設備。右圖的封包穿過光纖旁路交換器（OBS），OBS 把一份複本送到旁邊的 Geedge 設備](https://assets.anoni.net/the-internet-coup/index-6-33-1.png)](https://assets.anoni.net/the-internet-coup/index-6-33-1.png)
   <figcaption>Geedge 系統的內聯（主動）模式與鏡像（被動）模式。內聯模式下，流量（封包）在網路使用者與全球網路之間雙向傳遞，都會先經過 Geedge 的設備，再繼續前往目的地。鏡像模式下，資料透過光纖旁路交換器（圖中的 OBS）鏡像到 Geedge 設備，在這種被動模式中，封包不必等待處理就能繼續前往目的地。</figcaption>
 </figure>
 
@@ -64,7 +64,7 @@ Geedge 系統主要有兩種部署模式，鏡像（mirrored）與內聯（in-li
 以下各節以政府客戶概況的形式，整理外洩資料中值得注意的發現。本章整理的發現並未全面分析外洩資料裡的所有部署資料。全面評估 Geedge 進駐對客戶國家人民的影響，超出本專案的範圍。
 
 <figure markdown="span">
-  [![圖 14](https://assets.anoni.net/the-internet-coup/index-6-35-1.png)](https://assets.anoni.net/the-internet-coup/index-6-35-1.png)
+  [![世界地圖。哈薩克、巴基斯坦、緬甸與衣索比亞塗成淺藍色，中國的新疆、江蘇與福建塗成深藍色，其他地區是灰色](https://assets.anoni.net/the-internet-coup/index-6-35-1.png)](https://assets.anoni.net/the-internet-coup/index-6-35-1.png)
   <figcaption>圖 14：Geedge Networks 營運的管轄區域。</figcaption>
 </figure>
 
@@ -239,7 +239,7 @@ Geedge 系統可以擷取的不只是中繼資料。連線沒有加密時，系�
 Investcom Holding 回覆的完整內容見[附錄](/library/interseclab-network-coup/chapter-8/#附錄)。
 
 <figure markdown="span">
-  [![圖 15](https://assets.anoni.net/the-internet-coup/index-6-49-1.png)](https://assets.anoni.net/the-internet-coup/index-6-49-1.png)
+  [![機櫃的網路拓樸圖。使用者與網際網路之間的 ISP 線路接到兩台光纖旁路設備（OBP01、OBP02），流量引到 Ether Fabric，經過兩台交換器送進 19 台 TSG-X。TSG-X 再透過兩台 ISP 核心交換器，把規則與紀錄的流量接到 13 台 OLAP 伺服器，另有一台管理交換器連到各項設備](https://assets.anoni.net/the-internet-coup/index-6-49-1.png)](https://assets.anoni.net/the-internet-coup/index-6-49-1.png)
   <figcaption>圖 15：從 Geedge Networks 資料集擷取的圖片，呈現 Frontiir 仰光資料中心的網路拓樸，Geedge 的硬體整合在 ISP 的網路基礎設施裡。</figcaption>
 </figure>
 
@@ -312,7 +312,7 @@ Mingshi Wu、Ali Zohaib 等人在 2025 年發表研究，主張區域審查是�
 一張福建專案儀表板的截圖，呈現 2022 年 8 月某一週的資料，標題是「泉州市公安局清源系统」（Quanzhou Public Security Bureau Qingyuan System），從畫面可以看到當週封鎖的「詐騙網站」大多架設在美國。
 
 <figure markdown="span">
-  [![圖 16](https://assets.anoni.net/the-internet-coup/index-6-54-1.png)](https://assets.anoni.net/the-internet-coup/index-6-54-1.png)
+  [![深藍色的儀表板，標題是泉州市公安局清源系統，日期是 2022-08-08。左側是攔截的涉詐網址、App 與 IP 數量，攔截排行，以及涉詐服務所在地的圓環圖，美國占 78.9%。中間是泉州各縣市區的地圖，下方逐筆列出哪一支門號在什麼時間造訪了哪個涉詐網站，門號部分遮蔽。右側是案件統計、案件分類與每日趨勢](https://assets.anoni.net/the-internet-coup/index-6-54-1.png)](https://assets.anoni.net/the-internet-coup/index-6-54-1.png)
   <figcaption>圖 16：從 Geedge 資料集擷取的福建專案儀表板截圖。</figcaption>
 </figure>
 

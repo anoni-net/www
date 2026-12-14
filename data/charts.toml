@@ -1,0 +1,10 @@
+# 圖表的替代文字（aria-label）。圖的名稱已經寫在圖說裡，這裡寫圖上看得到的內容：
+# 圖表類型、起訖日期，以及每個系列的起點、最新值與範圍，數字由 charts.py 的 describe() 從資料算出來。
+bars = { zh-TW = "堆疊長條圖", zh-CN = "堆叠柱状图", en = "Stacked bar chart" }
+lines = { zh-TW = "折線圖", zh-CN = "折线图", en = "Line chart" }
+share = { zh-TW = "堆疊滿 100% 的長條圖", zh-CN = "堆叠满 100% 的柱状图", en = "100% stacked bar chart" }
+span = { zh-TW = "{kind}，{first} 到 {last}，每天一筆。", zh-CN = "{kind}，{first} 到 {last}，每天一条。", en = "{kind}, daily values from {first} to {last}. " }
+series = { zh-TW = "{name}：從 {start} 變成 {end}，期間最低 {lo}，最高 {hi}。", zh-CN = "{name}：从 {start} 变为 {end}，期间最低 {lo}，最高 {hi}。", en = "{name}: {start} at the start, {end} at the end, lowest {lo}, highest {hi}. " }
+same = { zh-TW = "{name}：開始與最後都是 {end}，期間最低 {lo}，最高 {hi}。", zh-CN = "{name}：开始与最后都是 {end}，期间最低 {lo}，最高 {hi}。", en = "{name}: {end} at both the start and the end, lowest {lo}, highest {hi}. " }
+flat = { zh-TW = "{name}：一直是 {end}。", zh-CN = "{name}：一直是 {end}。", en = "{name}: {end} throughout. " }
+empty = { zh-TW = "{kind}，這段期間沒有資料。", zh-CN = "{kind}，这段期间没有数据。", en = "{kind}, no data for this period." }

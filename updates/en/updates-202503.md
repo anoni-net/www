@@ -10,7 +10,7 @@ Time flies, and March is almost over! The first quarter of 2025 is also coming t
 
 ## After Workshop
 
-![](https://assets.anoni.net/updates/tor-tails-workshop-slide-045752ea.webp){ .shot }
+![Cover slide reading Tails & Tor Workshop, 23 February 2025, Taipei, with an old computer showing an onion on its screen](https://assets.anoni.net/updates/tor-tails-workshop-slide-045752ea.webp){ .shot }
 
 RightsCon 2025 was successfully held in the last week of February. The day before the event, we [organized](/updates/2025/02/rightscon25-tor-tails-ooni/) a workshop with the Tor/Tails and OONI teams, attracting over 300 participants. It was somewhat surprising to have such a large number of registrations, and we appreciate the support from the Tor/Tails and OONI teams. We also thank the volunteers, who gave us strong support despite the shortage of manpower.
 

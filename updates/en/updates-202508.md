@@ -47,8 +47,7 @@ Given the limited number of servers available in Asia on the current [public ser
     <a target="_blank"
        href="https://assets.anoni.net/updates/tor_relays-79b40891.svg">
         <img src="https://assets.anoni.net/updates/tor_relays-79b40891.svg"
-            alt="Tor Relay Types"
-            title="Tor Relay Types"
+            alt="The path from a laptop to a website. Inside the Tor network are a Guard, a Middle and an Exit relay, in that order. The laptop connects either straight to the Guard or to a Bridge outside the network that leads to the Middle relay. The Bridge and the Middle relay carry green ticks"
         >
     </a>
     <figcaption>Tor Relay Types</figcaption>

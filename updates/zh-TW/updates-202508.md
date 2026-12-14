@@ -51,8 +51,7 @@ kind: update
     <a target="_blank"
        href="https://assets.anoni.net/updates/tor_relays-79b40891.svg">
         <img src="https://assets.anoni.net/updates/tor_relays-79b40891.svg"
-            alt="Tor Relay 類型"
-            title="Tor Relay 類型"
+            alt="筆電連到網站的路徑圖。Tor 網路裡依序是 Guard、Middle、Exit 三種中繼，筆電可以直接連到 Guard，也可以先連到 Tor 網路外面的 Bridge，再接到 Middle。Bridge 與 Middle 旁邊有綠色勾號"
         >
     </a>
     <figcaption>Tor Relay 類型</figcaption>

@@ -7,6 +7,7 @@ Markdown 寫 <!-- fatf-grey -->、<!-- fatf-share -->、<!-- fatf-ratings -->、
 外觀沿用 charts.py 的畫布與 .pulse 的圖表樣式。所得分組是有順序的類別，用同一個色相由深到淺
 （.fi-1 到 .fi-4，色值在 site.css 的 .fatf），深色模式另選四階。時間軸的兩張圖在手機上另畫一張
 較高的版本，用 CSS 依寬度切換，文字不會被拉長。頁面不需要 JavaScript，每個長條都有 <title>。
+替代文字（aria-label）寫圖上的數字，圖的名稱只寫在圖說，兩邊不重複。
 """
 
 import csv
@@ -82,10 +83,26 @@ def _month(r: dict) -> str:
     return date.fromisoformat(r["plenary_date"]).strftime("%Y/%m")
 
 
+def grey_alt(rows: list[dict], L: dict) -> str:
+    first, last = rows[0], rows[-1]
+    peak = max(rows, key=lambda r: int(r["grey_count"]))
+    groups = L["sep"].join(f"{L[g]} {L['count'].format(n=last[g])}" for g in GROUPS if int(last[g]))
+    return L["grey_alt"].format(first_m=_month(first), first=first["grey_count"], peak_m=_month(peak),
+                                peak=peak["grey_count"], last_m=_month(last), last=last["grey_count"], groups=groups)
+
+
+def share_alt(rows: list[dict], L: dict) -> str:
+    grey = [float(r["not_high_share"]) for r in rows]
+    world = [float(r["world_not_high_share"]) for r in rows]
+    return L["share_alt"].format(first_m=_month(rows[0]), last_m=_month(rows[-1]), lo=pct(min(grey)),
+                                 hi=pct(max(grey)), last=pct(grey[-1]), wlo=pct(min(world)), whi=pct(max(world)),
+                                 wlast=pct(world[-1]))
+
+
 def grey_bars(rows: list[dict], L: dict, pause: str, height: int, cls: str) -> str:
     """每次大會一條堆疊長條，長條總高是灰名單的國家數，分段是所得分組。"""
     top = 30  # 最多是 2023/06 的 26 國
-    p, step, plot_h, y = _time_frame(rows, height, (0, 10, 20, 30), top, L["grey"], cls)
+    p, step, plot_h, y = _time_frame(rows, height, (0, 10, 20, 30), top, grey_alt(rows, L), cls)
     _pause(p, rows, pause, step, plot_h, L["pause"])
     bw = step * 0.7
     peak = max(range(len(rows)), key=lambda i: int(rows[i]["grey_count"]))
@@ -113,7 +130,7 @@ def grey_bars(rows: list[dict], L: dict, pause: str, height: int, cls: str) -> s
 
 def share_lines(rows: list[dict], L: dict, pause: str, height: int, cls: str) -> str:
     """灰名單裡非高所得的比例，對照同一年度全世界的比例。兩條線用同一個百分比刻度。"""
-    p, step, plot_h, y = _time_frame(rows, height, (0, 0.25, 0.5, 0.75, 1), 1, L["share"], cls,
+    p, step, plot_h, y = _time_frame(rows, height, (0, 0.25, 0.5, 0.75, 1), 1, share_alt(rows, L), cls,
                                      fmt=lambda v: f"{v * 100:.0f}%")
     _pause(p, rows, pause, step, plot_h, L["pause"])
     p.append('<g class="pc-marks pc-trace">')
@@ -143,7 +160,9 @@ def ratings_hist(ratings: list[dict], L: dict, height: int, cls: str) -> str:
     def y(v: float) -> float:
         return TOP + plot_h - v / top * plot_h
 
-    p = [f'<svg class="pc {cls}" viewBox="0 0 {W} {height}" role="img" aria-label="{escape(L["ratings"])}">']
+    bins = L["sep"].join(L["ratings_bin"].format(k=k, n=n) for k, n in enumerate(counts) if n)
+    alt = L["ratings_alt"].format(bins=bins, k=taiwan)
+    p = [f'<svg class="pc {cls}" viewBox="0 0 {W} {height}" role="img" aria-label="{escape(alt)}">']
     for v in (0, 30, 60, 90):
         p.append(f'<line class="pc-grid" x1="{LEFT}" x2="{W - RIGHT}" y1="{y(v):.1f}" y2="{y(v):.1f}"/>')
         p.append(f'<text class="pc-tick" x="{LEFT - 6}" y="{y(v) + 4:.1f}" text-anchor="end">{v}</text>')
@@ -186,7 +205,7 @@ def groups_bars(ratings: list[dict], L: dict) -> str:
     for key, v in group_means(ratings):
         items.append(f'<li><span class="l">{escape(L[key])}</span><span class="bar"><span style="width:'
                      f'{v / 11 * 100:.2f}%"></span></span><span class="n">{v:.1f}</span></li>')
-    return f'<ul class="pulse-bars fi-groups" aria-label="{escape(L["groups"])}">{"".join(items)}</ul>'
+    return f'<ul class="pulse-bars fi-groups">{"".join(items)}</ul>'
 
 
 def imf_bars(imf: dict, L: dict, narrow: bool = False) -> str:
@@ -205,7 +224,10 @@ def imf_bars(imf: dict, L: dict, narrow: bool = False) -> str:
         return label_w + (v - lo) / (0 - lo) * plot_w
 
     cls = "fi-narrow" if narrow else "fi-wide"
-    p = [f'<svg class="pc fi-imf {cls}" viewBox="0 0 {W} {height}" role="img" aria-label="{escape(L["imf"])}">']
+    items = L["sep"].join(f"{L[name]} " + L["imf_ci"].format(v=signed(v), lo=signed(lo_), hi=signed(hi_))
+                          for key, name in rows for v, lo_, hi_ in [imf[key]])
+    alt = L["imf_alt"].format(items=items)
+    p = [f'<svg class="pc fi-imf {cls}" viewBox="0 0 {W} {height}" role="img" aria-label="{escape(alt)}">']
     for v in (-12, -9, -6, -3, 0):
         p.append(f'<line class="pc-grid" x1="{x(v):.1f}" x2="{x(v):.1f}" y1="{top_pad - 6}" y2="{height - 6}"/>')
         p.append(f'<text class="pc-tick" x="{x(v):.1f}" y="{top_pad - 12}" text-anchor="middle">'
@@ -345,9 +367,17 @@ def mega_flow(mega: dict, pick) -> str:
         f'<p class="fi-note">{escape(L["note"])}</p></figure></div>')
 
 
-def taiwan_blocks(data_dir: Path, tw: dict, pick) -> dict[str, str]:
+def bars_alt(points: list[tuple[str, int]], L: dict, tip: str, notes: dict | None = None) -> str:
+    """類別不多，替代文字直接列出每一條的數值，圖上標了事件的接在後面。"""
+    notes = notes or {}
+    return L["bars_alt"].format(items=L["sep"].join(
+        L["bar_note"].format(text=tip.format(k=k, n=f"{v:,}"), note=notes[k]) if k in notes
+        else tip.format(k=k, n=f"{v:,}") for k, v in points))
+
+
+def taiwan_blocks(data_dir: Path, tw: dict, common: dict, pick) -> dict[str, str]:
     """第 1 篇〈台灣洗錢防制的起源與監理現況〉的三張圖，資料在 data/fatf/tw-*.csv。"""
-    L = {k: pick(v) for k, v in tw["labels"].items()}
+    L = {**common, **{k: pick(v) for k, v in tw["labels"].items()}}
     rows = list(csv.DictReader((data_dir / "tw-str.csv").open(encoding="utf-8")))
     alert = list(csv.DictReader((data_dir / "tw-alert.csv").open(encoding="utf-8")))
     total = [(r["year"], int(r["str_total"])) for r in rows]
@@ -363,11 +393,11 @@ def taiwan_blocks(data_dir: Path, tw: dict, pick) -> dict[str, str]:
         return (simple_bars(height=WIDE, cls="fi-wide", ticks=ticks, **kw)
                 + simple_hbars(cls="fi-narrow", **kw))
 
-    str_chart = wide_and_rows(points=total, label=L["str"], top=40000, ticks=(0, 10000, 20000, 30000, 40000),
+    str_chart = wide_and_rows(points=total, label=bars_alt(total, L, L["str_tip"], notes), top=40000, ticks=(0, 10000, 20000, 30000, 40000),
                               tip=L["str_tip"], shown={"2016", "2018", "2024"}, notes=notes, highlight=set(notes))
-    va_chart = both(points=va, label=L["va"], top=1000, ticks=(0, 250, 500, 750, 1000),
+    va_chart = both(points=va, label=bars_alt(va, L, L["va_tip"]), top=1000, ticks=(0, 250, 500, 750, 1000),
                     tip=L["va_tip"], shown={k for k, _ in va})
-    alert_chart = wide_and_rows(points=accounts, label=L["alert"], top=160000,
+    alert_chart = wide_and_rows(points=accounts, label=bars_alt(accounts, L, L["alert_tip"]), top=160000,
                                 ticks=(0, 40000, 80000, 120000, 160000),
                                 tip=L["alert_tip"], shown={k for k, _ in accounts})
     return {
@@ -395,7 +425,7 @@ def grey_table(rows: list[dict], L: dict) -> str:
         f"<tr><td>{_month(r)}</td>" + "".join(f"<td>{r[g]}</td>" for g in GROUPS)
         + f"<td>{r['grey_count']}（{pct(float(r['not_high_share']))}）</td><td>{pct(float(r['world_not_high_share']))}</td></tr>"
         for r in rows)
-    return f'<details><summary>{escape(L["table"])}</summary><div class="fi-table"><table>{head}{body}</table></div></details>'
+    return f'<details><summary>{escape(L["table"])}</summary><div class="fi-table"><table><caption class="sr-only">{escape(L["grey"])}</caption>{head}{body}</table></div></details>'
 
 
 def blocks(data_dir: Path, conf: dict, pick) -> dict[str, str]:
@@ -412,7 +442,7 @@ def blocks(data_dir: Path, conf: dict, pick) -> dict[str, str]:
         "fatf-ratings": figure(L["ratings"], both(ratings_hist, ratings, L), note=L["ratings_note"]),
         "fatf-groups": figure(L["groups"], groups_bars(ratings, L)),
         "fatf-org": org_chart(conf["org"], pick),
-        **taiwan_blocks(data_dir, conf["taiwan"], pick),
+        **taiwan_blocks(data_dir, conf["taiwan"], L, pick),
         "fatf-imf": figure(L["imf"], imf_bars(conf["imf"], L) + imf_bars(conf["imf"], L, narrow=True),
                            note=L["imf_note"]),
     }

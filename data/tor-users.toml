@@ -16,6 +16,8 @@ fix = "2026-01-28"
 
 [labels]
 trend = { zh-TW = "台灣每天平均同時上線的 Tor 客戶端（直連）", zh-CN = "台湾每天平均同时在线的 Tor 客户端（直连）", en = "Average concurrent Tor clients in Taiwan per day (direct)" }
+# 圖的替代文字，四段期間的平均是正文「四年來的緩慢成長」表格的數字，改正文時一起改
+trend_alt = { zh-TW = "折線圖，排除計數錯誤期間是緩慢上升，2023 年 6 到 8 月平均 7,420，2024 年同期 8,638，2025 年同期 8,794，2026 年 8 到 9 月 9,541。計數錯誤期間最高到 {peak}（{day}）。", zh-CN = "折线图，排除计数错误期间是缓慢上升，2023 年 6 到 8 月平均 7,420，2024 年同期 8,638，2025 年同期 8,794，2026 年 8 到 9 月 9,541。计数错误期间最高到 {peak}（{day}）。", en = "Line chart, rising slowly outside the counting bug period: an average of 7,420 in June to August 2023, 8,638 in the same months of 2024, 8,794 in 2025, and 9,541 in August to September 2026. Values reach {peak} on {day} during the bug." }
 trend_note = { zh-TW = "2023-01 到 2026-09-17，縱軸上限 2 萬，計數錯誤期間超出的部分壓在上緣", zh-CN = "2023-01 到 2026-09-17，纵轴上限 2 万，计数错误期间超出的部分压在上缘", en = "January 2023 to 17 September 2026. The axis stops at 20,000; values above it during the counting bug sit on the top edge" }
 bug = { zh-TW = "計數錯誤期間", zh-CN = "计数错误期间", en = "Counting bug" }
 fix = { zh-TW = "修正釋出", zh-CN = "修正发布", en = "Fix released" }

@@ -558,8 +558,9 @@ class Site:
         tr = conf["trend"]
         points = tor_users.snapshot(DATA / "tor-users" / "tw-relay.csv")
         top = max(points, key=lambda p: p[1])
+        alt = L["trend_alt"].format(peak=charts.num(top[1]), day=f"{top[0]:%Y-%m-%d}")
         svg = charts.timeline(
-            points, tr["cap"], L["trend"],
+            points, tr["cap"], alt,
             bands=[(date.fromisoformat(tr["bug_start"]), date.fromisoformat(tr["bug_end"]), L["bug"])],
             markers=[(date.fromisoformat(tr["fix"]), L["fix"])],
             peak=L["peak"].format(n=charts.num(top[1]), d=f"{top[0]:%Y-%m-%d}"))
@@ -568,7 +569,7 @@ class Site:
             lg = f'<span class="lg">{html.escape(note)}</span>' if note else ""
             return f'<div class="pulse"><figure class="pulse-chart"><figcaption>{html.escape(title)}{lg}</figcaption>{body}</figure></div>'
 
-        def bars(rows: list, unit: str, title: str) -> str:
+        def bars(rows: list, unit: str) -> str:
             hi = max(abs(v) for _, v in rows)
             items = []
             for code, v in rows:
@@ -577,12 +578,12 @@ class Site:
                 items.append(f'<li{me}><span class="l">{html.escape(pick(conf["names"][code]))}</span>'
                              f'<span class="bar"><span style="width:{max(v, 0) / hi * 100:.2f}%"></span></span>'
                              f'<span class="n">{shown}</span></li>')
-            return f'<ul class="pulse-bars tu-bars" aria-label="{html.escape(title)}">{"".join(items)}</ul>'
+            return f'<ul class="pulse-bars tu-bars">{"".join(items)}</ul>'
 
         return {
             "tu-trend": figure(L["trend"], str(svg), L["trend_note"]),
-            "tu-growth": figure(L["growth"], bars(conf["growth"], "%", L["growth"])),
-            "tu-density": figure(L["density"], bars(conf["density"], "", L["density"])),
+            "tu-growth": figure(L["growth"], bars(conf["growth"], "%")),
+            "tu-density": figure(L["density"], bars(conf["density"], "")),
         }
 
     def diagram_blocks(self, lang: Lang, ctx: dict) -> dict[str, str]:
@@ -1243,6 +1244,30 @@ def script_problem(attrs: dict[str, str], analytics: dict | None) -> str | None:
     return f"不在白名單裡的 script {attrs.get('src') or attrs}"
 
 
+FIGURE = re.compile(r"<figure\b.*?</figure>", re.S)
+FIGCAPTION = re.compile(r"<figcaption\b[^>]*>(.*?)</figcaption>", re.S)
+IMG_TAG = re.compile(r"<img\b[^>]*>")
+FIGURE_TABLE = re.compile(r"<table\b.*?</table>", re.S)
+IMG_LABEL = re.compile(r'<(?:img\b[^>]*?\balt|[a-z]+\b[^>]*?\brole="img"[^>]*?\baria-label)="([^"]*)"')
+FIGURE_NUMBER = re.compile(r"(?:圖|图|figure|fig\.)\s*\d+", re.I)
+
+
+def figure_problems(text: str) -> list[str]:
+    """圖片的替代文字與 figure 的寫法，規則見貢獻者百科的「圖片與資源」。"""
+    problems = [f"圖片沒有替代文字 {tag[:120]}" for tag in IMG_TAG.findall(text)
+                if not re.search(r'\balt="[^"]*\S[^"]*"', tag)]
+    plain = lambda s: re.sub(r"\s+", "", html.unescape(re.sub(r"<[^>]+>", "", s)))  # noqa: E731
+    for figure in FIGURE.findall(text):
+        # 圖說標題後面的圖例（.lg）不是標題的一部分
+        caption = FIGCAPTION.search(figure)
+        titles = {plain(caption[1]), plain(caption[1].split('<span class="lg"')[0])} if caption else set()
+        for label in IMG_LABEL.findall(figure):
+            if plain(label) and (plain(label) in titles or FIGURE_NUMBER.fullmatch(html.unescape(label).strip())):
+                problems.append(f"替代文字跟圖說相同，或只有圖號，要寫圖裡看得到什麼：{html.unescape(label)}")
+        problems += ["figure 裡的表格沒有 <caption>" for t in FIGURE_TABLE.findall(figure) if "<caption" not in t]
+    return problems
+
+
 def check(site: Site, outs: list[Path]) -> list[str]:
     import xml.etree.ElementTree as ET
     problems = []
@@ -1291,6 +1316,7 @@ def check(site: Site, outs: list[Path]) -> list[str]:
                 want = href.lstrip("/")
                 if not (want in files or f"{want}index.html" in files or (want == "" and "index.html" in files)):
                     problems.append(f"{out.name}/{rel}：站內連結找不到 {href}")
+            problems += [f"{out.name}/{rel}：{why}" for why in figure_problems(text)]
             # 語言切換的每個連結都要指到該語系的同一頁
             for href, want in re.findall(r'<a href="([^"]*)" hreflang="([^"]*)"', text):
                 dest = out / href.lstrip("/") / "index.html"

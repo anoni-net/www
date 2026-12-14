@@ -14,7 +14,7 @@ description: Geedge Networks 銷售的監控與審查產品，從 Cyber Narrator
 下方雖然先分別介紹各項產品，但要特別說明，Geedge Networks 是把這些產品當成整套方案銷售。在建置初期，Geedge 與政府客戶密切合作，依對方的需求量身打造審查與監控功能，可以沿用既有的硬體，也可以全部改用新硬體建置系統。
 
 <figure markdown="span">
-  [![圖 1](https://assets.anoni.net/the-internet-coup/index-5-13-1.png)](https://assets.anoni.net/the-internet-coup/index-5-13-1.png)
+  [![網路架構圖，分成接取網路、核心網路與外部網際網路三區。衛星、行動基地台、固網與資料中心的流量先進匯集器，再通過核心網路中央的 TSG-X，經路由器連到網際網路。TSG-X 上方接紀錄系統與 Cyber Narrator，下方接政策規則，旁邊接 Sanity Directory 與 Network Zodiac。右下角放大的部分是一台 Ether Fabric 把主幹線路的流量分給多台 TSG-X](https://assets.anoni.net/the-internet-coup/index-5-13-1.png)](https://assets.anoni.net/the-internet-coup/index-5-13-1.png)
   <figcaption>圖 1：Geedge Networks 簡報裡的示意圖，說明 Geedge 的系統如何整合進 ISP（網路服務供應商）既有的網路。灰色圖示是 ISP 原有的基礎設施，彩色圖示是安裝 Geedge 系統時加入的元件。圖中可以看到，來自所有接取點的使用者流量都會經過 TSG-X，由中央管理系統（Central Management）過濾、記錄在 TSG Galaxy，再透過 Cyber Narrator 呈現成視覺化畫面。圖中也說明 Network Zodiac 如何即時監測 Geedge 系統的效能，並特別標示 Geedge 的網路封包代理器（NPB）Ether Fabric。</figcaption>
 </figure>
 
@@ -25,7 +25,7 @@ Cyber Narrator 是 Geedge Networks 開發的電信等級安全資訊與事件管
 Cyber Narrator 功能強大，可以追蹤到個別用戶層級的網路流量，也能把行動網路用戶的活動對應到特定的基地台識別碼（Cell ID），即時找出用戶所在的地理位置。系統也讓政府客戶查看彙整後的網路流量，因此 Cyber Narrator 可以用來監控特定地理區域裡的網路使用者群體，例如抗議現場或大型群眾活動。
 
 <figure markdown="span">
-  [![圖 2](https://assets.anoni.net/the-internet-coup/index-5-14-1.png)](https://assets.anoni.net/the-internet-coup/index-5-14-1.png)
+  [![上海市區的地圖鋪滿深淺不同的六角形，上面標著基地台與行人圖示。彈出的視窗列出一支門號，群組寫著 Terrorist，資訊寫著 Terrorist Leader，另一個視窗列出某一格的總人數、當地居民、訪客與漫遊人數。右側是人口密度圓環圖、活躍用戶 193,412 人，以及四張追蹤對象的卡片，每張都有查看軌跡的按鈕](https://assets.anoni.net/the-internet-coup/index-5-14-1.png)](https://assets.anoni.net/the-internet-coup/index-5-14-1.png)
   <figcaption>圖 2：Cyber Narrator 位置地圖的截圖，可以看到系統如何監控特定區域裡的人群。六角形的顏色代表人口密度，畫面上的資料包括 CID、MSISDN（手機門號）與群體分類。範例把上海的特定行動網路用戶標記為恐怖分子首腦。Cyber Narrator 的使用者可以點選六角形查看用戶數，並區分當地居民、外來訪客與使用漫遊服務的人。</figcaption>
 </figure>
 
@@ -44,12 +44,12 @@ TSG Galaxy 使用 IP 流量資訊匯出（IPFIX）分析流量，並以深度封
 本研究的一項重要發現是，TSG Galaxy 在政府客戶所在地蒐集的網路使用者資料，Geedge Networks 的員工似乎都能存取。從資料看來，真實客戶資料的快照有時會分享給中國科學院（中科院）的 Mesalab 實驗室（Massive and Effective Stream Analysis），這個學術實驗室看起來與 Geedge Networks 關係密切。資料也透露，Mesalab 的工程系學生可能曾用真實世界的客戶資訊做研究，目的是更了解並阻擋規避網路審查的行為。Geedge 與相關單位保留客戶資料多久，目前仍不清楚。
 
 <figure markdown="span">
-  [![圖 3](https://assets.anoni.net/the-internet-coup/index-5-16-2.png)](https://assets.anoni.net/the-internet-coup/index-5-16-2.png)
+  [![三張照片的拼貼。左上是夜間的石牆招牌，寫著中國科學院新疆理化技術研究所。左下是三個人圍著會議桌，牆上的螢幕顯示一份中文文件。右側是機房走道，一個人坐在疊起來的設備上使用筆電，旁邊有綠色梯子與紙箱，臉部都經過模糊處理](https://assets.anoni.net/the-internet-coup/index-5-16-2.png)](https://assets.anoni.net/the-internet-coup/index-5-16-2.png)
   <figcaption>圖 3：Mesalab 文件裡的照片，記錄一趟新疆出差（2021 年 3 月 14 日至 4 月 28 日），可能是中國科學院的成員或畢業生在部署 TSG 期間，於伺服器機房裡拍攝。照片收在一份報告裡，報告的重點是實驗室的政治、科學與商業目標，並引用一段號召科學家為中國國家利益服務的話。據稱北京團隊因為辦公空間有限，只好「窩」在伺服器機房裡。</figcaption>
 </figure>
 
 <figure markdown="span">
-  [![圖 4](https://assets.anoni.net/the-internet-coup/index-5-16-1.png)](https://assets.anoni.net/the-internet-coup/index-5-16-1.png)
+  [![流程圖。IP 位址 10.20.30.40 的使用者送出對 Example.com 的請求，經過基地台到 TSG-X。TSG-X 詢問 Sanity Directory 這個 IP 是誰，得到 Jane Doe，依據是 ISP 信令裡 IP 與人的對應。標籤寫入日期、Example.com、IP 與 Jane Doe 四項，送進 TSG Galaxy，Cyber Narrator 再向 TSG Galaxy 查詢 Jane Doe 造訪過哪些網站](https://assets.anoni.net/the-internet-coup/index-5-16-1.png)](https://assets.anoni.net/the-internet-coup/index-5-16-1.png)
   <figcaption>圖 4：流量紀錄匯入系統、資料從 TSG 流向 Cyber Narrator 的過程。一位網路使用者想連上「example.com」，網路請求先送到 ISP 的基礎設施，由 TSG-X 擷取。TSG-X 向 Sanity Directory 查詢這個 IP 的使用者是誰。Sanity Directory 從 ISP 的信令（signaling，電信網路用來建立連線、驗證用戶的控制訊息）取得身分，回傳 Jane Doe（代稱）。TSG-X 在這個 IP 上標記擁有者的名字與造訪的網站，寫成一筆紀錄存進 TSG Galaxy。之後，政府官員就能在 Cyber Narrator 查詢 Jane Doe 造訪過哪些網站。</figcaption>
 </figure>
 
@@ -60,7 +60,7 @@ TSG Galaxy 使用 IP 流量資訊匯出（IPFIX）分析流量，並以深度封
 TSG 的功能相當廣泛，包括以深度封包檢測做到的監控與審查、辨識並封鎖 VPN 與規避工具、對流量限速、監控、追蹤、標記並封鎖個別網路使用者，還能讓使用者感染惡意軟體。下方各節先說明這些功能，再詳細介紹 TSG 的軟硬體如何部署與管理。
 
 <figure markdown="span">
-  [![圖 5](https://assets.anoni.net/the-internet-coup/index-5-17-1.png)](https://assets.anoni.net/the-internet-coup/index-5-17-1.png)
+  [![TSG 主儀表板，時間是 2024-05-12 到 05-13。上排的數字是流量 2.56 Tbps、每秒新增連線 199 萬、活躍連線 8,161 萬、設備 194 台（175 台運作、19 台警示）、規則 120 條（99 條停用）。下排是三張表格，列出用戶端 IP、伺服器 IP 與應用程式的連線數與流量，IP 經過模糊處理，應用程式包括 dns、https、tiktok、google_api、youtube、melon_vpn](https://assets.anoni.net/the-internet-coup/index-5-17-1.png)](https://assets.anoni.net/the-internet-coup/index-5-17-1.png)
   <figcaption>圖 5：TSG 緬甸主儀表板的截圖，呈現即時流量的快照，依總頻寬與活躍連線數分類。畫面上也有 Network Zodiac 提供的監控摘要，以及用來管控網路流量、目前啟用中的規則（policy）數量。下方是受監控的網際網路流量，依用戶端（Client）、伺服器 IP 與熱門應用程式（Top Applications）分類。</figcaption>
 </figure>
 
@@ -89,7 +89,7 @@ Geedge Networks 正在開發名為 AppSketch Works 的沙盒引擎，用來自�
 不過在資料外洩的時候，AppSketch Works 專案似乎還在開發初期，原型也收到客戶的負面回饋，原因是設定需要較高的技術能力，而且有誤判分類的問題[^11]。即便如此，這項工具仍然值得留意。工具若進一步開發，Geedge 將可以把定義封鎖規則的責任轉移給政府客戶，客戶也不必每次都把這項工作外包給 Geedge。
 
 <figure markdown="span">
-  [![圖 6](https://assets.anoni.net/the-internet-coup/index-5-20-1.png)](https://assets.anoni.net/the-internet-coup/index-5-20-1.png)
+  [![應用程式清單的管理畫面，共 4,081 筆，目前這一頁多半是 VPN，風險等級多為最高的 5。中間的對話框詢問是否刪除勾選的 6 筆：Hotspot VPN、Ivacy VPN、Gecko VPN、Windscribe VPN、Hide Me VPN 與 Tor Browser](https://assets.anoni.net/the-internet-coup/index-5-20-1.png)](https://assets.anoni.net/the-internet-coup/index-5-20-1.png)
   <figcaption>圖 6：從 Geedge Networks 資料集擷取的 AppSketch 截圖。截圖出自一份給客戶的操作指南，說明更新封鎖功能時，要先刪除針對各應用程式的舊版封鎖規則，再上傳新的規則。</figcaption>
 </figure>
 
@@ -124,7 +124,7 @@ TSG 具備路徑內注入（in-path injection）功能，可以在網路上傳�
 也就是說，國家防火牆封鎖的網站，只有國內民眾無法連上，DLL Active Defence 則能讓全世界的網路使用者都無法連上同一個網站，範圍不限於國家防火牆之內。
 
 <figure markdown="span">
-  [![圖 7](https://assets.anoni.net/the-internet-coup/index-5-23-1.png)](https://assets.anoni.net/the-internet-coup/index-5-23-1.png)
+  [![流程圖。使用者的請求經過網路送到 TSG-X，TSG-X 向中央管理系統查核規則。允許的流量往下送到路由器，再連上網際網路，封鎖的流量送進垃圾桶。圖例用藍色標示區域或 ISP 中心的元件，橘色標示國家中心的元件，只有中央管理系統是橘色](https://assets.anoni.net/the-internet-coup/index-5-23-1.png)](https://assets.anoni.net/the-internet-coup/index-5-23-1.png)
   <figcaption>圖 7：網路使用者造訪網站時 TSG 系統的處理流程。TSG 會先檢查國家中心的中央管理系統定義的規則。符合政府所定規則的流量會放行，再送到使用者端，不允許的流量則即時遭到封鎖或竄改。</figcaption>
 </figure>
 
@@ -139,7 +139,7 @@ DLL 的做法是掃描網際網路，找出遞迴 DNS 伺服器這類可以放�
 天狗安全閘道主要以整合式硬體方案 TSGX 的形式銷售。TSGX 起初執行在 HP Enterprise 與 DELL 提供的白牌硬體（不掛原廠品牌、由其他廠商貼上自家品牌銷售的硬體）上。現在 TSGX 改用中國伺服器製造商寧暢（Nettrix）提供的硬體。寧暢是超級電腦製造商中科曙光（Sugon）分拆出來的公司，中科曙光因為遭指控與中國人民解放軍有關聯，受到美國政府制裁。
 
 <figure markdown="span">
-  [![圖 8 與圖 9](https://assets.anoni.net/the-internet-coup/index-5-24-1.png)](https://assets.anoni.net/the-internet-coup/index-5-24-1.png)
+  [![兩款伺服器。左側是黑色的機架式伺服器，面板印著 TSG X SERIES 與 Nettrix。右側是銀色的 TSG X M2A192，上方是正面，標示 2U、192 核心 AMD Zen4 處理器、1.5 TB 記憶體，下方是背面，用橘框標出流量通道、叢集、服務功能鏈，以及規則與紀錄的連接埠](https://assets.anoni.net/the-internet-coup/index-5-24-1.png)](https://assets.anoni.net/the-internet-coup/index-5-24-1.png)
   <figcaption>圖 8 與圖 9：左側是中國伺服器製造商寧暢提供的硬體上的 TSG-X（圖 9），右側是 HP Enterprise 提供的白牌硬體上的 TSG-X（圖 8）。</figcaption>
 </figure>
 
@@ -154,7 +154,7 @@ Geedge 的軟體開發做法相當現代。TSG 使用 Geedge Networks 自行開�
 TSG-OS 也能執行在一般的通用硬體上，或以虛擬設備的形式運作，這點值得注意。例如在巴基斯坦的初期營運中，TSG-OS 部署在加拿大公司 Sandvine 的 ActiveLogic 硬體上，硬體是改作他用的舊設備。Sandvine 先前向埃及等威權政權提供深度封包檢測技術，因而受到外界檢視，也遭美國政府制裁。Sandvine 在 2024 年整頓業務做法、制裁隨後解除，Geedge Networks 可能從中看到商機，向受制裁影響的政權提供替代的作業系統與技術支援合約。Geedge 打進巴基斯坦市場，沿用 Sandvine 既有的硬體，協助巴基斯坦降低成本。[第 6 章](/library/interseclab-network-coup/chapter-6/)的巴基斯坦一節有更詳細的說明。
 
 <figure markdown="span">
-  [![圖 10](https://assets.anoni.net/the-internet-coup/index-5-25-1.png)](https://assets.anoni.net/the-internet-coup/index-5-25-1.png)
+  [![架構圖分成 PCAP、MSH、TWA 三欄。MSH 的中央管理系統是主要的一套，PCAP 有一套備援，兩邊互相同步。MSH 把規則下發到三座資料中心的 TSG-OS，每座各有 12 台 ActiveLogic，紀錄再送到各自的 TSG OLAP 伺服器。每座資料中心另有 OBS 控制伺服器與 Niagara 光纖旁路設備](https://assets.anoni.net/the-internet-coup/index-5-25-1.png)](https://assets.anoni.net/the-internet-coup/index-5-25-1.png)
   <figcaption>圖 10：外洩資料中與 Geedge 巴基斯坦部署相關的示意圖。PCAP、MSH 與 TWA 是部署 Geedge 系統的三座資料中心。圖中可以看到 TSG-OS 安裝在加拿大公司 Sandvine 的 ActiveLogic 硬體上。</figcaption>
 </figure>
 
@@ -169,7 +169,7 @@ MARSIO 是 Geedge Networks 在 Linux 使用者空間（userspace）實作的第�
 Ether Fabric 是網路封包代理器，用來在叢集架構裡連接多個 TSG 節點並平衡負載。Ether Fabric 依 IP 五元組（5-tuple，來源與目的地的 IP 位址、連接埠，加上傳輸協定）的雜湊值，把受監控的流量分配到各個節點，可以用主動（串接，in-line）或被動（鏡像，mirrored）的方式部署。這樣的負載平衡方式，讓同一條連線的封包永遠送到同一個 TSG 節點，避免腦裂（split-brain，同一條連線分散到不同節點，各節點掌握的狀態互相矛盾）問題。除了平衡負載，Ether Fabric 也能挑出特定的網路流，導向特定節點。Ether Fabric 是 Geedge Networks 自行設計的專用硬體產品，據我們所知，也是 Geedge 產品線中唯一不採用市售白牌硬體的產品。
 
 <figure markdown="span">
-  [![圖 11](https://assets.anoni.net/the-internet-coup/index-5-26-1.png)](https://assets.anoni.net/the-internet-coup/index-5-26-1.png)
+  [![黑色的機架式機箱正面，上方的散熱網印著 GEEDGE networks 與 Ether Fabric。中間是六個裝了空白面板的橫向插槽，最下方的插槽裝著一片有 12 個光纖埠的模組，兩側是把手、狀態燈說明與警告標籤](https://assets.anoni.net/the-internet-coup/index-5-26-1.png)](https://assets.anoni.net/the-internet-coup/index-5-26-1.png)
   <figcaption>圖 11：Ether Fabric 硬體的照片。Ether Fabric 是 Geedge Networks 唯一的專用硬體，從照片可以看到先進電信運算架構（AdvancedTCA，ATCA）規格的外觀。</figcaption>
 </figure>
 
@@ -184,7 +184,7 @@ P4 程式語言與目標硬體無關（target-independence），所以 Barefoot 
 Network Zodiac（Nezha，哪吒）是 Geedge Networks 開發的全網資產管理與監控方案[^17]。Network Zodiac 似乎以 Grafana 為範本，Grafana 是許多企業使用的熱門開源分析與監控平台。Network Zodiac 和 Grafana 一樣，讓組織能以視覺化的方式即時掌握網路的效能、使用情況與錯誤。不過 Grafana 主要分析的是軟體應用程式，Network Zodiac 則把功能延伸到分析網路硬體設備的效能[^18]。Network Zodiac 能監控的設備數量也多得多。客戶可以用這項產品診斷整個網路的問題。Network Zodiac 採用分散式的監控架構，由名為「NZ-TALON」的軟體代理程式從每個節點（個別的硬體設備）蒐集資料，再把所有指標彙整到政府客戶或 ISP 營運的資料中心。資料接著傳送到全域的 NZ-Agent 執行個體長期保存，客戶可以在 Network Zodiac 的網頁介面查詢這個全域執行個體，取得並以視覺化方式呈現彙整後的效能指標。
 
 <figure markdown="span">
-  [![圖 12](https://assets.anoni.net/the-internet-coup/index-5-28-1.png)](https://assets.anoni.net/the-internet-coup/index-5-28-1.png)
+  [![Network Zodiac 的總覽畫面。上排的數字是 32 座資料中心、786 項資產、32 個模組、21 個專案、211 個端點。中間左側是 Kafka、Flink、Spark、HBase 等服務的拓樸圖，右側的地圖在中國華北標出七個點，一個紅色、其餘綠色。下排是記憶體告警清單、以六角形顯示的資產告警與資產狀態圓環圖](https://assets.anoni.net/the-internet-coup/index-5-28-1.png)](https://assets.anoni.net/the-internet-coup/index-5-28-1.png)
   <figcaption>圖 12：從 Geedge Networks 資料集擷取的 Network Zodiac 儀表板截圖，顯示受監控設備的地圖，以及每座資料中心裡的設備狀態。</figcaption>
 </figure>
 
