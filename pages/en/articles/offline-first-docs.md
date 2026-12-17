@@ -129,7 +129,7 @@ Passphrase mode requires no key management, and its strength is exactly the stre
 
 After encrypting, the page decrypts its own output with the same key and compares before offering the download. The libraries doing the encryption sit on the site unmodified, not one line changed, so anyone who wants to check can compare them byte for byte against the upstream release. Modifying them would remove that comparison, leaving a reader with nothing but our word for it.
 
-PGP stays where it fits. [Sending Us Sensitive Material](/join/upload-sensitive/) uses PGP, because that process needs a long-lived identity and has to work with the mail ecosystem. Mail and identity use PGP, files and backups use age.
+The community publishes a PGP key for its mailbox `whisper@anoni.net` on the [Stay informed](/contact/#pgp) page, so you can encrypt mail you send us. Thunderbird and Proton Mail both have PGP built in and can use the key directly. The key also gives the community a long-lived identity across correspondence. To hand files to the community, follow [Sending Us Sensitive Material](/join/upload-sensitive/) and upload them through the community's self-hosted Send, which encrypts each file in your browser before uploading. The split is PGP for mail and identity, Send for files you hand to the community, and age for files and backups you keep.
 
 ## Prototype Status
 
