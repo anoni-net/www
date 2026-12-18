@@ -61,11 +61,10 @@ The structure stays flat. New articles go into an existing section:
 | `tools/` | Specific tools, comparisons, and hardening guidance |
 | `scenarios/` | Situations and roles, and what they change |
 | `regional/` | Regional observation and local regulatory context across the Sinophone Asia-Pacific |
-| `blog/` | Translations of outside articles, technical analysis, measurement reports and updates about the docs site |
 
 The English site uses `regional/` where the Chinese site uses `taiwan/`. An English reader who sees `taiwan/` assumes a site about Taiwan, while the content spans several jurisdictions with Taiwan as the anchor point.
 
-Pages and announcements about the community itself are not on the docs site. About, how to take part, community services, events and community updates live on [anoni.net](/), with the source in [`anoni-net/www`](https://github.com/anoni-net/www). Community announcements such as events, project launches and progress reports go in that repository's `updates/` directory. Since 2026-10, the guides to running Tor relays, bridges and onion services, and to reading OONI measurement data, are written for technical readers who already know Tor and also live on anoni.net.
+Pages and announcements about the community itself are not on the docs site. About, how to take part, community services, events and community updates live on [anoni.net](/), with the source in [`anoni-net/www`](https://github.com/anoni-net/www). Community announcements such as events, project launches and progress reports go in that repository's `updates/` directory. Since 2026-10, the guides to running Tor relays, bridges and onion services, and to reading OONI measurement data, are written for technical readers who already know Tor and also live on anoni.net. The docs site's blog was taken down in 2026-12: its posts moved to the community homepage or were folded into handbook pages, and the old URLs redirect to the new locations.
 
 Full Traditional Chinese translations of long external documents, such as research reports and guidance from standards bodies, are not on the docs site either. Since 2026-11 they live in [Translated Reports and Guidance](/library/) on the community homepage, with the source in `pages/zh-TW/library/` of `anoni-net/www`.
 
@@ -88,7 +87,7 @@ A redirect handles a URL that disappears. It does nothing for the case where a p
 When you split a page, or move a section from one page to another, search the site for links to the source page in the same PR and repoint the ones whose text refers to what moved. Two things to know about this check:
 
 - **Neither strict build nor the style linter catches it**: Both target files exist and both links resolve, so the failure is in what the link means rather than whether it works. Only reading the link text against the destination finds it.
-- **Dated blog posts count**: A post that was accurate when published keeps its text, and a button in it is a functional entry point rather than part of the record. Repointing the button does not alter what the post said at the time, and leaving it broken means a reader following it lands somewhere that no longer holds what they were promised.
+- **Dated posts count**: A post that was accurate when published keeps its text, and a button in it is a functional entry point rather than part of the record. Repointing the button does not alter what the post said at the time, and leaving it broken means a reader following it lands somewhere that no longer holds what they were promised.
 
 This came up in August 2026: a May 2025 split moved the workshop recruitment content into its own page, and two earlier posts kept pointing at the original, where the material no longer was.
 
@@ -116,7 +115,6 @@ Internal links use relative paths, not absolute `/docs/en/...` paths:
 
 - Same directory: `./other-file.md`
 - Across directories: `../basics/anonymity-vs-privacy.md`
-- Across depths: `../../blog/posts/keeping-the-doors-open.md`
 
 Link text describes the destination. Do not paste a bare URL into the body or use the URL itself as the link text: write `see the [community tools page](https://anoni.net/en/services/){target="_blank"}`.
 
@@ -144,7 +142,6 @@ icon: material/shield-account-outline
 - `description` feeds search-result snippets and social cards. Write it as one complete sentence about what the reader gets from the page, not a restatement of the title.
 - `icon` is usually a `material/` icon, occasionally `fontawesome-solid-` or `fontawesome-brands-`.
 - The H1 follows the front matter directly as `# :material-icon-name: Title`, normally with the same icon as the `icon` field.
-- Blog posts also need `date`, `slug`, `categories`, and `authors`.
 - To change a page's social card title, description, or background, see "Social cards" in the [docs visual guide](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md).
 
 ### Footnotes
@@ -171,7 +168,6 @@ The site-wide `Organization` JSON-LD lives in `docs/overrides/main.html`. Do not
 
 ### Branch naming
 
-- `blog/<short-slug>` for blog posts (`blog/throttle-drill-results`)
 - `feat/<short-slug>` for new features, new sections, writing rules, and substantial rewrites of existing pages (`feat/title-colon-rule`)
 - `fix/<short-slug>` for bugs, styling, and small corrections (`fix/table-width`)
 
@@ -258,7 +254,7 @@ Three roles before writing:
 
 - **Topic scout**: scans a given period (the past two weeks by default) for new events in anonymity tools, digital identity and eID, surveillance and censorship legislation, censorship measurement, payment privacy, whistleblowing and leak platforms, and digital rights in Taiwan and the Asia-Pacific, and drops hype, plain product launches, and unrelated items. For each candidate it reports the event in one line, the date, a primary-source link, why the community should cover it, any Taiwan or Asia-Pacific angle, and how time-sensitive it is, ranked by how worth writing it is, six at most. It does not write the article or choose the angle.
 - **Angle adviser**: proposes three or four angles on one topic, saying for each what it approaches from, what the community can add, and whether there is a Taiwan or Asia-Pacific hook, in a suggested order. It offers options only; it does not decide for the author or start writing.
-- **Research**: once a topic is chosen, gathers primary sources (official announcements, original documents, authoritative reporting) with links and publication dates, scans `docs/zh-TW/blog/posts/` for existing articles worth cross-linking with their relative paths, and marks the claims that will need a citation. If the site already has a very similar article, it says so. It does not write the article or choose the angle.
+- **Research**: once a topic is chosen, gathers primary sources (official announcements, original documents, authoritative reporting) with links and publication dates, scans the docs site's handbook pages and the community homepage's `pages/zh-TW/articles/` for existing articles worth cross-linking with their relative paths, and marks the claims that will need a citation. If the site already has a very similar article, it says so. It does not write the article or choose the angle.
 
 Four roles for review:
 
