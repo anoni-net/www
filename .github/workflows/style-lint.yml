@@ -7,38 +7,44 @@
 #
 # linter 跳過 front matter，標題與 description 由 tools/front_matter_text.py 抽成
 # Markdown 再掃，同樣只抽這次改到的欄位。
+#
+# 這個檢查在 main 的分支保護裡設成必過，所以不用 paths 過濾：沒有執行的必過檢查會讓
+# PR 一直停在等待狀態。每個 PR 都執行，沒改到頁面時在第一步就結束。
 name: style-lint
 
 on:
   pull_request:
-    paths:
-      - "pages/**/*.md"
-      - "updates/**/*.md"
-      - "tools/front_matter_text.py"
-      - ".github/workflows/style-lint.yml"
 
 permissions:
   contents: read
 
 jobs:
-  lint:
+  style-lint:
     runs-on: ubuntu-latest
+    env:
+      BASE: origin/${{ github.base_ref }}
     steps:
       - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
         with:
           fetch-depth: 0
-      - uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6
-      - run: uv sync
-      - name: 寫作風格
-        env:
-          BASE: origin/${{ github.base_ref }}
+      - name: 變更的頁面
+        id: changed
         run: |
-          mapfile -t files < <(git diff --name-only --diff-filter=AM "$BASE"...HEAD -- 'pages/**/*.md' 'updates/**/*.md')
-          if [ ${#files[@]} -eq 0 ]; then
+          git diff --name-only --diff-filter=AM "$BASE"...HEAD -- 'pages/**/*.md' 'updates/**/*.md' > "$RUNNER_TEMP/files.txt"
+          if [ -s "$RUNNER_TEMP/files.txt" ]; then
+            echo "any=true" >> "$GITHUB_OUTPUT"
+            sed 's/^/  /' "$RUNNER_TEMP/files.txt"
+          else
             echo "沒有變更的頁面"
-            exit 0
           fi
-          printf '  %s\n' "${files[@]}"
+      - if: steps.changed.outputs.any == 'true'
+        uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6
+      - if: steps.changed.outputs.any == 'true'
+        run: uv sync
+      - name: 寫作風格
+        if: steps.changed.outputs.any == 'true'
+        run: |
+          mapfile -t files < "$RUNNER_TEMP/files.txt"
           curl -fsSL https://raw.githubusercontent.com/anoni-net/docs/main/tools/docs_style_lint.py -o "$RUNNER_TEMP/docs_style_lint.py"
           # 路徑要給完整路徑，linter 依路徑裡的語系選規則集
           paths=()
