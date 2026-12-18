@@ -32,7 +32,7 @@ python3 tools/docs_style_lint.py README.md CONTRIBUTING.md
 
 `NOTICE` 没有 `.md` 扩展名，linter 只收 `.md` 与 `.js`，那一份要人工看。
 
-有一组规则明文豁免既有内容，目前只有写作风格规范「标题句构」的 `title-colon`。CI 传 `--changed-since <base>`，让这组规则只在这个 PR 真的动过的行上报。本机想看整个文件的全貌就不要带那个旗标：
+有一组规则只报作者动过的行，目前只有写作风格规范「标题句构」的 `title-colon`，因为改标题会换掉小标的锚点。CI 传 `--changed-since <base>`，让这组规则只在这个 PR 真的动过的行上报。本机想看整个文件的全貌就不要带那个旗标：
 
 ```bash
 python3 tools/docs_style_lint.py --changed-since origin/main docs/en/tools/vpn-guide.md

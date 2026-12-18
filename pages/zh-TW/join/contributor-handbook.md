@@ -32,7 +32,7 @@ python3 tools/docs_style_lint.py README.md CONTRIBUTING.md
 
 `NOTICE` 沒有 `.md` 副檔名，linter 只收 `.md` 與 `.js`，那一份要人工看。
 
-有一組規則明文豁免既有內容，目前只有寫作風格規範「標題句構」的 `title-colon`。CI 傳 `--changed-since <base>`，讓這組規則只在本次 PR 實際修改的行上報。本機想看整個檔案的全貌就不要帶那個旗標：
+有一組規則只報作者動過的行，目前只有寫作風格規範「標題句構」的 `title-colon`，因為改標題會換掉小標的錨點。CI 傳 `--changed-since <base>`，讓這組規則只在本次 PR 實際修改的行上報。本機想看整個檔案的全貌就不要帶那個旗標：
 
 ```bash
 python3 tools/docs_style_lint.py --changed-since origin/main docs/en/tools/vpn-guide.md
@@ -221,7 +221,7 @@ zh-TW 是 single source of truth，zh-CN 與 en 從 zh-TW 同步。詳細流程�
 - zh-CN 用工具輔助初翻 + 人工調整詞彙差異（用語、慣用詞）
 - en 需要更多人工，因為文化脈絡轉換比語系翻譯費時
 - zh-CN 與 en 的翻譯不必同步上線，依社群人力滾動處理
-- 外部文章（Tor Project、OONI、EFF 等部落格）的要點如何併進手冊頁，見[中文化與文件翻譯](/join/i18n/)的「翻譯外部文章到 blog」一節（部落格 2026 年 12 月起不再新增）
+- 外部文章（Tor Project、OONI、EFF 等部落格）的要點如何併進手冊頁，見[中文化與文件翻譯](/join/i18n/)的「外部文章的處理方式」一節
 - 校對時要抓「翻漏」，也就是 zh-TW 具名的國家、公司、機構、法條、數字在譯文被換成上位詞。判準與檢查方式見 [校對時要抓的是翻漏](/join/i18n/#校對時要抓的是翻漏)
 
 ## AI 協作

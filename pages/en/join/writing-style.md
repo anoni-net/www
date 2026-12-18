@@ -28,7 +28,7 @@ Rule documents quote the patterns they ban, so the linter exempts this page and 
 
 Traditional Chinese (`docs/zh-TW`) is the source of truth for the site, and its style rules cover Chinese punctuation, classifier repetition, register, and translated terminology. Those rules do not transfer, and several are actively wrong when applied to English. Em dashes, for example, are banned in Chinese body text and are ordinary English typography.
 
-What follows is the English rule set. If you are writing or reviewing Chinese, use the [Chinese writing style guide](https://anoni.net/join/writing-style/) (in Chinese) instead, which is the authority for `zh-TW` and `zh-CN`. Since 2026-08 the automated style linter in CI also covers `docs/en`, though only three of the English rules are mechanised so far (`bold-lead-sentence`, `title-colon`, `machine-field`). The rest of the English rules below rest on human review.
+What follows is the English rule set. If you are writing or reviewing Chinese, use the [Chinese writing style guide](https://anoni.net/join/writing-style/) (in Chinese) instead, which is the authority for `zh-TW` and `zh-CN`. Since 2026-08 the automated style linter in CI also covers `docs/en`, though only a few of the English rules are mechanised so far: `bold-lead-sentence`, `title-colon`, `machine-field`, and `ai-opener`, plus `anoni-link-new-tab` for links from the docs site to other anoni.net sites. The rest of the English rules below rest on human review.
 
 ## Voice and positioning
 

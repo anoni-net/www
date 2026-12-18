@@ -32,7 +32,7 @@ python3 tools/docs_style_lint.py README.md CONTRIBUTING.md
 
 `NOTICE` has no `.md` extension and the linter only accepts `.md` and `.js`, so that one needs a human read.
 
-One group of rules is explicitly grandfathered for existing content; right now that is only `title-colon` from "Headings" in the writing style. CI passes `--changed-since <base>` so those rules are reported only on lines the pull request actually touched. Leave the flag off locally to see the whole file:
+One group of rules is reported only on lines the author touched, since rewriting a heading changes its anchor. Right now that is only `title-colon` from "Headings" in the writing style. CI passes `--changed-since <base>` so those rules are reported only on lines the pull request actually touched. Leave the flag off locally to see the whole file:
 
 ```bash
 python3 tools/docs_style_lint.py --changed-since origin/main docs/en/tools/vpn-guide.md
