@@ -275,6 +275,8 @@ SVG 的畫布照手機的寬度設計，約 360 單位寬，桌機用 `max-width
 
 [寫作風格規範](https://anoni.net/join/writing-style/)是本站的一頁，原始檔在 `pages/<語系>/join/writing-style.md`。社群首頁、文件站、新聞導讀與各 repo 的說明文件共用這一份。可以機器判斷的規則寫在 `anoni-net/docs` 的 `tools/docs_style_lint.py`，改規則時兩邊一起改。
 
+PR 改到 `pages/` 或 `updates/` 的 Markdown 時，`style-lint` 這支 CI 會取用文件站 main 上的 linter，只掃變更的檔案。error 會擋下 PR，warn 只標註。標題與 description 寫在 front matter，linter 本身跳過那一段，由 `tools/front_matter_text.py` 抽出這次改到的欄位再掃。標題的冒號句構只報作者動過的行，改標題會換掉錨點，既有的冒號標題留到動到那一行時再改。本機的執行方式寫在寫作風格規範的「套用範圍」。
+
 ## 授權
 
 程式碼與頁面內容分開授權：
@@ -565,6 +567,8 @@ The ring of the round icon in front of lists and cards says which kind of work t
 ## Writing style
 
 The [writing style guide](https://anoni.net/en/join/writing-style/) is a page on this site, with its source in `pages/<locale>/join/writing-style.md`. The community site, the docs site, News and every repository's documentation share it. The rules that can be checked mechanically live in `tools/docs_style_lint.py` in `anoni-net/docs`; when a rule changes, update both.
+
+When a pull request touches Markdown under `pages/` or `updates/`, the `style-lint` workflow fetches the linter from the docs site's main branch and checks only the changed files. Errors fail the check; warnings are annotations. Titles and descriptions live in front matter, which the linter skips, so `tools/front_matter_text.py` extracts the fields changed in the pull request for it to check. Colon-style headings are reported only on lines the author touched, since rewriting a heading changes its anchor.
 
 ## License
 

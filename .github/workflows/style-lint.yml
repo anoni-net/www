@@ -1,0 +1,56 @@
+# 寫作風格檢查。規則寫在本站的寫作風格規範（pages/<語系>/join/writing-style.md），
+# 檢查工具直接取用文件站 main 上的 tools/docs_style_lint.py，跟文件站與新聞導讀同一份。
+#
+# 只掃這個 PR 變更到的頁面與社群動態。error 級規則（破折號、分號、不是…而是、並列
+# 引號等）讓 job 變紅，warn 級只標 annotation。title-colon 帶 --changed-since，只報
+# 作者動過的行，改標題會換掉錨點，既有的冒號標題留到動到那一行時再改。
+#
+# linter 跳過 front matter，標題與 description 由 tools/front_matter_text.py 抽成
+# Markdown 再掃，同樣只抽這次改到的欄位。
+#
+# 這個檢查在 main 的分支保護裡設成必過，所以不用 paths 過濾：沒有執行的必過檢查會讓
+# PR 一直停在等待狀態。每個 PR 都執行，沒改到頁面時在第一步就結束。
+name: style-lint
+
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  style-lint:
+    runs-on: ubuntu-latest
+    env:
+      BASE: origin/${{ github.base_ref }}
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262  # v4
+        with:
+          fetch-depth: 0
+      - name: 變更的頁面
+        id: changed
+        run: |
+          git diff --name-only --diff-filter=AM "$BASE"...HEAD -- 'pages/**/*.md' 'updates/**/*.md' > "$RUNNER_TEMP/files.txt"
+          if [ -s "$RUNNER_TEMP/files.txt" ]; then
+            echo "any=true" >> "$GITHUB_OUTPUT"
+            sed 's/^/  /' "$RUNNER_TEMP/files.txt"
+          else
+            echo "沒有變更的頁面"
+          fi
+      - if: steps.changed.outputs.any == 'true'
+        uses: astral-sh/setup-uv@d0cc045d04ccac9d8b7881df0226f9e82c39688e  # v6
+      - if: steps.changed.outputs.any == 'true'
+        run: uv sync
+      - name: 寫作風格
+        if: steps.changed.outputs.any == 'true'
+        run: |
+          mapfile -t files < "$RUNNER_TEMP/files.txt"
+          curl -fsSL https://raw.githubusercontent.com/anoni-net/docs/main/tools/docs_style_lint.py -o "$RUNNER_TEMP/docs_style_lint.py"
+          # 路徑要給完整路徑，linter 依路徑裡的語系選規則集
+          paths=()
+          for f in "${files[@]}"; do paths+=("$GITHUB_WORKSPACE/$f"); done
+          uv run tools/front_matter_text.py "$BASE" "$RUNNER_TEMP/front-matter" "${files[@]}"
+          if [ -d "$RUNNER_TEMP/front-matter" ]; then
+            while IFS= read -r f; do paths+=("$f"); done < <(find "$RUNNER_TEMP/front-matter" -name '*.md')
+          fi
+          python3 "$RUNNER_TEMP/docs_style_lint.py" --format github --changed-since "$BASE" "${paths[@]}"
