@@ -21,14 +21,14 @@ The mechanically checkable rules are implemented as a linter, `tools/docs_style_
 python3 tools/docs_style_lint.py /path/to/www/pages/en/about.md
 ```
 
-Rule documents quote the patterns they ban, so the linter exempts this page and the docs contributor handbook by filename. The docs site's CI triggers, and the flag that limits some rules to changed lines, are described in the handbook's "Writing style" section.
+Rule documents quote the patterns they ban, so the linter exempts this page and the contributor handbook by filename. The docs site's CI triggers, and the flag that limits some rules to changed lines, are described in the handbook's "Writing style" section.
 
 
 ## English and Chinese have separate rule sets
 
 Traditional Chinese (`docs/zh-TW`) is the source of truth for the site, and its style rules cover Chinese punctuation, classifier repetition, register, and translated terminology. Those rules do not transfer, and several are actively wrong when applied to English. Em dashes, for example, are banned in Chinese body text and are ordinary English typography.
 
-What follows is the English rule set. If you are writing or reviewing Chinese, use the [Chinese writing style guide](https://anoni.net/join/writing-style/) (in Chinese) instead, which is the authority for `zh-TW` and `zh-CN`. Since 2026-08 the automated style linter in CI also covers `docs/en`, though only three of the English rules are mechanised so far (`bold-lead-sentence`, `title-colon`, `machine-field`). The rest of the English rules below rest on human review.
+What follows is the English rule set. If you are writing or reviewing Chinese, use the [Chinese writing style guide](https://anoni.net/join/writing-style/) (in Chinese) instead, which is the authority for `zh-TW` and `zh-CN`. Since 2026-08 the automated style linter in CI also covers `docs/en`, though only a few of the English rules are mechanised so far: `bold-lead-sentence`, `title-colon`, `machine-field`, and `ai-opener`, plus `anoni-link-new-tab` for links from the docs site to other anoni.net sites. The rest of the English rules below rest on human review.
 
 ## Voice and positioning
 
@@ -59,7 +59,6 @@ The English site is written for international peers, researchers, journalists, a
     - <i data-icon="check"></i> `The five utility groups`
 - This applies to article titles and to section headings at every level.
 - Keep an external source's original title as-is when the link text quotes it.
-- Existing posts on the docs site's blog do not need retrofitting. Apply this to new articles and substantial rewrites, and to every other page, including the docs site's guides, tools, and scenarios and any content moved to another site.
 
 ## Paragraph voice
 

@@ -32,7 +32,7 @@ python3 tools/docs_style_lint.py README.md CONTRIBUTING.md
 
 `NOTICE` 没有 `.md` 扩展名，linter 只收 `.md` 与 `.js`，那一份要人工看。
 
-有一组规则明文豁免既有内容，目前只有写作风格规范「标题句构」的 `title-colon`。CI 传 `--changed-since <base>`，让这组规则只在这个 PR 真的动过的行上报。本机想看整个文件的全貌就不要带那个旗标：
+有一组规则只报作者动过的行，目前只有写作风格规范「标题句构」的 `title-colon`，因为改标题会换掉小标的锚点。CI 传 `--changed-since <base>`，让这组规则只在这个 PR 真的动过的行上报。本机想看整个文件的全貌就不要带那个旗标：
 
 ```bash
 python3 tools/docs_style_lint.py --changed-since origin/main docs/en/tools/vpn-guide.md
@@ -61,7 +61,7 @@ python3 tools/docs_style_lint.py --changed-since origin/main docs/en/tools/vpn-g
 | `scenarios/` | 场景层，特定角色或情境的应用 |
 | `taiwan/` | 在地脉络，台湾的法规、观测、研究 |
 
-社区本身的页面与公告不放在文档站。关于我们、参与方式、自架服务、活动与社区动态在 [anoni.net](/)，源代码是 [`anoni-net/www`](https://github.com/anoni-net/www)，活动公告、项目上线、工作进度这类社区公告发在该 repo 的 `updates/`。架设 Tor 中继节点、网桥与 onion 服务的指南，以及读懂 OONI 观测数据的方法，写给已经熟悉 Tor 的技术读者，2026-10 起也放在 anoni.net。文档站的 `blog/` 放外部文章的翻译、技术分析、观测报告与文档站自己的更新回顾。
+社区本身的页面与公告不放在文档站。关于我们、参与方式、自架服务、活动与社区动态在 [anoni.net](/)，源代码是 [`anoni-net/www`](https://github.com/anoni-net/www)，活动公告、项目上线、工作进度这类社区公告发在该 repo 的 `updates/`。架设 Tor 中继节点、网桥与 onion 服务的指南，以及读懂 OONI 观测数据的方法，写给已经熟悉 Tor 的技术读者，2026-10 起也放在 anoni.net。文档站原本的博客在 2026-12 下架，旧文搬到社区首页或并入手册页，原网址转址到新位置。
 
 外部长篇文件（研究报告、标准机构的指引）的正体中文全文译本也不放在文档站，2026-11 起收在社区首页的[报告与指引中译](/library/)，源文件在 `anoni-net/www` 的 `pages/zh-TW/library/`。
 
@@ -82,7 +82,7 @@ redirect 管不到内容搬移。页面留着、只有其中一段被拆到新�
 
 - 拆页或把段落搬到别页时，在同一个 PR 内搜索站内指向来源页的链接，把文案提到搬走内容的那几条重新指向新页。
 - strict build 与 `docs-style-lint` 都抓不到这种错。两个目标文件都存在，错的是链接语意而非能不能连，只有读按钮文案对照目的地才找得到。
-- 已发布的 blog 文也算在内。按钮是功能性入口，读者点它是要找那份内容，重新指向不等于改写文章当时的记述。
+- 已发布、有日期的文章也算在内。按钮是功能性入口，读者点它是要找那份内容，重新指向不等于改写文章当时的记述。
 
 实例：2025-05 把工作坊页拆成两页时，`event-workshop-2025.md` 留下活动资讯，招募与筹备内容搬到 `event-workshop-2025-prepare.md`。两篇 2025-04 的贴文有「查看工作坊招募页面说明」与「了解筹备事项」两个按钮仍指向活动页，到 2026-08 才被发现。
 
@@ -109,7 +109,6 @@ redirect 管不到内容搬移。页面留着、只有其中一段被拆到新�
 
 - 同一目录：`./other-file.md` 或直接 `other-file.md`
 - 跨目录：`../basics/anonymity-vs-privacy.md`
-- 跨深度：`../../blog/posts/keeping-the-doors-open.md`
 
 文章末尾建议放「接下来」、「相关阅读」之类的小节，链接到 2–4 篇相关文章。概念、工具、场景之间的横向链接比单向引用更有用。
 

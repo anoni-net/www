@@ -32,7 +32,7 @@ python3 tools/docs_style_lint.py README.md CONTRIBUTING.md
 
 `NOTICE` 沒有 `.md` 副檔名，linter 只收 `.md` 與 `.js`，那一份要人工看。
 
-有一組規則明文豁免既有內容，目前只有寫作風格規範「標題句構」的 `title-colon`。CI 傳 `--changed-since <base>`，讓這組規則只在本次 PR 實際修改的行上報。本機想看整個檔案的全貌就不要帶那個旗標：
+有一組規則只報作者動過的行，目前只有寫作風格規範「標題句構」的 `title-colon`，因為改標題會換掉小標的錨點。CI 傳 `--changed-since <base>`，讓這組規則只在本次 PR 實際修改的行上報。本機想看整個檔案的全貌就不要帶那個旗標：
 
 ```bash
 python3 tools/docs_style_lint.py --changed-since origin/main docs/en/tools/vpn-guide.md
@@ -62,7 +62,7 @@ python3 tools/docs_style_lint.py --changed-since origin/main docs/en/tools/vpn-g
 | `scenarios/` | 場景層，特定角色或情境的應用 |
 | `taiwan/` | 在地脈絡，台灣的法規、觀測、研究 |
 
-社群本身的頁面與公告不放在文件站。關於我們、參與方式、自架服務、活動與社群動態在 [anoni.net](/)，原始碼是 [`anoni-net/www`](https://github.com/anoni-net/www)，活動公告、專案上線、工作進度這類社群公告發在該 repo 的 `updates/`。架設 Tor 中繼節點、橋接與 onion 服務的指南，以及讀懂 OONI 觀測資料的方法，寫給已經熟悉 Tor 的技術讀者，2026-10 起也放在 anoni.net。文件站的 `blog/` 放外部文章的翻譯、技術分析、觀測報告與文件站自己的更新回顧。
+社群本身的頁面與公告不放在文件站。關於我們、參與方式、自架服務、活動與社群動態在 [anoni.net](/)，原始碼是 [`anoni-net/www`](https://github.com/anoni-net/www)，活動公告、專案上線、工作進度這類社群公告發在該 repo 的 `updates/`。架設 Tor 中繼節點、橋接與 onion 服務的指南，以及讀懂 OONI 觀測資料的方法，寫給已經熟悉 Tor 的技術讀者，2026-10 起也放在 anoni.net。文件站原本的部落格在 2026-12 下架，舊文搬到社群首頁或併進手冊頁，原網址轉址到新位置。
 
 外部長篇文件（研究報告、標準機構的指引）的正體中文全文譯本也不放在文件站，2026-11 起收在社群首頁的[報告與指引中譯](/library/)，原始檔在 `anoni-net/www` 的 `pages/zh-TW/library/`。
 
@@ -83,7 +83,7 @@ redirect 管不到內容搬移。頁面留著、只有其中一段被拆到新�
 
 - 拆頁或把段落搬到別頁時，在同一個 PR 內搜尋站內指向來源頁的連結，把文案提到搬走內容的那幾條重新指向新頁。
 - strict build 與 `docs-style-lint` 都抓不到這種錯。兩個目標檔都存在，錯的是連結語意而非能不能連，只有讀按鈕文案對照目的地才找得到。
-- 已發布的 blog 文也算在內。按鈕是功能性入口，讀者點它是要找那份內容，重新指向不等於改寫文章當時的記述。
+- 已發布、有日期的文章也算在內。按鈕是功能性入口，讀者點它是要找那份內容，重新指向不等於改寫文章當時的記述。
 
 實例：2025-05 把工作坊頁拆成兩頁時，`event-workshop-2025.md` 留下活動資訊，招募與籌備內容搬到 `event-workshop-2025-prepare.md`。兩篇 2025-04 的貼文有「查看工作坊招募頁面說明」與「瞭解籌備事項」兩個按鈕仍指向活動頁，到 2026-08 才被發現。
 
@@ -110,7 +110,6 @@ redirect 管不到內容搬移。頁面留著、只有其中一段被拆到新�
 
 - 同一目錄：`./other-file.md` 或直接 `other-file.md`
 - 跨目錄：`../basics/anonymity-vs-privacy.md`
-- 跨深度：`../../blog/posts/keeping-the-doors-open.md`
 
 正文的連結用描述性的文字，不直接露出網址，也不拿網址當連結文字。例：`詳見[社群工具頁](https://anoni.net/services/){target="_blank"}`。
 
@@ -138,7 +137,6 @@ icon: material/shield-account-outline
 - `description` 會用在搜尋結果的摘要與社群分享卡。寫成一句完整的句子，交代這一頁對讀者有什麼用，不要只重述標題
 - `icon` 以 `material/` 為主，少數情境用 `fontawesome-solid-`、`fontawesome-brands-`
 - front matter 之後緊接 H1，寫成 `# :material-icon-name: 標題`，圖示通常與 `icon` 欄位相同
-- blog 文章另外要有 `date`、`slug`、`categories`、`authors`
 - 社群分享卡要換標題、描述或底圖時，見[文件站的視覺規範](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md)的「社群分享卡」一節
 
 ### 註腳
@@ -165,7 +163,6 @@ icon: material/shield-account-outline
 
 ### Branch 命名
 
-- `blog/<short-slug>` 處理 blog 文章（例：`blog/throttle-drill-results`）
 - `feat/<short-slug>` 處理新功能、新分類、寫作規範，以及既有文件的大幅改寫（例：`feat/title-colon-rule`）
 - `fix/<short-slug>` 處理 bug、樣式與小幅修正（例：`fix/table-width`）
 
@@ -224,7 +221,7 @@ zh-TW 是 single source of truth，zh-CN 與 en 從 zh-TW 同步。詳細流程�
 - zh-CN 用工具輔助初翻 + 人工調整詞彙差異（用語、慣用詞）
 - en 需要更多人工，因為文化脈絡轉換比語系翻譯費時
 - zh-CN 與 en 的翻譯不必同步上線，依社群人力滾動處理
-- 外部文章（Tor Project、OONI、EFF 等部落格）的要點如何併進手冊頁，見[中文化與文件翻譯](/join/i18n/)的「翻譯外部文章到 blog」一節（部落格 2026 年 12 月起不再新增）
+- 外部文章（Tor Project、OONI、EFF 等部落格）的要點如何併進手冊頁，見[中文化與文件翻譯](/join/i18n/)的「外部文章的處理方式」一節
 - 校對時要抓「翻漏」，也就是 zh-TW 具名的國家、公司、機構、法條、數字在譯文被換成上位詞。判準與檢查方式見 [校對時要抓的是翻漏](/join/i18n/#校對時要抓的是翻漏)
 
 ## AI 協作
@@ -249,7 +246,7 @@ AI 產出與人工撰寫走同一套流程：執行 `docs_style_lint.py`、照 P
 
 - **選題雷達**：掃指定期間（預設近兩週）匿名網路工具、數位身分與 eID、監控與審查立法、審查量測、支付隱私、吹哨與洩密平台、台灣與 APAC 數位人權的新事件，篩掉炒作、純產品發布與無關的題目。每則候選回報一句話的事件、日期、一手來源連結、跟社群的關聯、有沒有台灣或 APAC 的角度、時效，依值得寫的程度排序，最多六則。不寫文章，也不決定切角
 - **切角顧問**：針對一個題目提出三到四個切角，說明每個切角從哪個面向切入、社群能補什麼觀點、有沒有台灣或 APAC 的在地連結，並排出建議順序。只給選項，不替作者決定，也不動筆
-- **資料蒐集**：題目選定後，蒐集一手來源（官方公告、原始文件、權威報導）並附連結與發布日期，掃 `docs/zh-TW/blog/posts/` 列出該交叉連結的既有文章與相對路徑，標出之後寫進文章時要附出處的宣稱。站內已有很接近的文章時直接指出。不寫文章，也不決定切角
+- **資料蒐集**：題目選定後，蒐集一手來源（官方公告、原始文件、權威報導）並附連結與發布日期，掃文件站的手冊頁與社群首頁的 `pages/zh-TW/articles/`，列出該交叉連結的既有文章與相對路徑，標出之後寫進文章時要附出處的宣稱。站內已有很接近的文章時直接指出。不寫文章，也不決定切角
 
 審稿的四個角色：
 
