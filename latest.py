@@ -1,6 +1,6 @@
-"""專案卡片上的「最新內容」：文件站與新聞導讀最近發布的幾篇。
+"""專案卡片上的「最新內容」：新聞導讀最近發布的幾篇。
 
-建置時讀兩個網站各語系的 RSS，只留標題、網址與日期，寫進 .cache/latest/<網站>-<語系>.json。
+建置時讀各語系的 RSS，只留標題、網址與日期，寫進 .cache/latest/<網站>-<語系>.json。
 新聞導讀每天都有新稿，一小時內的建置直接用快取（m6 每小時重建一次）。讀取失敗時退回舊的快取，
 連快取都沒有就不列最新內容，卡片照樣顯示，建置照樣成功。設了 WWW_OFFLINE 時只用快取。
 
@@ -18,9 +18,9 @@ from email.utils import parsedate_to_datetime
 from pathlib import Path
 
 MAX_AGE = 3600
-# 各網站 RSS 的位置，{prefix} 是語系前綴（正體是空字串，其他是 /zh-cn、/en）
+# 各網站 RSS 的位置，{prefix} 是語系前綴（正體是空字串，其他是 /zh-cn、/en）。
+# 文件站的部落格 2026-12 停止新增，RSS 只剩停刊公告，不列
 FEEDS = {
-    "docs": "https://anoni.net/docs{prefix}/feed_rss_created.xml",
     "news": "https://anoni.net/news{prefix}/feed.xml",
 }
 SITE = "https://anoni.net/"
@@ -49,7 +49,10 @@ def parse(xml: str, limit: int = 20) -> list[dict]:
 
 
 def load(product: str, prefix: str, cache_dir: Path, count: int = 3) -> list[dict]:
-    """回傳最新的 count 篇，每篇有 title、link 與 date（datetime.date）。讀不到就是空的清單。"""
+    """回傳最新的 count 篇，每篇有 title、link 與 date（datetime.date）。讀不到就是空的清單。
+    沒有列在 FEEDS 的網站（文件站、Gears、隱私推理遊戲）不列，卡片照樣顯示。"""
+    if product not in FEEDS:
+        return []
     cache_dir.mkdir(parents=True, exist_ok=True)
     path = cache_dir / f"{product}-{prefix.strip('/') or 'zh-tw'}.json"
     items = None
