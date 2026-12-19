@@ -40,6 +40,7 @@ icon = "toolbox-outline"
 cat = "privacy"
 product = "gears"
 display = "anoni.net/gears"
+about = "about/"
 name = { zh-TW = "檔案工作台", zh-CN = "文件工作台", en = "File Workbench" }
 summary.zh-TW = "在瀏覽器裡清除中繼資料、遮蔽個資、加密要交出去的檔案，也替收到的檔案整理查證線索，檔案不上傳。"
 summary.zh-CN = "在浏览器里清除元数据、遮蔽个资、加密要交出去的文件，也替收到的文件整理查证线索，文件不上传。"
