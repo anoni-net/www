@@ -29,6 +29,10 @@ A community based in Taiwan working on [anonymity networks](/about/anonymity-net
 
 <!-- latest-updates -->
 
+## News
+
+<!-- latest-news -->
+
 ## Articles
 
 <!-- latest-articles -->

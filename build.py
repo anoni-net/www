@@ -87,9 +87,10 @@ ANALYTICS_EVENTS: dict[str, dict[str, list[str]]] = {}
 UPDATE_KINDS = ("new", "event", "update")
 # 季報各期的圖表，名稱對應 templates/_report.html.j2 的 macro，Markdown 裡寫成 <!-- rq-relays-chart -->
 # sitemap 的 lastmod 要看的檔案：頁面嵌入的區塊除了自己的模板，還讀這些資料。{lang} 換成語系，
-# 結尾是 / 的代表整個目錄。products 會讀文件站與新聞導讀的最新文章，觀測頁的資料每小時更新，
+# 結尾是 / 的代表整個目錄。latest-news 讀新聞導讀的 RSS，觀測頁的資料每小時更新，
 # 嵌了這兩種區塊的頁面不寫 lastmod，見 Site.page_lastmod
 BLOCK_SOURCES = {
+    "products": ["data/projects.toml"],
     "services": ["data/services.toml"],
     "more-services": ["data/services.toml"],
     "topics": ["data/topics.toml"],
@@ -105,7 +106,7 @@ BLOCK_SOURCES = {
     "tu-": ["data/tor-users.toml", "data/tor-users/"],
     "fatf-": ["data/fatf.toml", "data/fatf/"],
 }
-LIVE_BLOCKS = {"products", "pulse", "asn-coverage"}
+LIVE_BLOCKS = {"latest-news", "pulse", "asn-coverage"}
 REPORT_BLOCKS = ("relays_stats", "relays_chart", "churn", "upgrade", "asn", "density", "ooni_stats",
                  "types", "networks", "gaps", "changes", "ooni_daily", "run", "glossary")
 
@@ -479,7 +480,7 @@ class Site:
 
     def page_lastmod(self, lang: Lang, slug: str) -> str:
         """sitemap 的 lastmod：頁面原始檔與它嵌入的區塊所讀的檔案，最後一次 commit 的日期。
-        讀即時資料的頁面（首頁與專案頁的最新文章、兩個觀測頁與各地區的子頁）不寫，還沒 commit 的
+        讀即時資料的頁面（首頁的新聞導讀、兩個觀測頁與各地區的子頁）不寫，還沒 commit 的
         新頁面也不寫。"""
         src = PAGES / lang.code / f"{slug}.md"
         if slug in (PULSE_SLUG, ASN_SLUG) or not src.exists():

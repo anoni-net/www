@@ -1,0 +1,10 @@
+{# 首頁的新聞導讀，最新三篇，建置時讀新聞導讀各語系的 RSS（latest.py）。讀不到時整節只剩連到新聞導讀的連結 #}
+{% set items = latest('news', 3) %}
+{% if items %}
+<ul class="rows updates">
+{% for item in items %}
+  <li><a class="row" href="{{ item.link }}"><span class="b"><span class="meta"><time datetime="{{ item.date.isoformat() }}">{{ item.date.strftime('%Y/%m/%d') }}</time></span><span class="t">{{ item.title }}</span>{% if item.summary %}<span class="d">{{ item.summary }}</span>{% endif %}</span><span class="go">{{ icon('arrow-right') }}</span></a></li>
+{% endfor %}
+</ul>
+{% endif %}
+<p><a class="more" href="{{ news_url() }}">{{ t.all_news }} {{ icon('arrow-right') }}</a></p>

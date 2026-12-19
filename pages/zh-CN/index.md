@@ -29,6 +29,10 @@ tagline: 把全球网络隐私议题，带回华语地区的脉络。
 
 <!-- latest-updates -->
 
+## 新闻导读
+
+<!-- latest-news -->
+
 ## 技术文章
 
 <!-- latest-articles -->

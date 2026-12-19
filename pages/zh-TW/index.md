@@ -29,6 +29,10 @@ tagline: 把全球網路隱私議題，帶回華語地區的脈絡。
 
 <!-- latest-updates -->
 
+## 新聞導讀
+
+<!-- latest-news -->
+
 ## 技術文章
 
 <!-- latest-articles -->

@@ -1,8 +1,11 @@
-"""專案卡片上的「最新內容」：新聞導讀最近發布的幾篇。
+"""首頁「新聞導讀」一節的最新幾篇（templates/_block-latest-news.html.j2）。
 
-建置時讀各語系的 RSS，只留標題、網址與日期，寫進 .cache/latest/<網站>-<語系>.json。
+建置時讀各語系的 RSS，只留標題、網址、日期與摘要，寫進 .cache/latest/<網站>-<語系>.json。
 新聞導讀每天都有新稿，一小時內的建置直接用快取（m6 每小時重建一次）。讀取失敗時退回舊的快取，
-連快取都沒有就不列最新內容，卡片照樣顯示，建置照樣成功。設了 WWW_OFFLINE 時只用快取。
+連快取都沒有就不列文章，那一節只剩連到新聞導讀的連結，建置照樣成功。設了 WWW_OFFLINE 時只用快取。
+
+2026-12-19 起首頁列出新聞導讀最新的三篇（anoni-net/www#147），原本放在專案卡片裡。
+其他專案的網站沒有 RSS，卡片的高度會不一致，隔天移到首頁自己的一節。
 
 網址一律是 clearnet 的 https://anoni.net/...，onion 版在寫檔前由 site.toml 的對照表改寫。
 """
@@ -43,14 +46,15 @@ def parse(xml: str, limit: int = 20) -> list[dict]:
         # 網址會寫進 href，只收本站的 https 網址，RSS 的內容有異狀時不會帶進 javascript: 這類連結
         if not link.startswith(SITE):
             continue
-        items.append({"title": _field(raw, "title"), "link": link, "date": day})
+        items.append({"title": _field(raw, "title"), "link": link, "date": day,
+                      "summary": _field(raw, "description")})
     # RSS 不保證照時間排，新的在前
     return sorted(items, key=lambda i: i["date"], reverse=True)
 
 
 def load(product: str, prefix: str, cache_dir: Path, count: int = 3) -> list[dict]:
-    """回傳最新的 count 篇，每篇有 title、link 與 date（datetime.date）。讀不到就是空的清單。
-    沒有列在 FEEDS 的網站（文件站、Gears、隱私推理遊戲）不列，卡片照樣顯示。"""
+    """回傳最新的 count 篇，每篇有 title、link、date（datetime.date）與 summary。讀不到就是空的清單。
+    沒有列在 FEEDS 的網站也是空的清單。"""
     if product not in FEEDS:
         return []
     cache_dir.mkdir(parents=True, exist_ok=True)
@@ -69,4 +73,5 @@ def load(product: str, prefix: str, cache_dir: Path, count: int = 3) -> list[dic
         except Exception as err:  # 連不上、逾時、格式不對都退回快取
             print(f"latest：{url} 讀取失敗（{err}），改用快取", flush=True)
             items = json.loads(path.read_text()) if path.exists() else []
-    return [{**i, "date": datetime.fromisoformat(i["date"]).date()} for i in items[:count]]
+    # 加上 summary 之前寫的快取沒有這個欄位，一小時內會被新的取代
+    return [{"summary": "", **i, "date": datetime.fromisoformat(i["date"]).date()} for i in items[:count]]
