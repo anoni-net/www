@@ -33,6 +33,7 @@ The timeline:
 - **27 December 2024**: the Legislative Yuan passed the Public Interest Whistleblower Protection Act on third reading[^1]
 - **22 July 2025**: entry into force, six months after promulgation
 - **July 2025**: the Ministry of Justice published draft enforcement rules
+- **27 August 2026**: the Enforcement Rules were promulgated
 
 This is Taiwan's **first statute dedicated to protecting whistleblowers**. The competent authority is the Ministry of Justice, with a Whistleblower Protection Committee handling protection matters.
 
@@ -40,41 +41,42 @@ This is Taiwan's **first statute dedicated to protecting whistleblowers**. The c
 
 ### Who is covered
 
-PIWPA applies to the **broader public sector**:
+PIWPA protects two kinds of whistleblower (Article 5):
 
-- Public sector employees, meaning civil servants in central and local agencies
-- Employees of state-owned enterprises
-- Enterprises, organizations, and institutions under government control
+- **Public sector whistleblowers**: civil servants, and anyone paid to provide services to a government agency under employment, mandate, dispatch, contracting or another contractual arrangement, together with their employees. Government contractors and their staff are therefore covered. Government agencies here include administrative corporations, public schools, public hospitals, state-run enterprises, and foundations endowed by the government
+- **Whistleblowers at state-owned and government-controlled entities**: anyone paid to provide services to a state-owned enterprise or a government-controlled enterprise, organization or institution, together with their employees. This category can report a narrower range of wrongdoing, limited to items 5, 7 and 8 of Article 3: breaches of the Government Procurement Act, unlawful conduct that endangers the public interest and is serious, and further categories the competent authority designates
 
-**Employees of purely private companies are not covered**, though the boundary is less clean than the summaries suggest. The Act reaches contractors and their employees engaged by government agencies, and people providing paid services to state-owned and government-controlled entities, with the second category limited to a narrower list of reportable wrongdoing. Extending it to the private sector proper was debated, including an amendment that would have covered private companies while exempting small and medium enterprises capitalized under NT$100 million. It did not pass. That gap is the largest in the regime, discussed separately below.
+Contractors and their employees can still file a report about the body they worked for within one year after the contract ends (Enforcement Rules, Article 5).
+
+Employees of purely private companies are not covered. Extending the Act to the private sector proper was debated, including an amendment that would have covered private companies while exempting small and medium enterprises capitalized under NT$100 million. It did not pass, and the version passed on third reading stays within the broader public sector. That gap is the largest in the regime, discussed separately below.
 
 ### What can be disclosed
 
-Protection covers disclosures of serious unlawful conduct: corruption, malfeasance, serious financial or budgetary illegality, serious waste of public funds, and other criminal conduct in the course of duties. The whistleblower must act in **good faith**, meaning an honest belief that the content is true. Fabrication or reporting known falsehoods falls outside protection.
+The conduct that can be disclosed is listed in Article 3: malfeasance, corruption, shielding others' crimes, breaches of the Act on Recusal of Public Servants Due to Conflicts of Interest and of the Government Procurement Act, and unlawful conduct that endangers the public interest and is serious, such as fraud and breach of trust, money laundering, electoral offences, trade secret violations, and breaches of financial, environmental, health and labour law. The whistleblower must have facts giving reasonable grounds to believe the wrongdoing occurred, and must report under their own name (Article 5).
 
 ### Channels, in tiers
 
-PIWPA works through an escalating structure, internal first, then external, then the media:
+PIWPA expects a disclosure to go first to a receiving body, and outside only when that body does not respond:
 
-1. **First tier, internal reporting**: to the employing agency or the agency designated to receive disclosures
-2. **Second tier, external reporting**: where the receiving agency **fails to indicate within 20 days whether it accepts the case**, or **fails to notify the outcome of an investigation within 6 months**, the whistleblower may, after an appropriate prompting procedure, disclose under their own name to elected representatives, the media, and civil society organizations
+1. **To a receiving body**: Article 4 lists seven types, including the head or a supervisor of the whistleblower's own agency, prosecutors, judicial police, the sector's competent authority, the Control Yuan, and government ethics units
+2. **External disclosure**: where the whistleblower **receives no notice within 20 days that the case has been accepted for investigation**, or **no notice of the outcome within 6 months**, and the body still does not respond within 10 days of a prompt, the whistleblower may disclose under their own name to elected representatives, media businesses registered as companies, or public-interest bodies registered as legal persons. Protection then runs from the date of the original disclosure to the receiving body (Article 6(1) and (2))
 
-The design reflects the legislature's reservations about going straight outside. In practice, a whistleblower has to complete the internal process and keep a record of the timing before external disclosure becomes lawful.
+Going outside first does not by itself forfeit protection. An elected representative, media business or public-interest body that receives the disclosure must pass it to a receiving body within 10 days, and if the investigation finds the disclosure true, protection runs from the date of the external disclosure (Article 6(3)). The difference is that protection then depends on the outcome of the investigation. Going to a receiving body first and keeping a record of the timing makes protection more certain.
 
 ### Remedies
 
-- **Confidentiality**: the receiving agency and its personnel may not disclose the whistleblower's identity without cause
-- **Employment protection**: the employing agency may not dismiss, demote, cut the pay of, or transfer a whistleblower because of the disclosure
-- **Criminal liability for breaching confidentiality**: a public servant who does so faces imprisonment of not less than 6 months and not more than 5 years, and may face a fine of up to NT$300,000
+- **Confidentiality**: the receiving body and the officers handling the case must keep the whistleblower's identity confidential and may not reveal it without the whistleblower's consent. The whistleblower may also ask for records to be made under a code name (Articles 15 and 16)
+- **Employment protection**: no government agency, legal person, organization or individual may dismiss, demote, cut the pay of, give an adverse performance rating to, or change the working conditions of a whistleblower because of the disclosure, and a whistleblower subjected to such measures can claim reinstatement and other remedies (Article 8)
+- **Criminal liability for breaching confidentiality**: a public servant who reveals a whistleblower's identity without cause faces imprisonment of not less than 6 months and not more than 5 years, and may face a fine of up to NT$300,000 (Article 15)
 
 ### Rewards
 
-Where a disclosure leads to unlawful conduct being established, the whistleblower can receive up to **10% of the fine or confiscated amount**. The incentive borrows from the qui tam design of the US False Claims Act, which allows a person with knowledge to sue on the government's behalf and take a share of the recovery, at a considerably more conservative rate. The US share is typically 15 to 30%.
+Where a disclosure leads to unlawful conduct being established, a reward must be paid, and it may not be less than **10% of the total** of the administrative fines, criminal fines and confiscated amounts imposed on the wrongdoer as a result (Article 18). The 10% is a floor. The actual payment standards are set by the Ministry of Justice together with the relevant competent authorities.
 
 ## Gaps in coverage
 
-- **Employees of purely private companies**: the largest gap, covering ordinary private companies, Taiwan branches of foreign companies, and civil society organizations neither controlled nor funded by government. Contractors working for government agencies are inside the Act, so the line runs between who your employer works for rather than between public and private employment as such
-- **Retirees**: the Act protects serving employees, and retrospective protection for disclosure after retirement is not clearly addressed
+- **Employees of purely private companies**: the largest gap, covering ordinary private companies, Taiwan branches of foreign companies, and civil society organizations not controlled by government. Contractors working for government agencies and their employees are the exception (see Who is covered above), so the line runs between who your employer works for rather than between public and private employment as such
+- **Retirees**: contractors and their employees can still report within one year after the contract ends (Enforcement Rules, Article 5), but there is no corresponding provision for civil servants disclosing after retirement
 - **Disclosure inside NGOs**: many advocacy organizations are themselves the subject of disclosures, and internal whistleblowing there has no protection
 - **Cross-domain disclosure**: where the content touches national security, military matters, or trade secrets, it runs into the Classified National Security Information Protection Act, the Trade Secrets Act, and the National Intelligence Services Act
 - **Anonymous disclosure**: the Act requires disclosure **under one's own name** to enter the protection process. **Fully anonymous disclosure falls outside PIWPA entirely**
@@ -96,13 +98,14 @@ Whistleblowers rarely act alone, and journalists and lawyers are the two nodes t
 
 ## Relevance to the community
 
-Advocating for Tor, Tails, SecureDrop, encrypted messaging, and threat modelling puts the community on the same chain of problems. PIWPA covers the public sector whistleblower's position after identification, and anonymity tools cover the ability to avoid identification during the act, so the two are used together.
+Advocating for Tor, Tails, SecureDrop, encrypted messaging, and threat modelling puts the community on the same chain of problems. PIWPA covers the position of a whistleblower in the broader public sector after identification, and anonymity tools cover the ability to avoid identification during the act, so the two are used together.
 
 The private sector gap is where policy advocacy has room to work. EU Directive 2019/1937 and the UK's Public Interest Disclosure Act both cover the private sector, and the US Sarbanes-Oxley Act covers employees of listed companies and their contractors. Taiwan's next round of amendments is worth tracking. Whistleblower protection is also personal data and identity in a concrete setting, the second of the three layers in [Networked freedom in the Asia-Pacific](/about/internet-freedom/), where a technical community's tools and its policy advocacy meet.
 
 ## Sources
 
 - [Public Interest Whistleblower Protection Act, Ministry of Justice](https://mojlaw.moj.gov.tw/LawContent.aspx?LSID=FL104574) (in Chinese)
+- [Enforcement Rules of the Public Interest Whistleblower Protection Act, Laws & Regulations Database](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0070013) (in Chinese)
 - [Whistleblower protection bill clears legislative floor](https://focustaiwan.tw/politics/202412270020), Focus Taiwan
 - [Q&A on the Public Interest Whistleblower Protection Act, July 2025 edition](https://www.osha.gov.tw/media/nbjnc2ja/%E5%85%AC%E7%9B%8A%E6%8F%AD%E5%BC%8A%E8%80%85%E4%BF%9D%E8%AD%B7%E6%B3%95%E5%95%8F%E7%AD%94%E8%BC%AF.pdf), Occupational Safety and Health Administration (in Chinese)
 - [SecureDrop](https://securedrop.org/)
