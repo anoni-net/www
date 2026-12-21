@@ -43,25 +43,27 @@ This is Taiwan's **first statute dedicated to protecting whistleblowers**. The c
 
 PIWPA protects two kinds of whistleblower (Article 5):
 
-- **Public sector whistleblowers**: civil servants, and anyone paid to provide services to a government agency under employment, mandate, dispatch, contracting or another contractual arrangement, together with their employees. Government contractors and their staff are therefore covered. Government agencies here include administrative corporations, public schools, public hospitals, state-run enterprises, and foundations endowed by the government
+- **Public sector whistleblowers**: civil servants, and anyone paid to provide services under employment, mandate, dispatch, contracting or another contractual arrangement to a government agency (including administrative corporations, public schools, public hospitals, state-run enterprises, and foundations endowed by the government). Contractors and their employees are also covered
 - **Whistleblowers at state-owned and government-controlled entities**: anyone paid to provide services to a state-owned enterprise or a government-controlled enterprise, organization or institution, together with their employees. This category can report a narrower range of wrongdoing, limited to items 5, 7 and 8 of Article 3: breaches of the Government Procurement Act, unlawful conduct that endangers the public interest and is serious, and further categories the competent authority designates
 
-Contractors and their employees can still file a report about the body they worked for within one year after the contract ends (Enforcement Rules, Article 5).
+Anyone providing services under a contract (including contract staff and contractors), and contractors' employees, can still file a report about the body they worked for within one year after the contract ends (Enforcement Rules, Article 5).
 
-Employees of purely private companies are not covered. Extending the Act to the private sector proper was debated, including an amendment that would have covered private companies while exempting small and medium enterprises capitalized under NT$100 million. It did not pass, and the version passed on third reading stays within the broader public sector. That gap is the largest in the regime, discussed separately below.
+Employees of purely private companies are not covered. Extending the Act to the private sector proper was debated, including an amendment that would have covered private companies while exempting small and medium enterprises capitalized under NT$100 million. It did not pass, and the version passed on third reading stays within the broader public sector (government agencies, state-owned enterprises, and government-controlled entities). That gap is the largest in the regime, discussed separately below.
 
 ### What can be disclosed
 
-The conduct that can be disclosed is listed in Article 3: malfeasance, corruption, shielding others' crimes, breaches of the Act on Recusal of Public Servants Due to Conflicts of Interest and of the Government Procurement Act, and unlawful conduct that endangers the public interest and is serious, such as fraud and breach of trust, money laundering, electoral offences, trade secret violations, and breaches of financial, environmental, health and labour law. The whistleblower must have facts giving reasonable grounds to believe the wrongdoing occurred, and must report under their own name (Article 5).
+The conduct that can be disclosed is listed in Article 3: malfeasance, corruption, shielding others' crimes, breaches of the Act on Recusal of Public Servants Due to Conflicts of Interest and of the Government Procurement Act. Unlawful conduct that endangers the public interest and is serious is also covered, such as fraud and breach of trust, money laundering, electoral offences, trade secret violations, and breaches of financial, environmental, health and labour law. The whistleblower must have facts giving reasonable grounds to believe the wrongdoing occurred, and must report under their own name (Article 5).
 
 ### Channels, in tiers
 
 PIWPA expects a disclosure to go first to a receiving body, and outside only when that body does not respond:
 
 1. **To a receiving body**: Article 4 lists seven types, including the head or a supervisor of the whistleblower's own agency, prosecutors, judicial police, the sector's competent authority, the Control Yuan, and government ethics units
-2. **External disclosure**: where the whistleblower **receives no notice within 20 days that the case has been accepted for investigation**, or **no notice of the outcome within 6 months**, and the body still does not respond within 10 days of a prompt, the whistleblower may disclose under their own name to elected representatives, media businesses registered as companies, or public-interest bodies registered as legal persons. Protection then runs from the date of the original disclosure to the receiving body (Article 6(1) and (2))
+2. **External disclosure**: the whistleblower may disclose under their own name to elected representatives, media businesses registered as companies, or public-interest bodies registered as legal persons. This applies if no notice of acceptance for investigation arrives within 20 days, or no outcome within 6 months, and the body still does not respond within 10 days of a prompt. Protection runs from the date of the original disclosure to the receiving body (Article 6(1) and (2))
 
-Going outside first does not by itself forfeit protection. An elected representative, media business or public-interest body that receives the disclosure must pass it to a receiving body within 10 days, and if the investigation finds the disclosure true, protection runs from the date of the external disclosure (Article 6(3)). The difference is that protection then depends on the outcome of the investigation. Going to a receiving body first and keeping a record of the timing makes protection more certain.
+A whistleblower who goes outside first is still protected from the date of the external disclosure, as long as the elected representative, media business or public-interest body passes the case to a receiving body within 10 days and the investigation finds the disclosure true (Article 6(3)). Protection for going outside directly depends on the outcome of the investigation. Going to a receiving body first and keeping a record of the timing makes protection more certain.
+
+Where the disclosure involves classified national secrets there is no external step, and protection applies only to disclosures made to the designated bodies. Information classified as "confidential" goes to the whistleblower's own agency, prosecutors or the Control Yuan. Information classified as "secret" or "top secret" goes to the Supreme Prosecutors Office or a High Prosecutors Office (Article 4(2)).
 
 ### Remedies
 
@@ -71,12 +73,12 @@ Going outside first does not by itself forfeit protection. An elected representa
 
 ### Rewards
 
-Where a disclosure leads to unlawful conduct being established, a reward must be paid, and it may not be less than **10% of the total** of the administrative fines, criminal fines and confiscated amounts imposed on the wrongdoer as a result (Article 18). The 10% is a floor. The actual payment standards are set by the Ministry of Justice together with the relevant competent authorities.
+Where a disclosure leads to unlawful conduct being established, the whistleblower can receive a reward of no less than 10% of the total administrative fines, criminal fines and confiscated amounts imposed on the wrongdoer as a result (Article 18). The 10% is a floor. The actual payment standards are set by the Ministry of Justice together with the relevant competent authorities.
 
 ## Gaps in coverage
 
-- **Employees of purely private companies**: the largest gap, covering ordinary private companies, Taiwan branches of foreign companies, and civil society organizations not controlled by government. Contractors working for government agencies and their employees are the exception (see Who is covered above), so the line runs between who your employer works for rather than between public and private employment as such
-- **Retirees**: contractors and their employees can still report within one year after the contract ends (Enforcement Rules, Article 5), but there is no corresponding provision for civil servants disclosing after retirement
+- **Employees of purely private companies**: the largest gap, covering ordinary private companies, Taiwan branches of foreign companies, and civil society organizations not controlled by government. Contractors providing services to government agencies, and their employees, are the exception (see Who is covered above)
+- **Retirees**: there is no provision for civil servants disclosing after retirement (contract staff and contractors can still report within one year after the contract ends, see Who is covered above)
 - **Disclosure inside NGOs**: many advocacy organizations are themselves the subject of disclosures, and internal whistleblowing there has no protection
 - **Cross-domain disclosure**: where the content touches national security, military matters, or trade secrets, it runs into the Classified National Security Information Protection Act, the Trade Secrets Act, and the National Intelligence Services Act
 - **Anonymous disclosure**: the Act requires disclosure **under one's own name** to enter the protection process. **Fully anonymous disclosure falls outside PIWPA entirely**
