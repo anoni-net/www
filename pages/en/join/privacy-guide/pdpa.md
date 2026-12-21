@@ -44,20 +44,21 @@ The judgment's three-year deadline fell on 11 August 2025, and the organic act w
 - **17 October 2025**: the PDPA amendments passed their third reading
 - **11 November 2025**: the President promulgated the amendments
 - **January to March 2026**: the preparatory office published draft regulations under the amended act for comment, including rules on data security, audits of government agencies, and inspections of non-government entities
-- **November 2026**: the organic act was still awaiting caucus negotiation, and the Executive Yuan urged the legislature to take it up
+- **November 2026**: with the Commission still not established, the Executive Yuan urged the legislature to pass the organic act
 
 The amendments are promulgated but not in force. The Executive Yuan sets the commencement date separately (Article 56). Until then the current text applies, and Article 1-1, added in 2023 to name the Commission as the competent authority, has not taken effect either. The current act has no single competent authority. Inspections and penalties for non-government entities sit with the sectoral central authorities and local governments (current Article 22).
 
 ### What the Commission will do
 
-The full text of Article 2 of the draft organic act, which lists the Commission's duties, is not yet available. The amended PDPA already spells out what the competent authority does:
+The organic act as it cleared preliminary review in May 2025 lists ten duties, covering data protection policy, drafting and interpreting regulations, administrative oversight, handling and penalizing violations, assessing and restricting cross-border transfers, international cooperation, education, and legal research. The amended PDPA sets out the competent authority's specific powers:
 
 - Convene a personal data protection policy coordination meeting (Article 1-2)
 - Issue regulations on breach notification, data security, audits of government agencies and inspections of non-government entities (Articles 12, 18, 20-1, 21-1, 21-2 and 22)
+- Audit government agencies' data protection management (Article 21-2)
 - Inspect non-government entities and impose fines (Article 22 and Articles 47 to 50)
 - Restrict international transfers by non-government entities (Article 21)
 
-The act gives individuals no procedure for filing complaints with the Commission. The preparatory office's internal rules list research and planning of a public petition mechanism among its tasks.
+Neither the ten duties nor the PDPA give individuals a procedure for filing complaints with the Commission. The preparatory office's internal rules list research and planning of a public petition mechanism among its tasks.
 
 Oversight of non-government entities will not move over all at once. Under Article 51-1, for six years after the Commission is established, entities within a scope the Executive Yuan announces stay under their sectoral authority or local government, with the scope reviewed and narrowed every two years. Most of the obligations and cross-border rules described below start once the amendments take effect.
 
@@ -167,6 +168,7 @@ Which one fits depends on the situation, and knowing both is what makes the choi
 - [Executive Yuan press release on the preparatory office's inauguration](https://www.ey.gov.tw/Page/9277F759E41CCD91/fec13417-8b26-466f-a59d-cc1aaee75a25), 5 December 2023 (in Chinese)
 - [Interim organizational rules of the preparatory office](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0000114) (in Chinese)
 - [Liberty Times on the stalled organic act](https://news.ltn.com.tw/news/politics/paper/1776358), 29 October 2026 (in Chinese)
+- [Central News Agency on the preliminary review of the organic act](https://www.cna.com.tw/news/aipl/202505280283.aspx), 28 May 2025 (in Chinese)
 - [Central News Agency on the Commission's 2027 preparatory budget](https://www.cna.com.tw/news/aipl/202611160045.aspx), 16 November 2026 (in Chinese)
 - [European Commission: adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
 
