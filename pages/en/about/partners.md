@@ -51,7 +51,7 @@ Our past translation work is public: upstream translations for the Tor Project, 
 
 ### Local context review
 
-Before you publish a report, a guide, or an advocacy piece that touches Taiwan, we can read it for how it lands in Taiwan's legal and platform environment: which statutes apply, which platforms people actually use, which terms read naturally. Our regulatory explainers include [Taiwan's 2025 Data Protection Overhaul](/join/privacy-guide/pdpa/), [Taiwan's Whistleblower Protection Act, from a Technical Angle](/join/privacy-guide/whistleblower/), [Identity Binding and Taiwan's Data Market](/articles/realname-data-market/), and [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/).
+Before you publish a report, a guide, or an advocacy piece that touches Taiwan, we can read it for how it lands in Taiwan's legal and platform environment: which statutes apply, which platforms people actually use, which terms read naturally. Our regulatory explainers include [Taiwan's 2025 Personal Data Protection Act Amendments](/join/privacy-guide/pdpa/), [Taiwan's Whistleblower Protection Act, from a Technical Angle](/join/privacy-guide/whistleblower/), [Identity Binding and Taiwan's Data Market](/articles/realname-data-market/), and [Taiwan's 2026 Virtual Asset Service Act](/join/payments-research/vasp/).
 
 For other jurisdictions, we can point out where a draft conflicts with the public sources we follow, and we label that clearly as second-hand.
 
