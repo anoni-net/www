@@ -32,30 +32,35 @@ The Personal Data Protection Commission is designed as an independent agency und
 
 ### Preparatory office (2023 to present)
 
-The Constitutional Court's 2022 judgment (`111-Hsien-Pan-13`, the National Health Insurance Database case) required an independent data-protection supervisory mechanism within three years. The Executive Yuan set up the Personal Data Protection Commission Preparatory Office, inaugurated on 5 December 2023 as a third-level central agency, currently staffed at 36 with a planned expansion to 89. Its work covers drafting the organic act, planning the next round of PDPA amendments, and holding the relevant functions until the Commission proper exists.
+The Constitutional Court's 2022 judgment (`111-Hsien-Pan-13`, the National Health Insurance Database case) found that the PDPA lacked an independent supervisory mechanism and gave the authorities three years to legislate one. The Executive Yuan set up the Personal Data Protection Commission Preparatory Office, inaugurated on 5 December 2023 with an authorized establishment of 89 posts, 36 of them funded at the time. Its work covers drafting the organic act, planning the PDPA amendments and their secondary legislation, and holding the relevant functions until the Commission exists. Once the Commission is established, the office is dissolved (Article 5 of its interim organizational rules).
 
 ### The Commission itself (not yet established)
 
-The Constitutional Court's judgment implied establishment by 11 August 2025. It is held up in the legislature. The sequence:
+The judgment's three-year deadline fell on 11 August 2025, and the organic act was still not law when it passed. The sequence:
 
 - **27 March 2025**: the Executive Yuan approved the draft Organic Act of the Personal Data Protection Commission and draft amendments to the PDPA, and sent both to the Legislative Yuan
-- **28 May 2025**: joint review of the organic act drafts (the Executive Yuan version and several legislators' versions) by the Judiciary and Organic Laws Committee and the Economics Committee
+- **28 May 2025**: a joint meeting of the Judiciary and Organic Laws Committee and the Economics Committee completed the preliminary review of the organic act drafts (the Executive Yuan version and several legislators' versions), holding back some articles for caucus negotiation
+- **24 June 2025**: caucus negotiation on the organic act, without agreement
 - **17 October 2025**: the PDPA amendments passed their third reading
 - **11 November 2025**: the President promulgated the amendments
-- The organic act cleared preliminary committee review and has not passed its third reading
-- **11 February 2026**: the preparatory office pre-announced draft rules on inspecting non-government agencies' PDPA compliance, with the issuing authority listed as "the Personal Data Protection Commission (to be issued once established)"
+- **January to March 2026**: the preparatory office published draft regulations under the amended act for comment, including rules on data security, audits of government agencies, and inspections of non-government entities
+- **November 2026**: with the Commission still not established, the Executive Yuan urged the legislature to pass the organic act
 
-The amended PDPA is promulgated but not in force. The Executive Yuan sets the commencement date separately, based on the organic act's progress and administrative readiness. Until then the pre-amendment provisions apply and competent authority remains with the sectoral ministries.
+The amendments are promulgated but not in force. The Executive Yuan sets the commencement date separately (Article 56). Until then the current text applies, and Article 1-1, added in 2023 to name the Commission as the competent authority, has not taken effect either. The current act has no single competent authority. Inspections and penalties for non-government entities sit with the sectoral central authorities and local governments (current Article 22).
 
 ### What the Commission will do
 
-- **Policy**: developing data protection policy and legislative amendments
-- **Supervision and penalties**: investigating and penalizing violations
-- **Guidance**: issuing administrative guidance and sector codes
-- **Cross-border coordination**: acting as counterpart to foreign data protection authorities
-- **Individual remedies**: receiving complaints (planned; the PDPA itself sets out no complaints procedure)
+The organic act as it cleared preliminary review in May 2025 lists ten duties, covering data protection policy, drafting and interpreting regulations, administrative oversight, handling and penalizing violations, assessing and restricting cross-border transfers, international cooperation, education, and legal research. The amended PDPA sets out the competent authority's specific powers:
 
-Powers currently spread across the FSC, the Ministry of Health and Welfare, the Ministry of Digital Affairs, and others transfer progressively once the Commission is established, on a schedule the Commission announces per subject area. Most of the obligations and cross-border rules described below start at that point.
+- Convene a personal data protection policy coordination meeting (Article 1-2)
+- Issue regulations on breach notification, data security, audits of government agencies and inspections of non-government entities (Articles 12, 18, 20-1, 21-1, 21-2 and 22)
+- Audit government agencies' data protection management (Article 21-2)
+- Inspect non-government entities and impose fines (Article 22 and Articles 47 to 50)
+- Restrict international transfers by non-government entities (Article 21)
+
+Neither the ten duties nor the PDPA give individuals a procedure for filing complaints with the Commission. The preparatory office's internal rules list research and planning of a public petition mechanism among its tasks.
+
+Oversight of non-government entities will not move over all at once. Under Article 51-1, for six years after the Commission is established, entities within a scope the Executive Yuan announces stay under their sectoral authority or local government, with the scope reviewed and narrowed every two years. Most of the obligations and cross-border rules described below start once the amendments take effect.
 
 ## Cross-border transfers
 
@@ -132,7 +137,7 @@ The comparison exists so organizations with cross-border operations can map thei
 
 ## Still to come
 
-None of the regulations the amended text requires the Commission to issue appeared in Taiwan's Laws & Regulations Database as of 21 December 2026:
+Some of the regulations the amended act requires were published in draft between January and March 2026, but none had been issued in Taiwan's Laws & Regulations Database as of 21 December 2026:
 
 - The content, method, deadline and scope of breach notification and reporting (Article 12(4))
 - The duties, qualifications and training of government agencies' personal data protection officers and security staff (Article 18(5))
@@ -159,6 +164,12 @@ Which one fits depends on the situation, and knowing both is what makes the choi
 - [Personal Data Protection Act, including the amendments promulgated on 11 November 2025 and not yet in force](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0050021) (in Chinese)
 - [Personal Data Protection Act as currently in force, the 31 May 2023 version](https://law.moj.gov.tw/LawClass/LawOldVer.aspx?pcode=I0050021) (in Chinese)
 - [Constitutional Court judgment 111-Hsien-Pan-13, the National Health Insurance Database case](https://cons.judicial.gov.tw/) (in Chinese)
+- [Executive Yuan press release on the draft organic act and PDPA amendments](https://www.ey.gov.tw/Page/9277F759E41CCD91/747cda78-926f-4205-99b3-1a735fc1b97b), 27 March 2025 (in Chinese)
+- [Executive Yuan press release on the preparatory office's inauguration](https://www.ey.gov.tw/Page/9277F759E41CCD91/fec13417-8b26-466f-a59d-cc1aaee75a25), 5 December 2023 (in Chinese)
+- [Interim organizational rules of the preparatory office](https://law.moj.gov.tw/LawClass/LawAll.aspx?pcode=I0000114) (in Chinese)
+- [Liberty Times on the stalled organic act](https://news.ltn.com.tw/news/politics/paper/1776358), 29 October 2026 (in Chinese)
+- [Central News Agency on the preliminary review of the organic act](https://www.cna.com.tw/news/aipl/202505280283.aspx), 28 May 2025 (in Chinese)
+- [Central News Agency on the Commission's 2027 preparatory budget](https://www.cna.com.tw/news/aipl/202611160045.aspx), 16 November 2026 (in Chinese)
 - [European Commission: adequacy decisions](https://commission.europa.eu/law/law-topic/data-protection/international-dimension-data-protection/adequacy-decisions_en)
 
 If you have the Commission's latest secondary legislation or rulings, the channels on the [Community services](/services/) page reach us and we will update this page.
