@@ -1,5 +1,5 @@
 ---
-title: Taiwan's 2025 Data Protection Overhaul
+title: Taiwan's 2025 Personal Data Protection Act Amendments
 description: The 2025 amendments to Taiwan's Personal Data Protection Act — an independent supervisory authority, breach notification, and changes to penalties and cross-border transfer oversight, plus what has and has not taken effect.
 ---
 
