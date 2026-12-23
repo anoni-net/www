@@ -2,7 +2,7 @@
 
 建置時從 Pulse 的 /api/summary 讀每個國家的資料，圖表用 charts.py 畫成內嵌的 SVG。
 
-API 的位址由環境變數 PULSE_API 指定，m6 上是本機的 http://127.0.0.1:8899/api。
+API 的位址由環境變數 PULSE_API 指定，m6 上是本機的 http://127.0.0.2:8899/api（tools/systemd/anoni-pulse-build.socket）。
 讀到的資料寫進 .cache/pulse/，十分鐘內的建置直接用快取（部署腳本會先 --check 再建置，
 同一輪不必打兩次 API）。API 沒有回應時退回舊的快取並標示，連快取都沒有就顯示提示。
 """

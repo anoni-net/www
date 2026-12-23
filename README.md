@@ -106,14 +106,22 @@ clearnet 版本載入自架的 Umami 流量統計，設定在 `site.toml` 的 `[
 
 ## 部署
 
-在 m6 上建置，不經過 GitHub Actions。m6 的 crontab 每 5 分鐘執行一次 [`tools/deploy-m6.sh`](./tools/deploy-m6.sh)（複製到 `/home/ubuntu/www-deploy.sh`），合併進 `main` 之後幾分鐘內上線。
+在 m6 上建置，不經過 GitHub Actions。m6 的 systemd timer 每 5 分鐘執行一次 [`tools/deploy-m6.sh`](./tools/deploy-m6.sh)（複製到 `/opt/sitebuild/www-deploy.sh`），合併進 `main` 之後幾分鐘內上線。建置會執行 repo 與相依套件的程式碼，所以用專門的帳號 `sitebuild`（沒有 sudo 與 docker），能寫入的目錄與能連的網路限制在 `tools/systemd/` 的單元裡。
 
 | m6 上的位置 | 內容 |
 |---|---|
 | `/srv/anoni-net-www/repo` | 本 repo 的 clone，只拉 `main` |
 | `/srv/anoni-net-www/releases/<commit>-<小時>` | 每個 commit 每小時建置一份，保留最近六份 |
 | `/srv/anoni-net-www/current` | symlink，指向線上的那一份 |
-| `/home/ubuntu/www-deploy.log` | 每次發布與失敗的紀錄 |
+| `/srv/anoni-net-www/deploy.log` | 每次發布與失敗的紀錄 |
+
+部署腳本與單元不會自動更新，改了之後在 m6 上重新安裝：
+
+```bash
+sudo install -m 755 tools/deploy-m6.sh /opt/sitebuild/www-deploy.sh
+sudo install -m 644 tools/systemd/* /etc/systemd/system/
+sudo systemctl daemon-reload && sudo systemctl enable --now anoni-pulse-build.socket anoni-www-deploy.timer
+```
 
 同一個 commit 每小時也重建一次，給 Tor 中繼節點觀測頁更新資料，見下方「Tor 中繼節點觀測」。腳本先執行 `--check`，通過之後建置到新的目錄，最後才切換 `current`，建置失敗時線上維持原本的版本。nginx 的 `anoni.net` 與根 onion 位址都讀 `current`（IPFS 鏡像的組裝讀 `current/ipfs`），設定在 m6 的 `/etc/nginx/conf.d/anoninet.conf`，`error_page 404` 指到根目錄的 `404.html`。
 
@@ -139,7 +147,7 @@ uv run tools/import_from_docs.py --nginx
 
 舊網址在 m6 的 nginx 用 301 轉過來，clearnet 與 onion 各一份 `map`，把產生的對照表複製到 `/etc/nginx/conf.d/anoni-docs-moved.conf` 再 reload。順序是新頁面先上線，再套轉址，最後在文件站刪原始檔、補 `redirect_maps`。
 
-要退回上一版，先建立 `/srv/anoni-net-www/hold` 暫停自動發布，再把 `current` 改指到 `releases/` 底下較舊的那一份。修好之後刪掉 `hold`，下一輪就會發布 `main` 的最新版。
+要退回上一版，先用 `sudo -u sitebuild touch /srv/anoni-net-www/hold` 暫停自動發布，再以同一個帳號把 `current` 改指到 `releases/` 底下較舊的那一份。修好之後刪掉 `hold`，下一輪就會發布 `main` 的最新版。
 
 ## 預覽卡片
 
@@ -401,14 +409,22 @@ The translations can use the same admonitions, `<figure markdown="span">`, footn
 
 ## Deployment
 
-The site is built on m6, not through GitHub Actions. m6's crontab runs [`tools/deploy-m6.sh`](./tools/deploy-m6.sh) (copied to `/home/ubuntu/www-deploy.sh`) every 5 minutes, so a merge into `main` goes live within a few minutes.
+The site is built on m6, not through GitHub Actions. A systemd timer on m6 runs [`tools/deploy-m6.sh`](./tools/deploy-m6.sh) (copied to `/opt/sitebuild/www-deploy.sh`) every 5 minutes, so a merge into `main` goes live within a few minutes. A build runs code from the repository and its dependencies, so it runs as an account of its own, `sitebuild`, without sudo or Docker; the unit in `tools/systemd/` limits the directories it can write to and the network it can reach.
 
 | Location on m6 | Contents |
 |---|---|
 | `/srv/anoni-net-www/repo` | A clone of this repository that only pulls `main` |
 | `/srv/anoni-net-www/releases/<commit>-<hour>` | One build per commit per hour; the six most recent are kept |
 | `/srv/anoni-net-www/current` | A symlink to the live build |
-| `/home/ubuntu/www-deploy.log` | A record of every release and failure |
+| `/srv/anoni-net-www/deploy.log` | A record of every release and failure |
+
+The deploy script and the units are not updated automatically. After changing them, install them on m6 again:
+
+```bash
+sudo install -m 755 tools/deploy-m6.sh /opt/sitebuild/www-deploy.sh
+sudo install -m 644 tools/systemd/* /etc/systemd/system/
+sudo systemctl daemon-reload && sudo systemctl enable --now anoni-pulse-build.socket anoni-www-deploy.timer
+```
 
 The same commit is also rebuilt every hour so the Tor Relay Watch pages get fresh data (see "Tor Relay Watch" below). The script runs `--check` first, builds into a new directory if it passes, and only then switches `current`, so a failed build leaves the live site on the previous version. nginx serves both `anoni.net` and the root onion address from `current` (the IPFS mirror is assembled from `current/ipfs`), configured in `/etc/nginx/conf.d/anoninet.conf` on m6, with `error_page 404` pointing to `404.html` at the root.
 
@@ -434,7 +450,7 @@ uv run tools/import_from_docs.py --nginx
 
 Old URLs are redirected with a 301 by nginx on m6, with one `map` for clearnet and one for onion. Copy the generated table to `/etc/nginx/conf.d/anoni-docs-moved.conf` and reload. The order is: the new pages go live first, then the redirects are applied, and finally the source files are deleted from the docs site and its `redirect_maps` are updated.
 
-To roll back, first create `/srv/anoni-net-www/hold` to pause automatic releases, then point `current` at an older build under `releases/`. Once the problem is fixed, delete `hold` and the next run releases the latest `main`.
+To roll back, first pause automatic releases with `sudo -u sitebuild touch /srv/anoni-net-www/hold`, then as the same account point `current` at an older build under `releases/`. Once the problem is fixed, delete `hold` and the next run releases the latest `main`.
 
 ## Preview cards
 
