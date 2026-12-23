@@ -60,7 +60,7 @@ If you are on a company or team (Team or Enterprise) account, usually only an ac
             title="The Connectors panel after pasting the URL"
             class="shot">
     </a>
-    <figcaption>Once added, the Connectors panel shows the <code>onionoo</code> custom connector and the query tools it provides. You don't need to name a tool; the assistant chooses one based on your question.</figcaption>
+    <figcaption>Once added, the Connectors panel shows the <code>onionoo</code> custom connector and the query tools it provides. You don't need to name a tool; the assistant chooses one based on your question. The screenshot predates 2.0.0, which offers more tools; see <a href="#MCP-tools-at-a-glance">the tool list</a>. If you added the connector earlier, refresh it, or remove it and add it again, to see the new ones.</figcaption>
 </figure>
 
 ## Example questions
@@ -113,7 +113,7 @@ The service does **not** store any Onionoo data. It only forwards requests and r
 - **Hosted instance**: <https://onionoo.anoni.net>
 - **Swagger UI**: <https://onionoo.anoni.net/docs>
 - **MCP endpoint**: `https://onionoo.anoni.net/mcp` (Streamable HTTP)
-- **Source code**: <https://github.com/anoni-net/onionoo-fastapi> (MIT, currently v1.2.0)
+- **Source code**: <https://github.com/anoni-net/onionoo-fastapi> (MIT, currently v2.0.0)
 
 <figure markdown="span">
     <a href="https://assets.anoni.net/docs/onionoo-mcp-swagger.png" target="_blank">
@@ -221,7 +221,7 @@ For the full list, see the [README](https://github.com/anoni-net/onionoo-fastapi
 
 ### MCP tools at a glance
 
-Task-oriented tools (stdio transport, recommended for agents):
+Streamable HTTP (`/mcp`) and stdio offer the same tools. The task-oriented ones cover most questions, and agents should try them first:
 
 | Tool | Purpose |
 |---|---|
@@ -232,9 +232,9 @@ Task-oriented tools (stdio transport, recommended for agents):
 | `country_summary(country)` | Running count, total bandwidth, and flag distribution for one country |
 | `aggregate_relays(group_by, running, top)` | Server-side group-by over country / AS / flag |
 
-Both transports also offer low-level pass-through tools over the six native Onionoo endpoints, with different names and arguments. On Streamable HTTP they are `get_summary`, `get_details`, `get_bandwidth`, `get_weights`, `get_clients` and `get_uptime`; each exposes the query parameters as individual tool arguments and returns the semantically renamed JSON. On stdio the same six are `onionoo_summary`, `onionoo_details` and so on; each takes a `params` dict and returns Onionoo's raw response.
+The low-level tools match the native Onionoo endpoints: `get_summary`, `get_details`, `get_bandwidth`, `get_weights`, `get_clients` and `get_uptime`. They take the same parameters as the `/v1/*` endpoints and return the same semantically renamed JSON, for when you need the full data or a less common filter.
 
-> The Streamable HTTP endpoint at `/mcp` exposes the six low-level tools plus three aggregate tools (countries, as, flags); the task-oriented tools and the unified `aggregate_relays` live on the stdio transport. The two transports can run side by side.
+> `aggregate_countries`, `aggregate_as` and `aggregate_flags` are older names that will be removed later; use `aggregate_relays` instead. In 2.0.0 the six stdio tools named `onionoo_summary` and so on became `get_summary` and so on, and their parameters are passed directly rather than inside `params`.
 
 ### Example agent survey of Taiwan's relays
 
@@ -242,7 +242,7 @@ Once `onionoo` MCP is wired into Claude Desktop or Claude Code, you can ask:
 
 > "Give me a summary of Taiwan's current Tor relays: how many are running, total bandwidth, top 5 ASNs, and pick out the three relays with the highest consensus weight — tell me their nicknames and which AS they're in."
 
-The agent breaks the question into a handful of MCP tool calls and assembles a single report (over the HTTP transport that's typically `aggregate_countries` plus `get_details`; over stdio, the task-oriented tools `country_summary`, `aggregate_relays`, and `top_relays_by_bandwidth` are available too). Queries like this previously meant manually composing Onionoo parameters and merging JSON. Now they are a single sentence.
+The agent breaks the question into a handful of MCP tool calls and assembles a single report (typically `country_summary`, `top_relays_by_bandwidth` and `get_details`). Queries like this previously meant manually composing Onionoo parameters and merging JSON. Now they are a single sentence.
 
 <figure markdown="span">
     <a href="https://assets.anoni.net/docs/onionoo-mcp-tool-use-detail.png" target="_blank">
@@ -251,7 +251,7 @@ The agent breaks the question into a handful of MCP tool calls and assembles a s
             title="Claude Opus 4.7's expanded tool-use trace"
             class="shot">
     </a>
-    <figcaption>The agent narrates its plan — what to query, which tool to pick, what to do with the response — with the actual <code>aggregate_countries</code> and <code>get_details</code> tool calls inlined. The full MCP interaction is visible, which helps with debugging and prompt tuning.</figcaption>
+    <figcaption>The agent narrates its plan — what to query, which tool to pick, what to do with the response — with the actual <code>aggregate_countries</code> and <code>get_details</code> tool calls inlined. The full MCP interaction is visible, which helps with debugging and prompt tuning. The screenshot predates 2.0.0, so the agent may pick different tools now.</figcaption>
 </figure>
 
 ### Observability and operations
@@ -268,7 +268,7 @@ The agent breaks the question into a handful of MCP tool calls and assembles a s
 - **Pre-travel checks**: [Pre-departure briefing prompts for any destination](docs:scenarios/asia-travel/#ai-briefing). Journalists and civil-society groups checking the Tor relay situation at a destination before a trip can connect onionoo MCP to get citable Onionoo figures.
 - **Background reading**: [What Is Tor?](docs:tools/what-is-tor/) and [ASN Diversity and Gaps in Taiwan's OONI Coverage](/projects/asn-coverage/asn-diversity/).
 
-The current release is v1.2.0, under the MIT license. Issues, PRs, and Matrix discussion on which task-oriented tools to add next are all welcome.
+The current release is v2.0.0, under the MIT license. Issues, PRs, and Matrix discussion on which task-oriented tools to add next are all welcome.
 
 [^connector]: [Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) — Claude Help Center (custom connectors work on the Free, Pro, Max, Team, and Enterprise plans; Free is limited to one).
 
