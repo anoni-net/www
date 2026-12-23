@@ -4,6 +4,10 @@ description: 加入社群討論、認領 2026 三大主題、提供機敏資料�
 lead: 隨時都可以參與，不需要先具備技術背景。
 ---
 
+!!! tip "2027 年方向的意見收集，到 1 月底"
+
+    明年要做哪些事還沒有定案，[討論稿](https://github.com/anoni-net/www/issues/121)列了四條主線與四個探索的方向，每一項都附上想問大家的問題，只回答其中一題也歡迎。可以在 GitHub 留言，或填寫[年末意見問卷](https://form.anoni.net/s/cmxr5kv28000901nxw4h7ags4?from=join)，問卷不需要帳號，也可以匿名。
+
 ## 不需要帳號的參與方式
 
 很多事不需要帳號就能開始：訂閱[電子報](/contact/)跟上社群動態、用[服務](/services/)裡的 SearXNG 搜尋與 Send 傳檔、讀文件站[指南](docs:guides/)裡的隱私文章。想進一步參與討論，再來信申請 Matrix 帳號。
