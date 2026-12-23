@@ -13,6 +13,8 @@ A community based in Taiwan working on [anonymity networks](/about/anonymity-net
 
 <!-- topics -->
 
+Our plans for 2027 are still open for discussion until the end of January. Read the [draft on GitHub](https://github.com/anoni-net/www/issues/121) (in Chinese) and leave a comment, or fill in the [year-end survey](https://form.anoni.net/s/cmxr5kvfr000a01nx3iku2y1x?from=home) in English, with no account needed and the option to stay anonymous.
+
 ## Projects
 
 <!-- products -->

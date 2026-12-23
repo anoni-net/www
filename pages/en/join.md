@@ -4,6 +4,10 @@ description: How to join the anoni.net community discussion, pick up one of the 
 lead: You can join at any time, and you don't need a technical background to start.
 ---
 
+!!! tip "Feedback on our 2027 plans, open until the end of January"
+
+    Nothing is settled yet. The [discussion draft](https://github.com/anoni-net/www/issues/121) (in Chinese) sets out four main tracks and four areas to explore, each with a question for readers, and answering just one is welcome. Comment on GitHub, or fill in the [year-end survey](https://form.anoni.net/s/cmxr5kvfr000a01nx3iku2y1x?from=join) in English. The survey needs no account and can be anonymous.
+
 The community behind anoni.net is small, volunteer-run and built around self-hosted infrastructure. Documented partners are the Tor Project, OONI, EFF and our university hosts in Taiwan, and we are open to working with more peer organizations, researchers, journalists and individual contributors. If you are evaluating us before a collaboration, the [About page](/about/) covers governance, partnerships and how to verify what we do.
 
 ## What we welcome

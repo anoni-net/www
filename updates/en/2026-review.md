@@ -311,7 +311,7 @@ Looking back, many of the things we did this year started from feedback: the sto
 
 There is also a lot we have not done well. Gears has not officially launched, anonymous payments have no answer yet, and our translations can be wrong.
 
-We will write separately about what we want to do in 2027, and you will receive it if you [subscribe to the newsletter](/contact/). News updates every day, and a new quarterly report comes out every three months.
+We will write separately about what we want to do in 2027, and you will receive it if you [subscribe to the newsletter](/contact/). Until the end of January, the [discussion draft](https://github.com/anoni-net/www/issues/121) (in Chinese) is open for comments, and the [year-end survey](https://form.anoni.net/s/cmxr5kvfr000a01nx3iku2y1x?from=review) in English needs no account. News updates every day, and a new quarterly report comes out every three months.
 
 If you only have five minutes, please [write to us or find us on Matrix](/contact/) and tell us what network or privacy problems you or the people around you have run into lately.
 

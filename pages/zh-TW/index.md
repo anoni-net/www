@@ -13,6 +13,8 @@ tagline: 把全球網路隱私議題，帶回華語地區的脈絡。
 
 <!-- topics -->
 
+2027 年的方向還在討論，歡迎在 1 月底前看過[討論稿](https://github.com/anoni-net/www/issues/121)、留下意見。不想用 GitHub 的話，可以填寫[年末意見問卷](https://form.anoni.net/s/cmxr5kv28000901nxw4h7ags4?from=home)，不需要帳號，也可以匿名。
+
 ## 專案
 
 <!-- products -->
