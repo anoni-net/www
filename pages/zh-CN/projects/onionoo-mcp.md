@@ -60,7 +60,7 @@ lead: 在云端 AI 助手贴上一个网址，就能用中文查询各地的 Tor
             title="贴上网址后的 Connectors 设置页"
             class="shot">
     </a>
-    <figcaption>新增完成后，Connectors 页会列出 <code>onionoo</code> 自定义连接器与它提供的查询工具。使用时不必指定工具，用中文提问，AI 助手会自行选用。</figcaption>
+    <figcaption>新增完成后，Connectors 页会列出 <code>onionoo</code> 自定义连接器与它提供的查询工具。使用时不必指定工具，用中文提问，AI 助手会自行选用。截图是 2.0.0 之前的版本，现在的工具更多，见<a href="#MCP-工具一览">MCP 工具一览</a>。之前加过连接器的话，刷新或移除后再加一次，就会列出新的工具。</figcaption>
 </figure>
 
 ## 可以直接复制的问句
@@ -113,7 +113,7 @@ lead: 在云端 AI 助手贴上一个网址，就能用中文查询各地的 Tor
 - **服务站点**：<https://onionoo.anoni.net>
 - **Swagger UI**：<https://onionoo.anoni.net/docs>
 - **MCP 端点**：`https://onionoo.anoni.net/mcp`（Streamable HTTP）
-- **源码**：<https://github.com/anoni-net/onionoo-fastapi>（MIT 许可证，当前版本 v1.2.0）
+- **源码**：<https://github.com/anoni-net/onionoo-fastapi>（MIT 许可证，当前版本 v2.0.0）
 
 <figure markdown="span">
     <a href="https://assets.anoni.net/docs/onionoo-mcp-swagger.png" target="_blank">
@@ -221,7 +221,7 @@ docker compose up -d --build
 
 ### MCP 工具一览
 
-任务导向的工具由 stdio transport 提供，建议代理使用：
+Streamable HTTP（`/mcp`）与 stdio 提供相同的工具。任务导向的工具适合多数问题，建议代理优先使用：
 
 | 工具 | 用途 |
 |---|---|
@@ -232,9 +232,9 @@ docker compose up -d --build
 | `country_summary(country)` | 单一国家的 running 数量、总带宽、旗标分布 |
 | `aggregate_relays(group_by, running, top)` | 在服务器端依 country、AS 或 flag 做 group-by |
 
-对应 Onionoo 原生端点的低阶透传工具，两种 transport 都有提供，名称与参数不同。Streamable HTTP 端是 `get_summary`、`get_details`、`get_bandwidth`、`get_weights`、`get_clients`、`get_uptime`，查询参数逐一列为工具参数，返回语义化的 JSON。stdio 端是 `onionoo_summary`、`onionoo_details` 等同样六个工具，接受一个 `params` dict，返回 Onionoo 的原始响应。
+对应 Onionoo 原生端点的低阶工具是 `get_summary`、`get_details`、`get_bandwidth`、`get_weights`、`get_clients`、`get_uptime`。参数与 `/v1/*` 端点相同，返回同样的语义化 JSON，适合需要完整数据或特殊筛选条件的时候。
 
-> Streamable HTTP 的 `/mcp` 提供六个低阶工具加上三个 aggregate（countries、as、flags），任务导向工具与整合的 `aggregate_relays` 则由 stdio 端提供。两种 transport 可以同时使用。
+> `aggregate_countries`、`aggregate_as`、`aggregate_flags` 是旧的名称，之后会移除，请改用 `aggregate_relays`。1.x 版 stdio 的 `onionoo_summary` 等六个工具在 2.0.0 改名为 `get_summary` 等，参数直接传入，不再包在 `params` 里。
 
 ### 台湾 Tor 中继节点的盘点示例
 
@@ -242,7 +242,7 @@ onionoo MCP 接上 Claude Desktop 或 Claude Code 之后，可以直接提问：
 
 > 「帮我整理一份台湾 Tor 中继节点现况：总共多少个 running、总带宽、前五大 ASN，顺便挑出 consensus weight 最高的三个 relay，告诉我它们的 nickname 与所在 AS。」
 
-代理会把问题拆成几个 MCP 工具调用，再把结果汇总成一份报告（HTTP transport 通常用 `aggregate_countries` 加 `get_details`，stdio transport 另有 `country_summary`、`aggregate_relays`、`top_relays_by_bandwidth` 等任务导向工具）。以往这类查询需要手动组合 Onionoo 参数、合并 JSON，现在一句话即可完成。
+代理会把问题拆成几个 MCP 工具调用，再把结果汇总成一份报告（通常会用到 `country_summary`、`top_relays_by_bandwidth` 与 `get_details`）。以往这类查询需要手动组合 Onionoo 参数、合并 JSON，现在一句话即可完成。
 
 <figure markdown="span">
     <a href="https://assets.anoni.net/docs/onionoo-mcp-tool-use-detail.png" target="_blank">
@@ -251,7 +251,7 @@ onionoo MCP 接上 Claude Desktop 或 Claude Code 之后，可以直接提问：
             title="Claude Opus 4.7 的工具调用展开过程"
             class="shot">
     </a>
-    <figcaption>展开模型的推理过程，可以逐步看到代理打算查询的内容、选用的工具，以及结果返回后的下一步。推理文字之间穿插实际的 <code>aggregate_countries</code>、<code>get_details</code> 工具调用，方便调试或调整 prompt。</figcaption>
+    <figcaption>展开模型的推理过程，可以逐步看到代理打算查询的内容、选用的工具，以及结果返回后的下一步。推理文字之间穿插实际的 <code>aggregate_countries</code>、<code>get_details</code> 工具调用，方便调试或调整 prompt。截图是 2.0.0 之前的版本，现在选用的工具可能不同。</figcaption>
 </figure>
 
 ### 观测指标与运维
@@ -268,7 +268,7 @@ onionoo MCP 接上 Claude Desktop 或 Claude Code 之后，可以直接提问：
 - **出国前评估**：[出差与研讨会的数字准备：表上没有的目的地](docs:scenarios/asia-travel/#ai-briefing)，记者与公民团体出国前查询目的地的 Tor 中继节点状况时，接上 onionoo MCP 可以取得能引用的 Onionoo 数字。
 - **延伸阅读**：[什么是 Tor](docs:tools/what-is-tor/)、[ASN 多样性与台湾的观测缺口](/projects/asn-coverage/asn-diversity/)。
 
-服务目前的版本是 v1.2.0，以 MIT 许可证发布。欢迎提出 issue、PR，也欢迎在 Matrix 一起讨论接下来要补上哪些任务导向工具。
+服务目前的版本是 v2.0.0，以 MIT 许可证发布。欢迎提出 issue、PR，也欢迎在 Matrix 一起讨论接下来要补上哪些任务导向工具。
 
 [^connector]: [Get started with custom connectors using remote MCP](https://support.claude.com/en/articles/11175166-get-started-with-custom-connectors-using-remote-mcp) - Claude Help Center（自定义连接器在免费、Pro、Max、Team、Enterprise 方案皆可使用，免费方案限一个）。
 
