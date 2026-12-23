@@ -1,0 +1,10 @@
+# 網站建置讀 Pulse 觀測資料的入口。公開的 https://anoni.net/api 會被 Cloudflare 快取 4 小時，每小時的重建要讀本機的那一份，
+# 建置用的帳號又連不到 127.0.0.1，所以另開一個位址，只轉到 Pulse 的 API。
+[Unit]
+Description=Pulse API，給網站建置用
+
+[Socket]
+ListenStream=127.0.0.2:8899
+
+[Install]
+WantedBy=sockets.target
