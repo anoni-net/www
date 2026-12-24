@@ -19,9 +19,9 @@ product = "docs"
 display = "anoni.net/docs"
 about = "about/"
 name = { zh-TW = "文件", zh-CN = "文档", en = "Docs" }
-summary.zh-TW = "從概念、工具到各種處境的準備，整理匿名網路與隱私的知識，也追蹤台灣的網路觀測與相關法規。"
-summary.zh-CN = "从概念、工具到各种处境的准备，整理匿名网络与隐私的知识，也追踪台湾的网络观测与相关法规。"
-summary.en = "Guides to anonymity networks and privacy, from concepts and tools to preparing for specific situations, plus Taiwan's network measurements and regulations."
+summary.zh-TW = "個人隱私手冊，從手機、帳號到上網紀錄，整理成可以照著做的步驟，也有各種處境的準備與緊急求救。"
+summary.zh-CN = "个人隐私手册，从手机、账号到上网记录，整理成可以照着做的步骤，也有各种处境的准备与紧急求助。"
+summary.en = "A personal privacy handbook with steps you can follow for your phone, accounts and browsing, plus guides for specific situations and emergency help."
 
 [[content]]
 icon = "newspaper-variant-outline"
