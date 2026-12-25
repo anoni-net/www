@@ -10,7 +10,7 @@
 
 社群自己寫的內容與程式稱為專案，各自一個 repo，掛在 `anoni.net` 底下的路徑。社群架設、由其他開源專案開發的軟體稱為服務，各自一個子網域。專案與服務的開發說明寫在各自的 repo。
 
-本站與文件站依讀者分工（toomore/anoni-net-ws#406）。文件站寫給剛開始接觸匿名網路與隱私的人，讀者可能還不知道 Tor、.onion 是什麼，整站可以存進裝置離線閱讀。本站展現社群的技術能力，讀者是技術同好、開源與公民科技社群、Tor 上游與合作單位，讀完要知道社群做過什麼、技術能力在哪裡，進而合作或加入。判斷不了一頁該放哪裡時問一句：讀之前需要先懂 Tor 嗎？需要就放本站。
+本站與文件站依讀者與內容的性質分工。文件站是個人隱私手冊，寫給剛開始接觸匿名網路與隱私的人，讀者可能還不知道 Tor、.onion 是什麼，整站可以存進裝置離線閱讀。本站展現社群的技術能力，讀者是技術同好、開源與公民科技社群、Tor 上游與合作單位，讀完要知道社群做過什麼、技術能力在哪裡，進而合作或加入。判斷不了一頁該放哪裡時問兩句：讀之前需要先懂 Tor 嗎？是幫助個人保護自己隱私的概念、工具或情境嗎？需要先懂 Tor，或屬於制度介紹、外部文件這類內容，就放本站。
 
 | 網址 | repo |
 |---|---|
@@ -36,6 +36,7 @@ uv run build.py --check  # 產生到暫存目錄並檢查，CI 跑同一個指�
 |---|---|
 | `pages/<語系>/` | 每一頁一個 Markdown 檔，三個語系的檔名要一致，`library/` 底下的章節頁例外 |
 | `updates/<語系>/` | 社群動態，一篇一個 Markdown 檔，見下方「社群動態」 |
+| `reports/<語系>/` | 觀測季報，見下方「觀測季報」 |
 | `data/` | 主題、專案、服務的資料，三個語系寫在同一筆 |
 | `site.toml` | 語系、導覽列、三個輸出目標與 onion、IPFS 的網址改寫 |
 | `strings.toml` | 模板裡的介面文字 |
@@ -43,6 +44,7 @@ uv run build.py --check  # 產生到暫存目錄並檢查，CI 跑同一個指�
 | `static/` | CSS、logo、PGP 公鑰等原樣複製的檔案 |
 | `extra/` | 只有部分目標需要的檔案，例如 clearnet 的 `llms.txt`，在 `site.toml` 指定 |
 | `icons/` | 內嵌的 SVG 圖示，來源與授權見該目錄的 README |
+| `tools/` | 部署、從文件站搬文章、產生季報、地圖與分享卡的腳本 |
 
 Markdown 裡的連結有三種寫法，建置時依語系展開：
 
@@ -60,7 +62,7 @@ sitemap 的 `lastmod` 取自 git 的 commit 日期。頁面看自己的原始檔
 
 onion 版本在寫檔前把 `https://anoni.net/docs` 這類 clearnet 網址改寫成 onion 位址，對照表在 `site.toml` 的 `[targets.onion.rewrite]`。`--check` 會檢查三個語系的頁面是否一致、站內連結是否找得到檔案，以及 onion 版本有沒有漏改的網址。頁面載入的圖片、影音與指令碼只能來自 anoni.net 的主機，引用其他網站的圖片時檢查不會通過，圖片先放到 assets.anoni.net 再引用。
 
-IPFS 版本給 anoni.net 的 IPFS 鏡像用（toomore/anoni-net-ws#422），整個網站掛在閘道的根目錄，文件站、新聞導讀與 mystery 在組裝時放進同一個根目錄。鏡像是備援，canonical、og、hreflang、結構化資料、sitemap 與 RSS 都指回 `https://anoni.net`。改寫的只有 `<body>` 裡 `href` 與 `src` 的網址，改成根目錄的相對路徑，內文寫出來的網址不動，也不載入流量統計。Gears 與 API 不在鏡像裡，連結維持 clearnet。assets.anoni.net 的圖片改成 `/assets/`，建置時把引用到的檔案列在輸出目錄旁的 `ipfs-assets.txt`，部署腳本照著複製進來。`--check` 會檢查 IPFS 版本的連結都改寫過、canonical 指向 anoni.net。
+IPFS 版本給 anoni.net 的 IPFS 鏡像用，整個網站掛在閘道的根目錄，文件站、新聞導讀與 mystery 在組裝時放進同一個根目錄。鏡像是備援，canonical、og、hreflang、結構化資料、sitemap 與 RSS 都指回 `https://anoni.net`。改寫的只有 `<body>` 裡 `href` 與 `src` 的網址，改成根目錄的相對路徑，內文寫出來的網址不動，也不載入流量統計。Gears、ESP32 工坊與 API 不在鏡像裡，連結維持 clearnet。assets.anoni.net 的圖片改成 `/assets/`，建置時把引用到的檔案列在輸出目錄旁的 `ipfs-assets.txt`，部署腳本照著複製進來。`--check` 會檢查 IPFS 版本的連結都改寫過、canonical 指向 anoni.net。
 
 clearnet 版本載入自架的 Umami 流量統計，設定在 `site.toml` 的 `[targets.clearnet.analytics]`，onion 與 IPFS 版本不載入。送出前的過濾寫在 `templates/_analytics.html.j2`，網址只留 `utm_source`、`utm_medium`、`utm_campaign`、`utm_content` 四個參數，螢幕尺寸捨去到百位，瀏覽器開了 Do Not Track 或 Global Privacy Control 時一筆都不送。自訂事件只送 `build.py` 的 `ANALYTICS_EVENTS` 列出的事件與值，目前沒有。`--check` 只放行結構化資料與這兩支 script，Umami 那支少了 `data-before-send`、`data-domains` 或 `data-do-not-track` 都不會通過。做法跟新聞導讀與文件站相同，2026-12 之前首頁只載入 Umami 本身，查詢字串原樣送出，也不理會 Do Not Track（anoni-net/www#123）。給讀者看的說明在「關於我們」的 `#privacy` 一節（`pages/<語系>/about.md`），改送出的欄位、事件或過濾方式時，三個語系一起更新。
 
@@ -74,11 +76,11 @@ clearnet 版本載入自架的 Umami 流量統計，設定在 `site.toml` 的 `[
 
 動態裡可以嵌入觀測季報的圖表，寫成 `<!-- rq-types@2026-q3 -->`，`@` 前面是季報的區塊名稱（`REPORT_BLOCKS`），後面是季度，圖表與那一期季報頁上的同一張一樣，從 `data/reports/<季度>.json` 畫出來。名稱或季度不存在時建置會停下來。
 
-寫給技術讀者的分析與翻譯導讀放在下方的「技術文章」。文件站的部落格在 2026-12 下架（toomore/anoni-net-ws#544），剩下的翻譯與分析搬到技術文章，網路政變重譯的說明併進導讀頁，文件站自己的兩篇更新回顧搬到 `updates/`。
+寫給技術讀者的分析與翻譯導讀放在下方的「技術文章」。文件站的部落格在 2026-12 下架，剩下的翻譯與分析搬到技術文章，網路政變重譯的說明併進導讀頁，文件站自己的兩篇更新回顧搬到 `updates/`。
 
 ## 技術文章
 
-`/articles/` 放寫給技術讀者的原理說明、社群自己的量測分析，以及上游專案技術文章的導讀。2026-10-13 文件站取消「進階」這一層，進階區的三頁與部落格裡需要先懂 Tor、密碼學或網路量測才讀得懂的文章搬到這裡（toomore/anoni-net-ws#406）。
+`/articles/` 放寫給技術讀者的原理說明、社群自己的量測分析，以及上游專案技術文章的導讀。2026-10-13 文件站取消「進階」這一層，進階區的三頁與部落格裡需要先懂 Tor、密碼學或網路量測才讀得懂的文章搬到這裡。
 
 每一篇是 `pages/<語系>/articles/<slug>.md`，跟一般頁面一樣三個語系都要有。front matter 除了 `title`、`description`，還要寫 `date`（`YYYY-MM-DD`，原文或首次發表的日期），頁面在標題下顯示日期，結構化資料是 Article。列表頁 `pages/<語系>/articles.md` 用 `<!-- articles -->` 放進由新到舊的清單，依年份分組，清單由 `build.py` 的 `articles_for()` 掃目錄產生，新增文章不必改列表頁。首頁的「技術文章」一節用 `<!-- latest-articles -->` 列出最新三篇，連到列表頁，導覽列沒有這一區的入口。
 
@@ -172,7 +174,7 @@ WWW_OG_RSYNC=<主機>:<目錄> uv run --with playwright tools/make_og_cards.py
 
 | 環境變數 | 用途 |
 |---|---|
-| `PULSE_API` | API 的位址，預設 `https://anoni.net/api`。m6 的部署腳本設成本機的 `http://127.0.0.1:8899/api` |
+| `PULSE_API` | API 的位址，預設 `https://anoni.net/api`。m6 的部署腳本設成 `http://127.0.0.2:8899/api`，由 `tools/systemd/anoni-pulse-build.socket` 轉到本機的 API |
 | `WWW_OFFLINE` | 設了就不讀任何外部資料（Pulse、Tor Metrics、OONI、APNIC、RIPE），只用 `.cache/` 裡現有的，沒有就當作讀不到。GitHub 上的 CI 用這個模式，幾秒就完成檢查 |
 
 讀到的資料寫進 `.cache/pulse/`，十分鐘內的建置直接用快取，部署腳本先 `--check` 再建置，同一輪只讀一次 API。API 沒有回應時退回舊的快取，頁面標示資料是快取。連快取都沒有時頁面顯示提示，建置照樣成功。GitHub 上的 CI 設了 `WWW_OFFLINE`，不連外部資料，直接走這條路，外部的 API 再慢也不影響檢查的時間。
@@ -197,7 +199,7 @@ WWW_OG_RSYNC=<主機>:<目錄> uv run --with playwright tools/make_og_cards.py
 
 文章與電子報需要其他範圍的地圖時，用 `tools/make_marker_map.py`。每張地圖一個設定檔，放在 `tools/maps/`，寫經緯度範圍、要上色的國家與編號的位置，國界資料與投影跟觀測地區地圖相同。地圖只放編號，地名寫在圖說，一張 SVG 三個語系共用，顏色用 `prefers-color-scheme` 切換深色模式。電子報不能用 SVG，加 `--png` 另外截成淺色與深色兩張 PNG。圖不進版控，上傳目的地放在環境變數 `WWW_MAP_RSYNC`，用法寫在工具開頭。兩組國家預設是主色較深、另一種色調較淺，設定檔可以用 `[colors]` 改成其他色值，各寫淺色與深色模式的一組。目前的設定檔有〈Geedge 外洩一年後的研究回顧〉的部署地點地圖，以及 FATF 系列〈FATF，制定防制洗錢國際標準的組織〉的灰名單與黑名單地圖（`fatf-lists-2026-10.toml`，黑名單比灰名單嚴重，用 `[colors]` 改成最醒目的一階，名單有異動時要重新產生）。
 
-有順序的分級（例如評分高低）用 `[[classes]]`，每一級寫國碼、淺色與深色模式的色值，依序對應 `c1`、`c2`……。小到看不見的島國用 `dots` 畫成同色的圓點，`dots` 要寫在 `[[classes]]` 之前，TOML 表格之後的鍵都屬於那個表格。`wrap = true` 讓地圖以太平洋為中心，整個環都在西半球的多邊形加 360 度，跨本初子午線的國家維持原樣。〈台灣洗錢防制的起源與監理現況〉的 APG 成員評分地圖（`fatf-apg-ratings.toml`）用了這三項，成員名單與評分的對照在工作區的 `research/fatf-taiwan/apg/`。
+有順序的分級（例如評分高低）用 `[[classes]]`，每一級寫國碼、淺色與深色模式的色值，依序對應 `c1`、`c2`……。小到看不見的島國用 `dots` 畫成同色的圓點，`dots` 要寫在 `[[classes]]` 之前，TOML 表格之後的鍵都屬於那個表格。`wrap = true` 讓地圖以太平洋為中心，整個環都在西半球的多邊形加 360 度，跨本初子午線的國家維持原樣。〈台灣洗錢防制的起源與監理現況〉的 APG 成員評分地圖（`fatf-apg-ratings.toml`）用了這三項。
 
 ## OONI 觀測涵蓋率
 
@@ -243,9 +245,9 @@ SVG 的畫布照手機的寬度設計，約 360 單位寬，桌機用 `max-width
 
 ## 匿名支付主題的 FATF 系列
 
-`/join/payments-research/fatf/` 是匿名支付主題底下介紹 FATF 的系列（規劃見 toomore/anoni-net-ws#510），第 2 篇〈FATF，制定防制洗錢國際標準的組織〉的圖由 [`fatf.py`](./fatf.py) 在建置時畫成內嵌的 SVG，Markdown 寫 `<!-- fatf-grey -->`、`<!-- fatf-share -->`、`<!-- fatf-ratings -->`、`<!-- fatf-groups -->`、`<!-- fatf-imf -->`。圖上的文字三個語系都在 `data/fatf.toml`，IMF 論文的數字也在那裡。全球體系與台灣位置的組織圖（`<!-- fatf-org -->`）用 HTML 排，文字可以換行，讀屏軟體照順序讀得到層級。9 個區域組織依字母排列，APG 放在第 7 個，三欄排列時落在最後一列的第一格，往下連到 APG 成員的短線才會接在它下方。第 1 篇〈台灣洗錢防制的起源與監理現況〉（`/join/payments-research/fatf/taiwan/`）的圖也在 `fatf.py`，Markdown 寫 `<!-- tw-str -->`、`<!-- tw-alert -->`。兆豐案的示意圖 `<!-- tw-mega -->` 用 HTML 排（`mega_flow`），文字在 `data/fatf.toml` 的 `[taiwan.mega]`，桌機三欄、手機一欄。虛擬通貨業者的申報件數 `<!-- tw-va -->` 留給第 3 篇使用，資料是 `data/fatf/tw-str.csv`（調查局年報的可疑交易報告件數）與 `data/fatf/tw-alert.csv`（金管會的警示帳戶季統計），整理方法見 toomore/anoni-net-ws#514。
+`/join/payments-research/fatf/` 是匿名支付主題底下介紹 FATF 的系列，第 2 篇〈FATF，制定防制洗錢國際標準的組織〉的圖由 [`fatf.py`](./fatf.py) 在建置時畫成內嵌的 SVG，Markdown 寫 `<!-- fatf-grey -->`、`<!-- fatf-share -->`、`<!-- fatf-ratings -->`、`<!-- fatf-groups -->`、`<!-- fatf-imf -->`。圖上的文字三個語系都在 `data/fatf.toml`，IMF 論文的數字也在那裡。全球體系與台灣位置的組織圖（`<!-- fatf-org -->`）用 HTML 排，文字可以換行，讀屏軟體照順序讀得到層級。9 個區域組織依字母排列，APG 放在第 7 個，三欄排列時落在最後一列的第一格，往下連到 APG 成員的短線才會接在它下方。第 1 篇〈台灣洗錢防制的起源與監理現況〉（`/join/payments-research/fatf/taiwan/`）的圖也在 `fatf.py`，Markdown 寫 `<!-- tw-str -->`、`<!-- tw-alert -->`。兆豐案的示意圖 `<!-- tw-mega -->` 用 HTML 排（`mega_flow`），文字在 `data/fatf.toml` 的 `[taiwan.mega]`，桌機三欄、手機一欄。虛擬通貨業者的申報件數 `<!-- tw-va -->` 留給第 3 篇使用，資料是 `data/fatf/tw-str.csv`（調查局年報的可疑交易報告件數）與 `data/fatf/tw-alert.csv`（金管會的警示帳戶季統計）。
 
-資料在 `data/fatf/`：`income-groups.csv` 是 2018/02 到 2026/10 每次全體大會的灰名單依世界銀行所得分組的國家數，`ratings.csv` 是以 2013 年評鑑方法完成的相互評鑑，每個司法管轄區達到實質或高度有效的項數。整理方法、來源與核對方式在工作區的 `research/fatf-grey-list/`，fatf-gafi.org 擋下自動下載，灰名單改用法務部調查局、美國 FinCEN 與紐西蘭內政部轉載的聲明。FATF 每年 2 月、6 月、10 月開會。名單有異動時在那邊加一列，重新產生之後複製過來，正文的數字一起改。`build.py --check` 會檢查各分組加總是否等於當次的國家數。
+資料在 `data/fatf/`：`income-groups.csv` 是 2018/02 到 2026/10 每次全體大會的灰名單依世界銀行所得分組的國家數，`ratings.csv` 是以 2013 年評鑑方法完成的相互評鑑，每個司法管轄區達到實質或高度有效的項數。fatf-gafi.org 擋下自動下載，灰名單改用法務部調查局、美國 FinCEN 與紐西蘭內政部轉載的聲明。FATF 每年 2 月、6 月、10 月開會。名單有異動時更新 CSV，正文的數字一起改。`build.py --check` 會檢查各分組加總是否等於當次的國家數。
 
 所得分組是有順序的類別，顏色用同一個 cyan 由深到淺。淺色模式用 900、800、600、400，深色模式另選 100、300、600、800，兩組都過了色階的明度單調、相鄰差距與淺端對底色的檢查。未分類用灰色斜線，斜線的 `<pattern>` 放在獨立的零尺寸 SVG，桌機與手機兩張圖共用。時間軸的兩張圖與 IMF 的圖在手機上換成較高的版本（`.fi-narrow`），在 560px 的斷點切換，文字不會被拉長。台灣篇的可疑交易報告與警示帳戶兩張圖類別多、橫軸文字長，手機版改成一列一根的橫向長條（`simple_hbars`），年份不會疊在一起。
 
@@ -313,7 +315,7 @@ Source for the `anoni.net` home page and community pages: who we are, how to tak
 
 Content and code written by the community are called projects. Each has its own repository and is served from a path under `anoni.net`. Software developed by other open-source projects and run by the community is called a service, and each service has its own subdomain. Projects and services document their development in their own repositories.
 
-This site and the docs site divide the work by reader (toomore/anoni-net-ws#406). The docs site is written for people just starting out with anonymity networks and privacy, who may not yet know what Tor or .onion is, and the whole site can be saved for offline reading. This site shows the community's technical work, for technical peers, the open-source and civic-tech communities, Tor upstream and partner organisations, who should come away knowing what the community has built and where its skills lie, and then work with us or join. When you cannot tell where a page belongs, ask whether a reader needs to understand Tor before reading it. If so, it belongs here.
+This site and the docs site divide the work by reader and by kind of content. The docs site is a personal privacy handbook for people just starting out with anonymity networks and privacy, who may not yet know what Tor or .onion is, and the whole site can be saved for offline reading. This site shows the community's technical work, for technical peers, the open-source and civic-tech communities, Tor upstream and partner organisations, who should come away knowing what the community has built and where its skills lie, and then work with us or join. When you cannot tell where a page belongs, ask two questions. Does a reader need to understand Tor first? Is it a concept, tool or situation that helps individuals protect their own privacy? Pages that need Tor knowledge first, explain institutions or carry outside documents belong here.
 
 | URL | Repository |
 |---|---|
@@ -339,6 +341,7 @@ We do not use an off-the-shelf static site generator. `build.py` reads the Markd
 |---|---|
 | `pages/<locale>/` | One Markdown file per page; file names must match across the three locales, except the chapter pages under `library/` |
 | `updates/<locale>/` | Community updates, one Markdown file per post (see "Community updates" below) |
+| `reports/<locale>/` | The quarterly measurement reports (see "Quarterly reports" below) |
 | `data/` | Topics, projects and services, with all three locales in the same entry |
 | `site.toml` | Locales, the navigation bar, the three output targets and the onion and IPFS URL rewrites |
 | `strings.toml` | Interface text used in the templates |
@@ -346,6 +349,7 @@ We do not use an off-the-shelf static site generator. `build.py` reads the Markd
 | `static/` | Files copied as they are, such as the CSS, the logo and the PGP public key |
 | `extra/` | Files only some targets need, such as `llms.txt` for clearnet, listed in `site.toml` |
 | `icons/` | Inline SVG icons; their sources and licenses are in that directory's README |
+| `tools/` | Scripts for deployment, moving pages from the docs site, and producing quarterly reports, maps and share cards |
 
 Links in Markdown come in three forms, expanded for each locale at build time:
 
@@ -363,7 +367,7 @@ The sitemap's `lastmod` comes from git commit dates. A page uses its own source 
 
 Before writing files, the onion build rewrites clearnet URLs such as `https://anoni.net/docs` to their onion addresses, using the table in `[targets.onion.rewrite]` in `site.toml`. `--check` verifies that the three locales have matching pages, that internal links resolve to files, and that no clearnet URL was missed in the onion build. Images, media and scripts that a page loads must come from anoni.net hosts. A page that embeds an image from another site fails the check, so upload the image to assets.anoni.net first.
 
-The IPFS build is for anoni.net's IPFS mirror (toomore/anoni-net-ws#422), which mounts the whole site at the gateway's root, with the docs site, the news digest and the mysteries added under the same root when it is assembled. The mirror is a fallback, so canonical, og, hreflang, structured data, the sitemap and RSS all point back to `https://anoni.net`; only `href` and `src` in the `<body>` become root-relative, URLs written in the text stay as they are, and no analytics are loaded. Gears and the API are not in the mirror, so links to them stay on clearnet. Images on assets.anoni.net become `/assets/`: the build lists the files it uses in `ipfs-assets.txt` next to the output directory, and the deployment script copies them in. `--check` verifies that the IPFS build's links were all rewritten and that its canonical points to anoni.net.
+The IPFS build is for anoni.net's IPFS mirror, which mounts the whole site at the gateway's root, with the docs site, the news digest and the mysteries added under the same root when it is assembled. The mirror is a fallback, so canonical, og, hreflang, structured data, the sitemap and RSS all point back to `https://anoni.net`; only `href` and `src` in the `<body>` become root-relative, URLs written in the text stay as they are, and no analytics are loaded. Gears, the ESP32 Workshop and the API are not in the mirror, so links to them stay on clearnet. Images on assets.anoni.net become `/assets/`: the build lists the files it uses in `ipfs-assets.txt` next to the output directory, and the deployment script copies them in. `--check` verifies that the IPFS build's links were all rewritten and that its canonical points to anoni.net.
 
 The clearnet build loads the self-hosted Umami analytics, configured under `[targets.clearnet.analytics]` in `site.toml`; the onion and IPFS builds do not load it. Every hit first passes the filter in `templates/_analytics.html.j2`: URLs keep only the four parameters `utm_source`, `utm_medium`, `utm_campaign` and `utm_content`, screen sizes are rounded down to the hundred, and nothing is sent when the browser has Do Not Track or Global Privacy Control on. Custom events are sent only if they and their values are listed in `ANALYTICS_EVENTS` in `build.py`, and there are none yet. `--check` allows only structured data and these two scripts, and fails if the Umami script lacks `data-before-send`, `data-domains` or `data-do-not-track`. This matches the news digest and the docs site. Before 2026-12 the home page loaded Umami on its own, sending query strings as they were and ignoring Do Not Track (anoni-net/www#123). The reader-facing explanation is the `#privacy` section of the About page (`pages/<lang>/about.md`); update all three languages whenever the fields, events or filtering change.
 
@@ -377,11 +381,11 @@ Each entry can carry a tag: `New` (a project or service going live), `Event` (ev
 
 A post can embed a chart from a quarterly report by writing `<!-- rq-types@2026-q3 -->`: the report block name (`REPORT_BLOCKS`) before the `@` and the quarter after it. The chart is the same one shown on that quarter's report page, drawn from `data/reports/<quarter>.json`, and the build stops if the name or the quarter does not exist.
 
-Analyses and research guides written for technical readers go in "Articles" below. The docs site's blog was retired in 2026-12 (toomore/anoni-net-ws#544): its remaining translations and analyses moved to Articles, the note on the retranslation of The Internet Coup was folded into that report's overview page, and the docs site's two update reviews moved to `updates/`.
+Analyses and research guides written for technical readers go in "Articles" below. The docs site's blog was retired in 2026-12: its remaining translations and analyses moved to Articles, the note on the retranslation of The Internet Coup was folded into that report's overview page, and the docs site's two update reviews moved to `updates/`.
 
 ## Articles
 
-`/articles/` holds protocol and cryptography explainers, the community's own measurement studies, and guides to technical writing from upstream projects. On 2026-10-13 the docs site dropped its Advanced section, and the three Advanced pages, together with the blog posts that only make sense once you know Tor, cryptography or network measurement, moved here (toomore/anoni-net-ws#406).
+`/articles/` holds protocol and cryptography explainers, the community's own measurement studies, and guides to technical writing from upstream projects. On 2026-10-13 the docs site dropped its Advanced section, and the three Advanced pages, together with the blog posts that only make sense once you know Tor, cryptography or network measurement, moved here.
 
 Each article is `pages/<locale>/articles/<slug>.md` and, like any page, needs all three locales. Besides `title` and `description`, the front matter needs `date` (`YYYY-MM-DD`, when the piece or its original was first published); the page shows the date under the title and its structured data is an Article. The list page `pages/<locale>/articles.md` places a newest-first list, grouped by year, with `<!-- articles -->`. `articles_for()` in `build.py` builds the list by scanning the directory, so adding an article does not require editing the list page. The home page's Articles section lists the newest three with `<!-- latest-articles -->` and links to the list page; the navigation bar has no entry for this section.
 
@@ -475,7 +479,7 @@ At build time [`pulse.py`](./pulse.py) reads each country's data from Pulse's `/
 
 | Environment variable | Purpose |
 |---|---|
-| `PULSE_API` | The API address, `https://anoni.net/api` by default. The deploy script on m6 sets it to the local `http://127.0.0.1:8899/api` |
+| `PULSE_API` | The API address, `https://anoni.net/api` by default. The deploy script on m6 sets it to `http://127.0.0.2:8899/api`, which `tools/systemd/anoni-pulse-build.socket` forwards to the local API |
 | `WWW_OFFLINE` | When set, nothing is read from outside (Pulse, Tor Metrics, OONI, APNIC, RIPE); only what is already in `.cache/` is used, and anything missing counts as unavailable. CI on GitHub runs in this mode and finishes in seconds |
 
 Responses are written to `.cache/pulse/`, and builds within ten minutes reuse the cache. The deploy script runs `--check` before building, so each run reads the API only once. When the API does not respond, the build falls back to the old cache and the page says the data is cached. With no cache at all the page shows a notice and the build still succeeds. CI on GitHub sets `WWW_OFFLINE` and takes that path directly without going online, so a slow external API never slows the check down.
@@ -500,7 +504,7 @@ Each quarterly report opens with the same map. The `countries` in that quarter's
 
 For maps with other extents in articles and newsletters, use `tools/make_marker_map.py`. Each map has a config file in `tools/maps/` giving the longitude and latitude range, the countries to colour and where the numbered markers go; the boundary data and projection match the observation map. The map carries only numbers, with place names in the caption, so one SVG serves all three languages, and `prefers-color-scheme` switches it to dark mode. Newsletters cannot use SVG, so `--png` also renders light and dark PNGs. The images are not committed; the upload destination is the `WWW_MAP_RSYNC` environment variable, and usage is at the top of the tool. By default the primary group is the darker colour and the secondary group the lighter one; a config can set other fills with `[colors]`, giving a light-mode and a dark-mode value for each. The current configs are the deployment map in "One Year of Research on the Geedge Leak" and the grey and black list map in the FATF series article on the FATF itself (`fatf-lists-2026-10.toml`, which uses `[colors]` to give the black list the most prominent step; regenerate it when the lists change).
 
-Ordered classes, such as rating levels, go in `[[classes]]`: each level lists country codes and a light-mode and dark-mode fill, mapped in order to `c1`, `c2` and so on. Island states too small to see are drawn as dots in the same colour via `dots`, which must come before `[[classes]]` because every key after a TOML table belongs to it. `wrap = true` centres the map on the Pacific by adding 360 degrees to rings lying wholly in the western hemisphere, leaving countries that straddle the prime meridian alone. The APG member ratings map in the Taiwan article (`fatf-apg-ratings.toml`) uses all three; the member list and its matching to the ratings are in the workspace under `research/fatf-taiwan/apg/`.
+Ordered classes, such as rating levels, go in `[[classes]]`: each level lists country codes and a light-mode and dark-mode fill, mapped in order to `c1`, `c2` and so on. Island states too small to see are drawn as dots in the same colour via `dots`, which must come before `[[classes]]` because every key after a TOML table belongs to it. `wrap = true` centres the map on the Pacific by adding 360 degrees to rings lying wholly in the western hemisphere, leaving countries that straddle the prime meridian alone. The APG member ratings map in the Taiwan article (`fatf-apg-ratings.toml`) uses all three.
 
 ## OONI Coverage
 
@@ -546,9 +550,9 @@ Sequential steps are written in Markdown as an `ol.flow`: each step has a number
 
 ## The FATF series on anonymous payments
 
-`/join/payments-research/fatf/` is the series on the FATF under the anonymous payments theme (planned in toomore/anoni-net-ws#510). The charts in part 2, on the FATF itself, are drawn as inline SVG at build time by [`fatf.py`](./fatf.py) and placed in Markdown with `<!-- fatf-grey -->`, `<!-- fatf-share -->`, `<!-- fatf-ratings -->`, `<!-- fatf-groups -->` and `<!-- fatf-imf -->`. All chart text, in all three locales, is in `data/fatf.toml`, along with the figures from the IMF paper. The organisation chart of the Global Network and Taiwan's place in it (`<!-- fatf-org -->`) is laid out in HTML, so text wraps and screen readers follow the hierarchy. The nine regional bodies are in alphabetical order except the APG, which is seventh so that it lands first in the last row of the three-column grid, directly above the line to its member breakdown. The charts in part 1, on Taiwan's anti-money laundering regime (`/join/payments-research/fatf/taiwan/`), are also in `fatf.py`, placed with `<!-- tw-str -->` and `<!-- tw-alert -->`, plus the Mega Bank diagram `<!-- tw-mega -->`, laid out in HTML by `mega_flow` with its text under `[taiwan.mega]` in `data/fatf.toml` (three columns on desktop, one on phones); the virtual asset report chart `<!-- tw-va -->` is kept for part 3. Their data is `data/fatf/tw-str.csv` (suspicious transaction reports from the Investigation Bureau's annual reports) and `data/fatf/tw-alert.csv` (the Financial Supervisory Commission's quarterly flagged-account statistics); how they were compiled is in toomore/anoni-net-ws#514.
+`/join/payments-research/fatf/` is the series on the FATF under the anonymous payments theme. The charts in part 2, on the FATF itself, are drawn as inline SVG at build time by [`fatf.py`](./fatf.py) and placed in Markdown with `<!-- fatf-grey -->`, `<!-- fatf-share -->`, `<!-- fatf-ratings -->`, `<!-- fatf-groups -->` and `<!-- fatf-imf -->`. All chart text, in all three locales, is in `data/fatf.toml`, along with the figures from the IMF paper. The organisation chart of the Global Network and Taiwan's place in it (`<!-- fatf-org -->`) is laid out in HTML, so text wraps and screen readers follow the hierarchy. The nine regional bodies are in alphabetical order except the APG, which is seventh so that it lands first in the last row of the three-column grid, directly above the line to its member breakdown. The charts in part 1, on Taiwan's anti-money laundering regime (`/join/payments-research/fatf/taiwan/`), are also in `fatf.py`, placed with `<!-- tw-str -->` and `<!-- tw-alert -->`, plus the Mega Bank diagram `<!-- tw-mega -->`, laid out in HTML by `mega_flow` with its text under `[taiwan.mega]` in `data/fatf.toml` (three columns on desktop, one on phones); the virtual asset report chart `<!-- tw-va -->` is kept for part 3. Their data is `data/fatf/tw-str.csv` (suspicious transaction reports from the Investigation Bureau's annual reports) and `data/fatf/tw-alert.csv` (the Financial Supervisory Commission's quarterly flagged-account statistics).
 
-The data is in `data/fatf/`: `income-groups.csv` counts grey-listed jurisdictions by World Bank income group at every plenary from February 2018 to October 2026, and `ratings.csv` has the number of effectiveness outcomes, in evaluations under the 2013 methodology, each jurisdiction had rated substantial or high. How it was compiled, sourced and checked is in `research/fatf-grey-list/` in the workspace. fatf-gafi.org blocks automated downloads, so the grey lists come from the statements as republished by Taiwan's Investigation Bureau, US FinCEN and New Zealand's Department of Internal Affairs. The FATF meets every February, June and October; when the lists change, add a row there, regenerate, copy the file over and update the numbers in the text. `build.py --check` verifies that the income groups add up to each plenary's total.
+The data is in `data/fatf/`: `income-groups.csv` counts grey-listed jurisdictions by World Bank income group at every plenary from February 2018 to October 2026, and `ratings.csv` has the number of effectiveness outcomes, in evaluations under the 2013 methodology, each jurisdiction had rated substantial or high. fatf-gafi.org blocks automated downloads, so the grey lists come from the statements as republished by Taiwan's Investigation Bureau, US FinCEN and New Zealand's Department of Internal Affairs. The FATF meets every February, June and October; when the lists change, update the CSV and the numbers in the text. `build.py --check` verifies that the income groups add up to each plenary's total.
 
 Income groups are ordered categories, so they use one cyan from dark to light: steps 900, 800, 600 and 400 in light mode, and 100, 300, 600 and 800 chosen separately for dark mode. Both sets pass the ramp checks for monotone lightness, adjacent contrast and the light end against the surface. Unclassified uses a grey hatch; its `<pattern>` lives in a separate zero-size SVG shared by the desktop and phone charts. The two time-series charts and the IMF chart switch to a taller phone version (`.fi-narrow`) at the 560px breakpoint, so text is never stretched. In the Taiwan article, the suspicious transaction report and flagged-account charts have many categories with long labels, so their phone version is a horizontal bar chart with one row per category (`simple_hbars`), keeping the year labels apart.
 
@@ -558,7 +562,7 @@ Content on the site falls into three categories, projects, services and topics, 
 
 | Category | Definition | Examples | Page | Data |
 |---|---|---|---|---|
-| Project | Content or code written by the community, with its own roadmap and contributors | docs, news, Gears, Vessel, mystery, onionoo-mcp, Pulse, ASN Coverage | `/projects/` | `data/projects.toml` |
+| Project | Content or code written by the community, with its own roadmap and contributors | docs, news, Gears, Vessel, mystery, ESP32 Workshop, onionoo-mcp, Pulse, ASN Coverage | `/projects/` | `data/projects.toml` |
 | Service | Software developed by other open-source projects, set up and run by the community | Matrix, CryptPad, Etherpad, SearXNG, Send, Formbricks | `/services/` | `data/services.toml` |
 | Topic | A direction for the year's work that readers can take up and join, rather than a finished product | Personal privacy guides for 2026, building Tor relays on campuses, anonymous payments | `/join/` | `data/topics.toml` |
 
