@@ -1,6 +1,6 @@
 ---
-title: QR Code Frame Stream Format and Capacity Trade-offs
-description: How the docs site's QR code frame stream splits a file into frames, the byte layout of each frame, and how resolution and glare tests set its five sizes.
+title: QR Code Frame Stream Format and Capacity
+description: How the QR code frame stream splits a file, the byte layout of each frame, and how resolution and glare tests set its sizes.
 date: 2026-12-24
 ---
 
