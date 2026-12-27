@@ -110,7 +110,7 @@ The numbers are citable. They come from the Tor Project's own [Onionoo](https://
 
 The service does **not** store any Onionoo data. It only forwards requests and reshapes responses. The upstream is the Tor Project's [Onionoo service](https://onionoo.torproject.org).
 
-- **Hosted instance**: <https://onionoo.anoni.net>
+- **Hosted instance**: `https://onionoo.anoni.net`
 - **Swagger UI**: <https://onionoo.anoni.net/docs>
 - **MCP endpoint**: `https://onionoo.anoni.net/mcp` (Streamable HTTP)
 - **Source code**: <https://github.com/anoni-net/onionoo-fastapi> (MIT, currently v2.0.0)

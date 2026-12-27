@@ -7,7 +7,7 @@ kind: new
 
 ![onionoo MCP 上线](https://assets.anoni.net/updates/post-update-6ce5f133.png){ .shot }
 
-匿名网络社区自架的 `onionoo-fastapi` 服务以 v1.0.0 对外公开，站点位于 <https://onionoo.anoni.net>。它把 Tor Project 官方的 [Onionoo](https://metrics.torproject.org/onionoo.html) API 包成两种接口，一个是补上 OpenAPI 规范的语义化 HTTP API，一个是 Model Context Protocol（MCP）server。
+匿名网络社区自架的 `onionoo-fastapi` 服务以 v1.0.0 对外公开，站点位于 [onionoo.anoni.net](https://onionoo.anoni.net/docs)。它把 Tor Project 官方的 [Onionoo](https://metrics.torproject.org/onionoo.html) API 包成两种接口，一个是补上 OpenAPI 规范的语义化 HTTP API，一个是 Model Context Protocol（MCP）server。
 
 接上 Claude Desktop、Cursor、Claude Code 等支持 MCP 的客户端后，用一句中文就能问「台湾目前有几个 Tor 中继节点，总带宽多少，前五大 ASN 是哪些」。AI 代理会自己拆问题、选工具、查数据、整理出可读报告，不必先学 Onionoo 的字段定义才能开始研究。
 

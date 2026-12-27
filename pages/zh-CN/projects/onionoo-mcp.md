@@ -110,7 +110,7 @@ lead: 在云端 AI 助手贴上一个网址，就能用中文查询各地的 Tor
 
 服务本身**不存储**任何 Onionoo 数据，只负责转发与重新包装响应，上游数据来自 Tor Project 的 [Onionoo 服务](https://onionoo.torproject.org)。
 
-- **服务站点**：<https://onionoo.anoni.net>
+- **服务站点**：`https://onionoo.anoni.net`
 - **Swagger UI**：<https://onionoo.anoni.net/docs>
 - **MCP 端点**：`https://onionoo.anoni.net/mcp`（Streamable HTTP）
 - **源码**：<https://github.com/anoni-net/onionoo-fastapi>（MIT 许可证，当前版本 v2.0.0）
