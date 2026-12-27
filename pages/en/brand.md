@@ -330,11 +330,11 @@ The brand green and orange fall short of 4.5:1 contrast on white, which is not e
 - Category tags and section markers
 - Not for general calls to action or decoration
 
-**Announcement tags** (inline tags in the community updates list, the home page's latest updates and the docs site's blog announcements)
+**Announcement tags** (inline tags in the community updates list and the home page's latest updates)
 
 - `New` uses `--brand-cyan-600`, for a project or service going live
 - `Event` uses `--accent-action`, for event announcements and recaps
-- `Update` uses `--neutral-muted` (grey), for progress reports. It used to share the privacy track's green, but the community site also shows the track cards, so readers could take the two as related; it switched to grey in October 2026. The docs site still uses green and will follow when its colours are revised
+- `Update` uses `--neutral-muted` (grey), for progress reports. It used to share the privacy track's green, but the community site also shows the track cards, so readers could take the two as related; it switched to grey in October 2026
 - Posts sharing the community's views, positions or experience carry no tag
 - Small text on the web uses the values in the web variants table; `New` in small text uses `--brand-cyan-800`
 
@@ -346,7 +346,7 @@ Four sites live under anoni.net. They share the logo and the tokens above, and e
 |---|---|---|---|
 | [anoni.net](https://anoni.net/en/) | White, logo plus `anoni.net` | Every page aligns to the same left and right edges, with an "On this page" column on document pages. Structure in neutral greys, cyan kept for interaction and identity | `static/css/site.css` in `anoni-net/www` |
 | [anoni.net/gears](https://anoni.net/gears/) | `--brand-cyan-50` with dark text, logo plus "File Workbench" with a Gears badge; a blue-grey one step above the background in dark mode | A hand-written tool interface with the file tray on the left and tool icons in the category colours | `src/styles.css` in `anoni-net/gears` |
-| [anoni.net/docs](docs:) | `--brand-cyan-800` with white text | Material for MkDocs, sidebar in the guide category colours | `docs/*/stylesheets/extra.css` in `anoni-net/docs` |
+| [anoni.net/docs](docs:) | `--brand-cyan-800` with white text | Material for MkDocs. Neutral greys for structure, cyan for interaction, four kinds of callout. The dark-mode header is `#004b69` | `docs/*/stylesheets/extra.css` in `anoni-net/docs` |
 | [anoni.net/news](https://anoni.net/news/en/) | `--brand-cyan-900` with white text, an ink tone | A hand-written single-column layout with serif headings | `static/css/news.css` in `anoni-net/news` |
 
 From light to dark the headers run top level, File Workbench, docs, news, so the sites are easy to tell apart side by side.
@@ -387,7 +387,7 @@ The greys extend from `--neutral-muted` (`#546e7a`) and carry a little blue, so 
 
 ### Icon category colours
 
-Lists and cards on the home, Take part, About and Projects pages start with a round icon, and the colour of its ring says which kind of work the item belongs to. Until October 2026 only the three tracks had colours and everything else was grey, which told readers nothing, so the set was extended to eight categories. The first three reuse the structural secondaries of the three tracks. The other five were derived in OKLCH at a similar lightness and chroma, and all eight reach at least 4.5:1 against both the light and the dark background. These colours are used on the community site and in File Workbench; the docs site keeps Material's palette.
+Lists and cards on the home, Take part, About and Projects pages start with a round icon, and the colour of its ring says which kind of work the item belongs to. Until October 2026 only the three tracks had colours and everything else was grey, which told readers nothing, so the set was extended to eight categories. The first three reuse the structural secondaries of the three tracks. The other five were derived in OKLCH at a similar lightness and chroma, and all eight reach at least 4.5:1 against both the light and the dark background. These colours are used on the community site and in File Workbench; card icons on the docs site are neutral grey.
 
 | Token | Category | Light mode | Dark mode | Used for |
 |---|---|---|---|---|
@@ -404,12 +404,14 @@ Adding a `cat-<category>` class to an icon, a whole list or a card applies the c
 
 ### Colours used only on the docs site
 
-- **Guide category colours** (`--guide-*`) identify sections in the docs sidebar and appear nowhere else
-- **Material interface colours** (the set that moves the light-mode header to `--brand-cyan-800`) only concern the Material theme
+- **Callout amber and red** (`--ui-caution-*`, `--ui-stop-*`) mark "caution" and "act now" and appear nowhere else
+- **Material interface colours** (header, link and button values in light and dark mode) only concern the Material theme
+
+Until December 2026 the docs sidebar also had a set of guide category colours (`--guide-*`). Headings, icons and dividers now tell the categories apart, and the set is retired.
 
 When News or the top-level site needs an accent, follow "Using the colours" above, and keep the emergency red for emergencies.
 
-The guide category colours, the Material interface colours, the diagram palette and the social cards are specified in the [Docs Visual Guide](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md).
+The interface colours, the callouts, the diagram palette and the social cards are specified in the [Docs Visual Guide](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md).
 
 ## <i data-icon="alert-octagon-outline"></i> Incorrect use
 
@@ -434,7 +436,7 @@ The guide category colours, the Material interface colours, the diagram palette 
 
 ## <i data-icon="link-variant"></i> Next
 
-- [Docs Visual Guide](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md): guide category colours, how to make diagrams, and social cards
+- [Docs Visual Guide](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md): interface colours, how to make diagrams, and social cards
 - [Contributor Handbook](/join/contributor-handbook/): the overall contribution process, PR conventions, and translation workflow
 - [Services](/services/): the Matrix, CryptPad, Etherpad, SearXNG, Send, and Formbricks instances the community hosts, with entry points and account requirements
 - [2026 roadmap](/join/roadmap-2026/): the three tracks and the schedule
