@@ -7,7 +7,7 @@ kind: new
 
 ![onionoo MCP launch](https://assets.anoni.net/updates/post-update-6ce5f133.png){ .shot }
 
-The community-hosted `onionoo-fastapi` service is now public at <https://onionoo.anoni.net>, released as v1.0.0. It wraps the Tor Project's official [Onionoo](https://metrics.torproject.org/onionoo.html) API in two interfaces: a semantic HTTP API with a full OpenAPI document, and a Model Context Protocol (MCP) server.
+The community-hosted `onionoo-fastapi` service is now public at [onionoo.anoni.net](https://onionoo.anoni.net/docs), released as v1.0.0. It wraps the Tor Project's official [Onionoo](https://metrics.torproject.org/onionoo.html) API in two interfaces: a semantic HTTP API with a full OpenAPI document, and a Model Context Protocol (MCP) server.
 
 Connect it to Claude Desktop, Cursor, Claude Code, or any MCP-capable client and you can ask a single question like "how many running Tor relays does Taiwan have right now, what is the total bandwidth, and what are the top five ASNs?" The agent breaks the question down, picks tools, fetches the data, and returns a readable summary. You do not need to learn Onionoo's field schema before starting research.
 
