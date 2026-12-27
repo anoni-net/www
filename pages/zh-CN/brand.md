@@ -330,11 +330,11 @@ wordmark 的文字已经转成路径，不论打开的设备有没有安装字�
 - 分类 tag、章节区隔的视觉标记
 - 不用在一般 CTA 或装饰
 
-**公告 tag**（社区动态列表、首页「最新动态」与文档站 blog 公告区的 inline tag）
+**公告 tag**（社区动态列表与首页「最新动态」的 inline tag）
 
 - `新增` 用 `--brand-cyan-600`（cyan 系的强调色），标示项目或服务上线
 - `活动` 用 `--accent-action`（橙），标示活动公告与回顾
-- `更新` 用 `--neutral-muted`（灰），标示工作进度。原本与个人隐私指引同用绿色，由于主网站同时有主题卡片，读者容易误以为两者相关。2026-10 起改成灰色，文档站目前仍是绿色，之后调整配色时一并修改
+- `更新` 用 `--neutral-muted`（灰），标示工作进度。原本与个人隐私指引同用绿色，由于主网站同时有主题卡片，读者容易误以为两者相关。2026-10 起改成灰色
 - 社区的观点、立场与经验不加标签
 - 网页上的小字用「网页上的深浅版本」那张表的色值，`新增` 的小字用 `--brand-cyan-800`
 
@@ -346,7 +346,7 @@ anoni.net 底下有四个网站，共用同一组 logo 与上方的色票。各�
 |---|---|---|---|
 | [anoni.net](https://anoni.net/zh-cn/) | 白底，logo 加 `anoni.net` | 全站对齐同一组左右边界，文档页右侧放本页内容。结构用中性灰阶，cyan 留给交互与识别 | `anoni-net/www` 的 `static/css/site.css` |
 | [anoni.net/gears](https://anoni.net/gears/) | `--brand-cyan-50` 底、深色字，logo 加「文件工作台」与 Gears 标记，深色模式改用比背景亮一阶的蓝灰 | 自行开发的工具界面，左侧是暂存区，工具的图标圈用分类色 | `anoni-net/gears` 的 `src/styles.css` |
-| [anoni.net/docs](docs:) | `--brand-cyan-800` 底、白字 | Material for MkDocs，侧栏用指南分类色 | `anoni-net/docs` 的 `docs/*/stylesheets/extra.css` |
+| [anoni.net/docs](docs:) | `--brand-cyan-800` 底、白字 | Material for MkDocs，结构用中性灰，cyan 留给交互，提示框分四种。深色模式的页首是 `#004b69` | `anoni-net/docs` 的 `docs/*/stylesheets/extra.css` |
 | [anoni.net/news](https://anoni.net/news/zh-cn/) | `--brand-cyan-900` 底、白字，墨色调 | 自行开发的单栏版面，标题用宋体 | `anoni-net/news` 的 `static/css/news.css` |
 
 页首颜色由浅到深依次是顶层网站、文件工作台、文档站、新闻导读，并排时一眼就能分辨。
@@ -387,7 +387,7 @@ anoni.net 底下有四个网站，共用同一组 logo 与上方的色票。各�
 
 ### 图标的分类色
 
-首页、参与、关于与项目页的列表与卡片，前面有一个圆形图标，图标圈的颜色代表这一项属于哪一类工作。2026-10 以前只有三大主题有颜色，其他项目一律灰色，看不出灰色代表什么，所以扩充成八类。前三类沿用三大主题的结构性次色，后五类在 OKLCH 色彩空间用相近的明度与彩度补出色相，八色在白底与深色底的对比都在 4.5 以上。这组颜色用在社区首页与文件工作台，文档站沿用 Material 的配色。
+首页、参与、关于与项目页的列表与卡片，前面有一个圆形图标，图标圈的颜色代表这一项属于哪一类工作。2026-10 以前只有三大主题有颜色，其他项目一律灰色，看不出灰色代表什么，所以扩充成八类。前三类沿用三大主题的结构性次色，后五类在 OKLCH 色彩空间用相近的明度与彩度补出色相，八色在白底与深色底的对比都在 4.5 以上。这组颜色用在社区首页与文件工作台，文档站的卡片图标用中性灰。
 
 | Token | 类别 | 浅色模式 | 深色模式 | 用在哪里 |
 |---|---|---|---|---|
@@ -404,12 +404,14 @@ anoni.net 底下有四个网站，共用同一组 logo 与上方的色票。各�
 
 ### 只在文档站用的颜色
 
-- **指南分类色**（`--guide-*`）是文档站侧栏的导航识别色，只在文档站出现
-- **Material 的界面色**（亮色模式页首改用 `--brand-cyan-800` 那组）只跟 Material 主题有关
+- **提示框的琥珀与红**（`--ui-caution-*`、`--ui-stop-*`）标示「注意」与「立刻处理」，只在文档站出现
+- **Material 的界面色**（页首、链接与按钮在亮色与深色模式的色值）只跟 Material 主题有关
+
+2026-12 以前文档站的侧栏另有一组指南分类色（`--guide-*`），现在改用标题、图标与分隔线区分，不再使用。
 
 新闻导读与顶层网站需要 accent 时照上方的「配色使用守则」，紧急红只用在紧急场景。
 
-指南分类色、Material 界面色、示意图用色与社交分享卡的规格写在[文档站的视觉规范](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md)。
+界面的颜色分工、提示框、示意图用色与社交分享卡的规格写在[文档站的视觉规范](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md)。
 
 ## <i data-icon="alert-octagon-outline"></i> 错误用法
 
@@ -434,7 +436,7 @@ anoni.net 底下有四个网站，共用同一组 logo 与上方的色票。各�
 
 ## <i data-icon="link-variant"></i> 接下来
 
-- [文档站的视觉规范](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md)：指南分类色、示意图的制作方式与社交分享卡
+- [文档站的视觉规范](https://github.com/anoni-net/docs/blob/main/docs/VISUAL_GUIDE.md)：界面的颜色分工、示意图的制作方式与社交分享卡
 - [贡献者百科](/join/contributor-handbook/)：整体贡献流程、PR 规范、翻译流程
 - [服务](/services/)：社区自架的 Matrix、CryptPad、Etherpad、SearXNG、Send、Formbricks 的入口与账号需求
 - [2026 年度路线图](/join/roadmap-2026/)：三大主题与时程
