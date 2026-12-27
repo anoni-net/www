@@ -97,6 +97,7 @@ Two exceptions. An organization acting as an agent keeps the plain verb when the
 The edits that come up most in review:
 
 - Delete the throat-clearing opener. `Let us first lay out the basics of CryptPad. It is...` becomes `CryptPad is...`. Start with the content instead of announcing what is coming.
+- Do not announce a count in place of the content, as in "six things to agree" or "there are three key points". Name the content instead, so the heading `Six things to agree` becomes `What to agree`.
 - Cut filler transitions: "essentially", "in other words", "to put it plainly". Delete rather than replace where possible.
 - Replace an abstract placeholder with the actual content. `The next section explains why that conclusion does not hold` becomes `The usage figures in the next section contradict it`.
 - Use a metaphor once in a while at most. Do not carry a whole piece on one, and do not stack the same metaphor twice in a sentence. `Each new relay in Taiwan puts another entrance on the map` becomes `Each new relay in Taiwan gives people nearby one more unblocked way into Tor`.
