@@ -70,6 +70,19 @@ Full Traditional Chinese translations of long external documents, such as resear
 
 If you are not sure where an article belongs, ask on Matrix before opening a PR, rather than moving it afterwards.
 
+### When to add a scenario
+
+The scenarios section is one shared set of preparations (device checks, a contact plan, handing over files and shared devices, all in `tools/`) plus what differs in each situation. A scenario page covers only the differences. Before adding one, look for a similar row in [the table of situations](docs:scenarios/), then use this table to decide where the content goes:
+
+| Case | What to do |
+|---|---|
+| The steps are the same, and only the adversary or the law differs | Add a row to the table that links to an existing page |
+| The steps come in a different order, or the shared advice would be dangerous. For example, someone facing domestic violence should not start by changing phone settings | Write a separate page |
+| Only the place differs | Add a regional section to an existing page and list it under "Regional supplements" |
+| Nobody with practical experience has contributed or checked the content yet | Do not open a page. Add a row, and open an issue asking for experience |
+
+Every scenario page has to be listed in the table, on the homepage and in the sidebar, in all three languages. `python3 tools/check_scenario_entries.py` checks this, and CI fails if one is missing.
+
 ### Moving, renaming, or deleting a page needs a redirect
 
 When you move, rename, or delete a page that is already live, add the redirect in the same PR so the old URL does not turn into a 404. Old URLs live on in search engines, bookmarks, and other people's links.
