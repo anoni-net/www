@@ -46,7 +46,7 @@
 - [社運行動者的數位準備](https://anoni.net/docs/scenarios/activist/): 行動現場與日常的數位風險與對策。
 - [性少數族群的匿名社交](https://anoni.net/docs/scenarios/lgbtq/): LGBTQ+ 在匿名社交與身分保護上的考量。
 - [家暴受害者的數位準備](https://anoni.net/docs/scenarios/domestic-violence/): 跟蹤騷擾情境下的裝置與帳號安全。
-- [選舉觀察員的自保](https://anoni.net/docs/scenarios/election-observer/): 選舉觀察工作中的資料與身分保護。
+- [選舉觀察](https://anoni.net/docs/scenarios/activist/#選舉觀察): 選舉觀察工作中的資料與身分保護。
 - [倡議組織的匿名捐款](https://anoni.net/join/payments-research/nonprofit-donation/): 非營利組織如何在保護捐款人下接受匿名捐款。
 
 ## 進階
