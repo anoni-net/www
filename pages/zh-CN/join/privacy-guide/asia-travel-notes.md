@@ -42,7 +42,7 @@ description: 东亚与东南亚十四个出差与研讨会地点的封锁现况�
 
 不适用防火长城，Google、社区与通讯服务一般正常可达。但《国安法》下出现选择性封锁，2021 年起有 ISP 依法封锁 HKChronicles 等网站，2024 年通过的《维护国家安全条例》（基本法 23 条立法）扩大调查与下架权限。SIM 自 2023 年 2 月起全面实名，旅客可用护照登记。2024 年已有外国企业赴港改用抛弃式（burner）手机的报导。
 
-2026 年 3 月 23 日刊宪并即日生效的《国安法》第 43 条实施细则修订，把装置内容变成赴港的主要暴露面。修订要求受国安调查的人交出电子装置密码或解密方法，范围还及于被指定为知悉密码的其他人，法律分析指出这可能涵盖同住家人与配偶。个人拒绝最高可判监禁一年并罚款 10 万港元，明知而提供虚假或误导数据最高三年与 50 万港元。美国国务院说明这项修订适用于所有人，包含只在香港国际机场转机并通关的旅客，美国驻港澳总领事馆于 3 月 26 日发出安全警示。
+2026 年 3 月 23 日刊宪并即日生效的《国安法》第 43 条实施细则修订，把装置内容变成赴港的主要暴露面。修订要求受国安调查的人交出电子装置密码或解密方法，范围还及于被指定为知悉密码的其他人，法律分析指出这可能涵盖同住家人与配偶。个人拒绝最高可判监禁一年并罚款 10 万港元，明知而提供虚假或误导数据最高三年与 50 万港元。美国国务院的旅游建议写明这项修订适用于所有人，包含只在香港国际机场转机的旅客，美国驻港澳总领事馆于 3 月 26 日发出安全警示。
 
 这条的前提是国安调查，适用时机不等同入境时的无差别搜查，一般商务旅客日常过关被要求解锁的机率不高。真正棘手的地方在国安条文的认定范围宽、裁量权在当局，而且一旦被要求，拒绝本身就构成犯罪，少了「不配合、顶多被拒绝入境」这个相对轻的选项。另有说法称同年 3 月底还生效一套不以国安嫌疑为前提的边境解锁权，这个说法只见于旅游信息网站，各家对生效日与罚则的描述互相矛盾，官方公报与第一线媒体都查不到对应文本，本文不予采信，读者在别处看到时也建议回头查官方公告。
 
@@ -50,13 +50,15 @@ description: 东亚与东南亚十四个出差与研讨会地点的封锁现况�
 
 最新观测：[OONI Explorer 香港](https://explorer.ooni.org/zh-CN/country/HK)。
 
-??? note "查证来源（2026-12），6 笔"
+??? note "查证来源（2026-12），8 笔"
 
     - [Internet censorship in Hong Kong](https://hongkongfp.com/2024/10/12/internet-censorship-in-hong-kong/) - HKFP
     - [2026 年第 43 条实施细则修订刊宪](https://www.info.gov.hk/gia/general/202603/23/P2026032300310.htm) - 香港政府新闻公报
     - [香港引入国安嫌疑人交出密码的罪行](https://hongkongfp.com/2026/03/23/hong-kong-introduces-offence-requiring-national-security-suspects-to-hand-over-passwords/) - HKFP
     - [修订扩大警方权力的法律分析](https://eusee.hivos.org/alert/hong-kong-amends-national-security-law-implementation-rules-to-expand-police-powers/) - Hivos EU SEE
     - [Security Alert：拒绝交出移动装置密码在香港已入罪](https://hk.usconsulate.gov/security-alert-2026032601/) - 美国驻港澳总领事馆
+    - [Hong Kong Travel Advisory，解密义务适用于转机旅客](https://travel.state.gov/en/international-travel/travel-advisories/hong-kong.html) - 美国国务院
+    - [各国查验电子设备的规定，香港一节把机场转机旅客算在内](https://www.mayerbrown.com/en/insights/publications/2026/04/traveling-abroad-your-phone-may-be-the-first-checkpoint-the-expanding-reach-of-electronic-device-searches) - Mayer Brown
     - [FiW 2026 Hong Kong](https://freedomhouse.org/country/hong-kong/freedom-world/2026)
 
 ## 澳门
@@ -282,6 +284,7 @@ VPN 使用合法但受网安法规范，建议行前装好设定。Tor 能否直
 
 只记会改变准备动作的变更，错字、排版与翻译润稿不列。2026 年 12 月 8 日之前的条目写在文档站的同一页，逐条修订看 [GitHub 上文档站那一页的修订记录](https://github.com/anoni-net/docs/commits/main/docs/zh-CN/scenarios/asia-travel.md)。
 
+- **2026/12/28：**香港的装置解密义务原写适用于「转机并通关」的旅客，依美国国务院的旅游建议更正为只转机也适用，经香港转机的人同样要准备。
 - **2026/12/08：**逐地注记、查证来源与更新记录从文档站搬到这一页，文档站每地缩成出发前要做的判断，链接回这里的完整段落。内容没有改变。
 - **2026/12/02：**查证日更新至 2026 年 12 月，各地分级与风险分层都没有变。中国大陆补上台湾陆委会 11 月证实今年 3 件科技业人士赴陆后被限制返台、建议带干净手机，研讨会提醒同步加注。越南的 Tor 除了 VNPT，补上 Viettel 10 月下旬起每周两到四成量测异常，建议备网桥的范围扩大到 Viettel，补上 Circular 08/2026 第 6 条对外国人办卡的验证方式，换机限制拨出的施行日更正为 6 月 15 日。澳门原写 ISP 须保留浏览记录，依法条更正为通讯记录（号码、时间、IP 地址、位置），不含浏览内容。台湾补上小红书封锁在原命令到期前宣布续行，日本补上政令草案定在 2027 年 4 月 1 日施行。缅甸补上 9 月底起 TikTok 须挂 VPN 与选后的政府组成，印尼补上 11 月 GitHub 因 IP 封锁中断，新加坡补上 POFMA 升级成封锁的案例，柬埔寨补上记者因 Facebook 视频被判刑，马来西亚的年龄验证改成预期 2027 年 1 月初实施，菲律宾补上待签署的平台当地代表法案。
 - **2026/11/15：**印尼的 Tor 栏改回一般可直连。11 月 5 日依 Telkom 与 Telkomsel 的 OONI Tor 测试异常改成部分业者受阻，后续的测量里，异常只出现在 10 月 27 日到 11 月 4 日，11 月 5 日起回到平常的水平。同一段时间全球的 Tor 测试都受 Tor 0.4.9.15 停止支持旧版客户端的影响，原本用来佐证的网桥用户增加也发生在这段期间，一并从注记移除。
