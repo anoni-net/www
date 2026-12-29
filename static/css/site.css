@@ -254,6 +254,17 @@ p { margin: .5rem 0 1rem; }
   .prose table.stack--plain td:nth-child(n+3) { font-size: .85rem; color: var(--c-muted); margin-top: .2rem; }
 }
 .prose img { max-width: 100%; height: auto; }
+/* TLP 燈號（/join/tlp/）：色值是 FIRST 標準指定的，深色模式也不換。黑底在深色模式的底色上看不出邊界，
+   加一圈細框。列印時瀏覽器預設拿掉底色，CLEAR 的白字會消失，所以指定照原色印。
+   其他文件會直接連到這一頁的 #tlp-red、#tlp-amber、#tlp-amber-strict、#tlp-green、#tlp-clear，錨點不要改 */
+.prose .tlp { display: inline-block; background: #000; border: 1px solid var(--c-border-strong); border-radius: 4px; padding: 0 .45em; font-weight: 700; line-height: 1.6; white-space: nowrap; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+/* 手機上 AMBER+STRICT 那一行放不下，說明文字移到標籤下方，標題後的線收掉才不會撐破外框 */
+@media (max-width: 559px) { .prose h2:has(> .tlp) { display: block; } .prose h2:has(> .tlp)::after { display: none; } }
+.prose .tlp-red { color: #ff2b2b; }
+.prose .tlp-amber { color: #ffc000; }
+.prose .tlp-green { color: #33ff00; }
+.prose .tlp-clear { color: #fff; }
+
 /* 操作步驟的截圖加一圈中性灰細框，白底的截圖才不會跟頁面混在一起 */
 .prose img.shot { display: block; border: 1px solid var(--c-border); border-radius: var(--radius); margin: .5rem 0 1rem; }
 .prose img.shot-narrow { max-width: min(100%, 550px); margin-inline: auto; }

@@ -77,6 +77,7 @@ lead: 随时都可以参与，不需要先具备技术背景。
 
 <ul class="rows">
   <li><a class="row" href="/join/upload-sensitive/"><span class="ic cat-secure">ICON:upload-outline</span><span class="b"><span class="t">提供敏感资料</span><span class="d">受害记录、未公开的研究或个人信息，走社区自架的 Send，链接设成一次下载。</span></span><span class="go">ICON:arrow-right</span></a></li>
+  <li><a class="row" href="/join/tlp/"><span class="ic cat-secure">ICON:eye-outline</span><span class="b"><span class="t">TLP 标签的含义与用法</span><span class="d">文件或邮件标着 TLP:RED、AMBER、GREEN、CLEAR 时可以转给谁看，以及自己标注时的写法。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/tor-project/"><span class="ic cat-relay">ICON:simple-torproject</span><span class="b"><span class="t">参与 Tor Project</span><span class="d">从翻译、运营中继、举办 meetup 到报告问题，参与 Tor 上游的方式与官方沟通渠道。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/ooni-test-list/"><span class="ic cat-observe">ICON:list-status</span><span class="b"><span class="t">OONI 网站检测清单的维护</span><span class="d">OONI Probe 检测网站时依据的清单如何分类、排定频率，台湾的 tw.csv 如何参与维护。</span></span><span class="go">ICON:arrow-right</span></a></li>
   <li><a class="row" href="/join/dev-setup/"><span class="ic cat-dev">ICON:octicons-mark-github-24</span><span class="b"><span class="t">参与开发的环境准备</span><span class="d">参与文档站、Pulse 与 ASN Coverage 开发前需要的账号、工具与 Pull Request 流程。</span></span><span class="go">ICON:arrow-right</span></a></li>
