@@ -82,6 +82,7 @@
 - [BECOME_ANONI](https://anoni.net/join/become-anoni/): 貢獻者 AI 載入協定，貼給 AI 助手，照社群的寫作與安全標準起草、翻譯與校稿。
 - [貢獻者百科](https://anoni.net/join/contributor-handbook/): 文件站的檔案命名、連結與文章格式、PR 流程與翻譯流程。
 - [中文化與文件翻譯](https://anoni.net/join/i18n/): 文件站三語的翻譯流程與社群參與過的上游翻譯。
+- [TLP 燈號的意思與用法](https://anoni.net/join/tlp/): 文件或郵件上的 TLP:RED、AMBER、GREEN、CLEAR 各代表可以分享給誰，以及收到與標示時的做法。
 - [自我技能評估表](https://anoni.net/join/skill-level/): Tor、Tails、OONI 各分認識、實作、貢獻三級的自我評估。
 
 ## 活動
