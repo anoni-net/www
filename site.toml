@@ -96,12 +96,13 @@ clearnet = false
 base = "https://anoni.net"
 clearnet = true
 links_only = true
-# 文件站、新聞導讀與 mystery 在組裝時放進同一個根目錄，建置檢查不找這些路徑的檔案
-mounts = ["/docs/", "/news/", "/mystery/"]
+# 文件站、新聞導讀、mystery 與 ESP32 工坊在組裝時放進同一個根目錄，建置檢查不找這些路徑的檔案
+mounts = ["/docs/", "/news/", "/mystery/", "/esp32/"]
 # 連到這個前綴的圖片由部署腳本從圖片主機複製進來，清單寫在輸出目錄旁的 ipfs-assets.txt
 assets = "/assets/"
-# 不在鏡像裡的網站：Gears 的模型太大，API 是動態服務，ESP32 工坊的網頁安裝要連到 assets.anoni.net
-keep = ["https://anoni.net/gears", "https://anoni.net/api", "https://anoni.net/esp32"]
+# 不在鏡像裡的網站：Gears 的模型太大，API 是動態服務。ESP32 工坊的安裝頁也不在鏡像裡，社群首頁要連過去時
+# 把安裝頁的網址加進來
+keep = ["https://anoni.net/gears", "https://anoni.net/api"]
 
 [targets.ipfs.rewrite]
 "https://assets.anoni.net/" = "/assets/"
