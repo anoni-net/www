@@ -9,7 +9,7 @@ tagline: 把全球網路隱私議題，帶回華語地區的脈絡。
 
 一群關注[匿名網路](/about/anonymity-network/)與[網路自由](/about/internet-freedom/)的社群，以台灣為據點。長期推廣 Tor、Tails、OONI，並與 EFF、Tor Project、OONI 合作，把全球議題帶回華語地區的脈絡。
 
-## 2026 正在做的事
+## 正在做的事
 
 <!-- topics -->
 

@@ -26,7 +26,7 @@ The community formed around 2023 to answer one question: how completely OONI's d
 
 ## 2026 tracks
 
-Most of this year's work falls under three tracks. The full plan, the quarterly deliverables and current status are in the [2026 Roadmap](/join/roadmap-2026/).
+Most of our 2026 work falls under three tracks. The full plan, the quarterly deliverables and current status are in the [2026 Roadmap](/join/roadmap-2026/).
 
 <!-- diagram-community -->
 
