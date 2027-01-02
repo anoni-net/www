@@ -68,7 +68,7 @@ The layers also relate to each other. The environment layer wraps the connection
 
 ## The community's three tracks for 2026
 
-Using an anonymity network in practice is considerably more involved than installing an application. Three tracks this year aim at making the choices concrete:
+Using an anonymity network in practice is considerably more involved than installing an application. Three tracks for 2026 aim at making the choices concrete:
 
 - **A personal privacy guide**: operational guidance graded by situation, so people know how tools and behaviour should change under different levels of risk
 - **Tor relays on campus**: getting relays deployed at universities in Taiwan, so local bandwidth becomes part of the global Tor network and the infrastructure gets more resilient

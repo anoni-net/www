@@ -93,5 +93,5 @@ What you send us is used only to arrange the work. It is not passed to third par
 - [Take part](/join/): how individuals join the community's work
 - [Services](/services/): what each service is for and how to get access
 - [Checking and responding to a critical vulnerability on your organisation's website](/join/org-website-vulnerability/): for non-engineers who look after an organisation's website, who to contact and what to ask when a vulnerability is announced
-- [2026 Roadmap](/join/roadmap-2026/): the community's three tracks and events this year
+- [2026 Roadmap](/join/roadmap-2026/): the community's three tracks and events for 2026
 - [About anoni.net](/about/): the partnerships we have and how we are funded

@@ -6,7 +6,7 @@ lead: 隨時都可以參與，不需要先具備技術背景。
 
 !!! tip "2027 年方向的意見收集，到 1 月底"
 
-    明年要做哪些事還沒有定案，[討論稿](https://github.com/anoni-net/www/issues/121)列了四條主線與四個探索的方向，每一項都附上想問大家的問題，只回答其中一題也歡迎。可以在 GitHub 留言，或填寫[年末意見問卷](https://form.anoni.net/s/cmxr5kv28000901nxw4h7ags4?from=join)，問卷不需要帳號，也可以匿名。
+    2027 年要做哪些事還沒有定案，[討論稿](https://github.com/anoni-net/www/issues/121)列了四條主線與四個探索的方向，每一項都附上想問大家的問題，只回答其中一題也歡迎。可以在 GitHub 留言，或填寫[年末意見問卷](https://form.anoni.net/s/cmxr5kv28000901nxw4h7ags4?from=join)，問卷不需要帳號，也可以匿名。
 
 ## 不需要帳號的參與方式
 
