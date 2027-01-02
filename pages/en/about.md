@@ -119,7 +119,7 @@ Readers can check the following without relying on anything this page claims:
 - Tor Relay Watch data is publicly readable at [anoni.net/api](https://anoni.net/api/readme), and the hosted onionoo service at [onionoo.anoni.net](https://onionoo.anoni.net/docs) accepts unauthenticated requests, so any result from it can be re-run
 - The numbers behind each quarterly report are on [GitHub](https://github.com/anoni-net/www/tree/main/data/reports)
 - The Tor onion mirror at [the docs onion address](http://docs.anoninetru5tflukgfaehun7q6khowgmymcff3gtk5oyesqazhmfxtyd.onion/) carries the same content as the clearnet site
-- An IPFS mirror of the same content is at [ipfs.anoni.net](https://ipfs.anoni.net/), for readers who cannot reach the clearnet site. The DNSLink record `_dnslink.anoni.net` points at the same IPNS name, so any DNSLink-capable gateway serves the same mirror
+- An IPFS mirror of the same content is at [ipfs.anoni.net](https://ipfs.anoni.net/), for when the main site is down. It may be blocked wherever `anoni.net` is, including in mainland China. The DNSLink record `_dnslink.anoni.net` points at the same IPNS name, so any DNSLink-capable gateway serves the same mirror
 - Community work and external participation are documented in [Updates](/updates/), with photos and recordings where available
 
 ## Analytics and privacy {#privacy}
