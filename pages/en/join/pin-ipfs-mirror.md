@@ -3,7 +3,7 @@ title: Pinning the Docs Site's IPFS Mirror
 description: Pinning the anoni.net docs site's IPFS mirror with an always-on IPFS node and a scheduled script, covering installation, scheduling, verification and peering on Windows, Linux, macOS and Docker.
 ---
 
-Alongside the main site, the anoni.net docs site is published as an IPFS mirror, so the docs stay readable when the main site is blocked or taken down. Content on IPFS only stays available while some node pins it. A check of the network in August 2026 found exactly one provider, the community's own node, which makes the whole mirror a single point of failure. Every extra node that pins it adds one more complete copy to the network, and the docs survive if the community's machine is suspended or fails.
+Alongside the main site, the anoni.net docs site is published as an IPFS mirror, so the docs stay readable when the main site is down or has been taken down. Content on IPFS only stays available while some node pins it. A check of the network in August 2026 found exactly one provider, the community's own node, which makes the whole mirror a single point of failure. Every extra node that pins it adds one more complete copy to the network, and the docs survive if the community's machine is suspended or fails. Places that block `anoni.net` may also block the community's gateway, `ipfs.anoni.net`; in tests from networks in mainland China in January 2027, neither could be reached.
 
 To help, run an always-on IPFS node with a scheduled script that pins the latest version. The setup works on Windows, Linux and macOS, with or without Docker.
 
